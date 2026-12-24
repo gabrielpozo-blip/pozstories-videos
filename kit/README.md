@@ -6,6 +6,12 @@
 4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
+## New voice and new main character for every story
+The user asked for this: now that Milo is finished, switch it up.
+- Every new story has a new main character (new look, name and personality). Milo, Ren, Mags and Rattle do not come back.
+- Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
+- Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
+
 ## Script file
 Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
 - places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home
