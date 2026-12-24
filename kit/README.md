@@ -1,4 +1,6 @@
 # Video maker
+**Posting time: 12:00 (noon) Puerto Rico time, one video a day.** Every new queue entry gets post_at DATE T12:00:00-04:00.
+
 `sh kit/setup.sh` once, then, inside `kit/`:
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
 2. `python3 series.py scripts/06.txt ../out/06.mp4 --stills` draws every scene into ../out/06.mp4.parts/. Make a contact sheet with `montage` and look at it.
