@@ -1,0 +1,5 @@
+voice/
+out/
+__pycache__/
+*.mp3
+*.json.tmp

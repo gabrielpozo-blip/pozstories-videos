@@ -1,0 +1,18 @@
+# Video maker
+`sh kit/setup.sh` once, then, inside `kit/`:
+1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
+2. `python3 series.py scripts/06.txt ../out/06.mp4 --stills` draws every scene into ../out/06.mp4.parts/. Make a contact sheet with `montage` and look at it.
+3. `python3 align.py scripts/06.txt milo06.mp3` matches the recording to the script. Every line must say ok.
+4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video, at least 121 seconds. Run it in the background and poll.
+5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
+
+## Script file
+Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
+- places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home
+- flags: shake knock clang rain tense, tags (PLAYER/NPC labels; if used once, they show only where written), show=item, panel=WORDS_WITH_UNDERSCORES, close=x (close-up; the person must stand at that x)
+- who: poor (Milo), milo (Milo in the red shirt), ren and sky (real players), mags rattle guard kid gate(boss) slime(shade) a b vince bo nia. x from 150 to 930, 250 apart; `<-150` walks in
+- moods: calm happy sad shock scared angry, blank (NPC with glowing eyes and a smile). acts: idle talk give cheer jump shake
+- items: fish key sword coin bread sandwich ring broom torch stick potion heart
+- Keep Milo's line under 14 words, speech bubbles under 8 words. With the boss (gate) in the shot keep the caption to two lines and don't use close=.
+- tone is an acting note for ElevenLabs, such as [terrified whisper] or [laughing, crying].
+New places, characters and items are drawn in make_video.py; the cast and the voices are in series.py. Add at least one new thing every episode or two.

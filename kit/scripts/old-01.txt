@@ -1,0 +1,20 @@
+1 | Players Online: 1
+town shake close=600 | If a villager ever smiles at you down here, run. | mags@600 blank
+cell | I learned that on my first night. | poor@320 sad
+cell | I woke up on cold stone. No shoes. No sword. No memory. | poor@320 sad
+cell knock close=320 | Then something knocked. From inside the wall. | poor@320 scared
+cell shake panel=LEVEL_1 | A light burned into the air. Level one. | poor@320 shock
+cell close=320 | Level one of WHAT? | poor@320 angry
+hall | A guard! I've never been so happy to see a stranger. | poor@300<-150 happy ; guard@800 calm "The dark is hungry, traveler."
+hall | Cool. Super creepy. Where's the exit? | poor@300 calm ; guard@800 calm "The dark is hungry, traveler."
+hall shake close=700 | I grabbed his arm. It was cold as stone. | poor@560 shock ; guard@800 blank
+town | So I ran to the village, under a red moon. | poor@540<-150 scared
+town | I screamed for help. And everybody stopped moving. | poor@200 sad ; mags@520 calm ; kid@760 calm ; guard@930 calm
+town shake close=600 | And then, she smiled. | mags@600 blank "Welcome. Nobody leaves."
+hall | I ran, barefoot, to the one place he told me not to go. | poor@700<100 scared +stick
+dark close=440 | I heard breathing. I held my breath. It kept going. | poor@330 scared +stick ; slime@700 calm
+hall shake | I swung my stick like a hero. And hit my own face. | poor@300 shock shake +stick ; slime@800 calm
+hall shake show=heart | It touched me once. Half my life was gone. | poor@300 shock ; slime@760 happy jump
+cell | So I ran back, and locked MYSELF in the cell. | poor@320 sad
+cell shake tags panel=PLAYERS_ONLINE:_1 | Then the light came back, with one more message. | poor@320 shock
+cell knock close=320 | One player. Just me. So then, who's knocking? | poor@320 scared
