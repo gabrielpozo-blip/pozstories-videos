@@ -14,6 +14,14 @@ The user asked for this: now that Milo is finished, switch it up.
 - Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
 - Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
 
+## New animation style for every story
+The user asked for this: change the animation in every story, not only the characters.
+- Every new story gets its own animation style, clearly different at first glance from Milo's blocky dungeon look and from every earlier story. Change how the characters are built (for example round and soft, paper cut-outs, stick figures with big heads, pixel art, clay-like, comic-book ink, shadow puppets, chalk on a board), the colours and light, the backgrounds, the way they move (bouncy, snappy, floaty, stop-motion), the camera moves and scene changes, and the caption style.
+- Write it as a separate drawing file for the story (kit/style_SLUG.py) that series.py uses, so that Milo's drawing code stays as it is. An original style only: never copy a known show, film, game, studio or artist.
+- Within one story, all 3 parts keep the same style.
+- Save it in stories.json as "look", and never repeat a look that is already listed there.
+- Quality first: test the style on 6 stills and one 5-second moving clip before drawing the whole video. Faces must show clear emotions, captions must be easy to read, and nothing may flicker or overlap. If a style doesn't look good, simplify it or pick another one.
+
 ## Script file
 Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
 - places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home
