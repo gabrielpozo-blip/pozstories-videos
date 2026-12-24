@@ -19,6 +19,7 @@ CAST = {
  'slime': dict(skin='#2a2036', slime=1, eyes=(1, .2, .12)),
  'gate': dict(skin='#6b6f7d', shirt='#4b4f5d', pants='#363a47', hair='#2b2e39', horns='#d8c9a0', plain=1, size=1.35, eyes=(1, .35, .1)),
  'kid': dict(skin='#e0ac7c', shirt='#e08a3c', pants='#4a5568', hair='#2a1c14', plain=1, size=.72),
+ 'chicken': dict(skin='#ffffff', chicken=1),
  'ren': dict(player=1, skin='#c98f63', shirt='#2f6fd0', pants='#23283a', hair='#17131a', plain=1),
  'sky': dict(player=1, skin='#f3cfae', shirt='#7a3fb0', pants='#2c2440', hair='#e8e4f2', long=1, plain=1),
  'a': dict(skin='#e0ac7c', shirt='#4fb3bf', pants='#39424e', hair='#8a3b1e'),

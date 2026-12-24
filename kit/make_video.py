@@ -121,7 +121,16 @@ def slime(g, x, look, mood, act, t, face):
     for ex in (-36, 36): g.arc(x + ex + 8 * face, y + 62, 13, 0, 7); g.fill()
     if not look.get("eyes"): g.set_line_width(9); g.arc(x + 8 * face, y + (74 if mood != 'sad' else 116), 20, *((.3, 2.8) if mood != 'sad' else (3.6, 5.8))); g.stroke()
 
+def chicken(g, x, t):
+    j = abs(math.sin(t * 7)); y = FLOOR - 70 * j; g.save(); g.translate(x, y)
+    for k in (-60, 50): block(g, k, -110, 26, 110, '#ff9a2e', 8)
+    block(g, -170, -420, 330, 320, '#fbf7ee', 34); block(g, -230, -380, 70, 190, '#e9e2d2', 16)
+    block(g, 40, -610, 200, 210, '#fbf7ee', 28); block(g, 90, -680, 90, 70, '#e5312f', 16); block(g, 236, -540, 90, 50, '#ffb02e', 12); block(g, 200, -470, 44, 70, '#e5312f', 8)
+    g.set_source_rgb(.95, .1, .1); g.arc(170, -540, 20, 0, 7); g.fill(); g.set_source_rgb(0, 0, 0); g.arc(174, -540, 9, 0, 7); g.fill(); g.set_line_width(12); g.move_to(130, -585); g.line_to(205, -560); g.stroke()
+    g.rotate(-.5 * j); block(g, -110, -330, 200, 110, '#e9e2d2', 14); g.restore()
+
 def character(g, x, look, mood, act, t, face=1, s=1.0, hold=None):
+    if look.get('chicken'): return chicken(g, x, t)
     if look.get('slime'): return slime(g, x, look, mood, act, t, face)
     s = look.get('size', s)
     walk = act == 'walk'
@@ -161,7 +170,7 @@ def character(g, x, look, mood, act, t, face=1, s=1.0, hold=None):
     if look.get('hat'): block(g, -112, hy - 34, 224, 24, look['hat'], 26); block(g, -70, hy - 110, 140, 80, look['hat'], 22)
     if look.get('horns'): block(g, -110, hy - 90, 34, 90, look['horns'], 14); block(g, 76, hy - 90, 34, 90, look['horns'], 14)
     if look.get('beard'): block(g, -84, hy + 112, 168, 62, look['beard'], 0)
-    if look.get('player'): alive_face(g, hy, mood, act, t, face)
+    if look.get('player') and mood != 'blank': alive_face(g, hy, mood, act, t, face)
     else: still_face(g, hy, look, mood, act, t, face)
     g.restore(); g.restore()
 
@@ -215,6 +224,12 @@ def background(kind):
                 p = C.RadialGradient(x, 800, 10, x, 800, 330); c = rgb('#ff9a3c' if kind != 'lava' else '#ff4a2c'); p.add_color_stop_rgba(0, *c, .6); p.add_color_stop_rgba(1, *c, 0); g.set_source(p); g.paint()
                 block(g, x - 12, 830, 24, 110, '#6d4426', 6); block(g, x - 26, 780, 52, 52, '#ffb62e', 10); block(g, x - 14, 752, 28, 30, '#fff0a0', 6)
         ground(g, *{'cell': ('#3a3f4d', '#252935'), 'hall': ('#443a32', '#2a231f'), 'lava': ('#ff6a2a', '#5a2622'), 'cave': ('#1d4542', '#122a2e')}[kind], 6)
+    elif kind in ('door', 'dawn'):
+        p = C.LinearGradient(0, 0, 0, FLOOR); a, b = (((.04, .04, .12), (.16, .13, .32)) if kind == 'door' else ((1, .66, .38), (1, .93, .7))); p.add_color_stop_rgb(0, *a); p.add_color_stop_rgb(1, *b); g.set_source(p); g.paint()
+        for i in range(14): h = r.randint(80, 300); g.set_source_rgb(*(shade('#1d1a3a', r.uniform(.9, 1.2)) if kind == 'door' else shade('#d98a55', r.uniform(.95, 1.1)))); g.rectangle(i * 84 - 20, FLOOR - 50 - h, 85, h); g.fill()
+        p = C.RadialGradient(540, 960, 60, 540, 960, 640); p.add_color_stop_rgba(0, 1, 1, .9, .95); p.add_color_stop_rgba(1, 1, .95, .7, 0); g.set_source(p); g.paint()
+        block(g, 330, FLOOR - 760, 420, 720, '#3a3560' if kind == 'door' else '#8a5a35', 40); g.set_source_rgb(1, 1, .93); g.rectangle(375, FLOOR - 715, 330, 675); g.fill()
+        ground(g, *(('#3d3a62', '#25233f') if kind == 'door' else ('#8fc46a', '#7a5a35')), 8)
     elif kind == 'town':
         p = C.LinearGradient(0, 0, 0, FLOOR); p.add_color_stop_rgb(0, .05, .03, .08); p.add_color_stop_rgb(1, .36, .09, .11); g.set_source(p); g.paint()
         p = C.RadialGradient(790, 760, 90, 790, 760, 420); p.add_color_stop_rgba(0, 1, .2, .12, .6); p.add_color_stop_rgba(1, 1, .2, .12, 0); g.set_source(p); g.paint()

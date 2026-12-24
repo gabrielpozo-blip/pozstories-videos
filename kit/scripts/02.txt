@@ -1,4 +1,4 @@
-02 | The Thing in the Wall
+2 | The Thing in the Wall
 cell knock close=320 tags | Something is alive inside my wall. | poor@320 scared
 cell | So I did the brave thing. I hid under a blanket. | poor@320 scared shake
 cell knock | It knocked again. Louder. | poor@320 shock
@@ -36,3 +36,22 @@ hall shake show=coin | I hit it with everything I had left! | poor@330 angry giv
 hall | I did it. I actually did it! | poor@540 happy jump
 town | I ran to tell the village. And they were all facing me. | poor@200 shock ; mags@520 blank ; kid@760 blank ; guard@930 blank
 town shake close=600 | They don't like it when a player wins. | mags@600 blank "The dark is hungry."
+town shake tags | I won one fight. Now the whole village wants me dead. | poor@200 scared ; mags@560 blank ; kid@780 blank ; guard@940 blank
+town | I ran left. The guard was there. | poor@300<700 scared ; guard@800 blank "Stay with us, traveler."
+town | I ran right. The kid was there. | poor@640<200 scared ; kid@880 blank "Stay with us."
+hall shake | They don't run. They just walk. And they never stop. | poor@200 scared ; guard@620 blank ; mags@880 blank
+hall | I threw my stick at them. It bounced. | poor@250 shock give ; guard@800 blank
+hall | Now I don't even have a stick. | poor@320 sad
+cell | I locked the cell. Then I remembered the hole in the wall. | poor@320 shock
+cell shake | A hand came through it. | poor@200 shock shake ; mags@800 blank
+cell close=760 | It was the bread lady. She was smiling. | mags@760 blank "Nobody leaves."
+cell close=320 | I had nothing. No weapon. Nowhere to run. | poor@320 sad
+cell | So I said the only thing I could think of. | poor@300 sad "Thank you for the bread." ; mags@800 blank
+cell close=760 | And her smile fell off. | mags@760 shock "What did you say?"
+cell | Nobody had ever said that to her. In a hundred years. | poor@300 shock ; mags@800 sad
+cell | The light in her eyes went out. And she started crying. | poor@300 sad ; mags@800 sad "Where am I?"
+cell tense | NPCs can wake up. | poor@300 shock ; mags@800 sad
+hall shake | Then the others broke the door down. | poor@200 shock ; mags@440 shock ; guard@760 blank ; kid@950 blank
+hall close=540 | And Mags stepped in front of me, with a frying pan. | mags@540 calm "He's with me."
+hall shake clang | Clang! I've never loved anyone so much in my life. | poor@200 happy cheer ; mags@480 happy give ; guard@820 shock shake
+lava shake tense | Then the floor cracked open. | poor@200 shock ; gate@740 calm "Two of them awake? Cute."
