@@ -1,0 +1,63 @@
+3 | You Were My Favorite
+lava shake | [terrified] The giant raised his fist. This was it. I was dead. | poor@230 scared ; gate@760 calm
+lava shake | [shocked] Then somebody jumped off the ceiling. | poor@200 shock ; ren@520 happy jump ; gate@800 shock
+lava | [amazed] He landed on its head, like it was nothing. | ren@330 happy "Miss me, ugly?" ; gate@760 shock
+lava shake clang | [awed] One punch. The whole giant fell to pieces. | poor@200 shock ; ren@520 angry give ; gate@830 shock shake
+lava close=540 | [breathless whisper] He turned around. And he blinked. | ren@540 happy
+lava | [crying with joy] He's real. He's a real person! | poor@330 happy jump ; ren@760 happy
+lava | [laughing] I hugged him so hard, he couldn't breathe. | poor@420 happy ; ren@600 shock "Easy! Easy! I'm Ren."
+cave | [excited] Ren taught me everything. How to dodge. How to hit. | poor@300 angry give +stick ; ren@780 happy cheer
+cave | [embarrassed] How to look cool. That one didn't work. | poor@300 shock shake ; ren@780 sad ; rattle@960 shock
+cave | [touched] Then he gave me his own red shirt. | milo@330 happy ; ren@760 happy "Now you look like a hero."
+hall shake | [thrilled] We climbed ninety floors. Him, me, Rattle, and Mags. | milo@200 angry cheer +sword ; ren@440 angry cheer +sword ; mags@680 happy cheer ; rattle@900 happy cheer
+hall shake | [shouting, then laughing] The frozen floor. The upside-down floor. The giant chicken floor! | milo@200 scared ; chicken@680 calm
+hall | [out of breath] We ran from that chicken for two days. | milo@330 scared ; rattle@760 sad "We don't talk about the chicken."
+ruins | [soft, happy] One night, he told me I was like his little brother. | milo@330 happy ; ren@740 happy
+ruins tense | [uneasy] But Mags pulled me aside. | milo@330 calm ; mags@760 scared "The smiling ones never touch him."
+ruins | [annoyed] I told her she was being crazy. | milo@330 angry ; mags@760 sad
+door panel=FLOOR_99 | [awed whisper] Floor ninety-nine. One door left. The way home. | milo@300 shock ; ren@800 happy
+door | [crying, laughing] We made it. We actually made it! | milo@330 happy cheer ; ren@760 happy
+door | [warm] Ren held out his hand. And I took it. | milo@400 happy ; ren@680 happy give
+door tense shake close=540 | [horrified whisper] Then he smiled. Just like them. | ren@540 blank "You were my favorite."
+dark shake | [falling, screaming] And he let go. | milo@540 shock jump
+dark close=540 | [numb] I fell for so long, I stopped screaming. | milo@540 sad
+cell panel=LIVES_LEFT:_1 | [broken] I woke up where I started. Same cell. One life left. | milo@320 sad
+cell close=320 | [bitter] And I was still wearing his stupid red shirt. | milo@320 angry
+cell shake panel=PLAYERS_FALLEN:_41 | [horrified] Then the screen showed me the truth. | milo@320 shock
+door tense | [furious whisper] Forty-one players. He pushed every single one. | a@230 shock ; ren@760 blank
+door | [disgusted] When we fall, he takes our lives. He keeps them. | ren@540 blank
+town tense | [realizing, sick] And the smiling people? They're what's left of us. | kid@240 blank ; a@480 blank ; guard@720 blank ; b@930 blank
+town shake | [heartbroken] Mags and Rattle were out there too. Smiling. | mags@330 blank "Welcome." ; rattle@760 blank
+cell close=320 | [sobbing] So I sat down in that cell, and I broke. | milo@320 sad
+cell knock | [scared whisper] Then. From inside the wall. | milo@320 scared
+cell close=320 | [awed whisper] I put my hand on the stone. And I heard them. | milo@320 shock
+dark | [amazed] Thousands of voices. All of them awake inside. All of them scared. | milo@540 shock ; kid@200 sad ; a@860 sad
+cell close=320 | [quiet, determined] They're not monsters. They're waiting for somebody to ask. | milo@320 angry
+town | [steady, scared] So I walked out there. Alone. With nothing. | milo@330<-150 scared ; guard@700 blank ; kid@920 blank
+town shake | [in pain] They grabbed me. I didn't fight back. | milo@400 scared ; guard@620 blank give ; a@860 blank
+town | [gentle] I looked at a little kid, and asked, what's your name? | milo@330 sad ; kid@700 blank
+town close=700 | [tearful whisper] And the light in his eyes went out. | kid@700 shock "I'm... I'm Toby."
+town | [growing excited] One kid. Then ten. Then the whole town! | milo@200 happy cheer ; kid@440 happy cheer ; a@680 happy cheer ; guard@910 happy cheer
+town clang | [laughing, crying] Mags hit me with the pan. And then she hugged me. | milo@400 happy ; mags@640 happy "Took you long enough."
+town | [laughing] And Rattle was back to normal. Sadly. | milo@330 happy ; rattle@760 happy "I dreamed you could fight."
+door shake | [powerful] So we marched. Me, a skeleton, a frying pan, and four thousand angry neighbors. | rattle@180 happy ; milo@420 angry +sword ; mags@660 angry ; guard@900 angry
+lava tense | [tense] Ren was waiting at the top. With an army of his own. | b@240 blank ; ren@540 blank ; a@840 blank
+lava | [cold] He laughed at me. | milo@250 angry +sword ; ren@760 happy "You brought villagers? To a war?"
+lava close=320 | [proud, quiet] No. I brought my friends. | milo@320 angry
+lava shake | [screaming] And everybody ran at everybody! | milo@200<-100 angry cheer +sword ; mags@430<-250 angry cheer ; b@680<1200 blank ; a@910<1350 blank
+lava shake clang | [thrilled] Mags took out six of them with one swing! | mags@330 happy give ; a@620 shock shake ; b@860 shock shake
+lava | [laughing] Rattle threw his own head. It bit people. | rattle@330 happy cheer ; b@760 shock jump
+lava shake | [screaming, delighted] And somebody let out the giant chicken! | chicken@420 calm ; a@850 shock jump
+lava shake close=540 | [focused, furious] And me? I went for Ren. | milo@540 angry +sword
+lava shake | [in pain] He was faster. Stronger. He had forty-one lives. | milo@280 shock shake ; ren@720 angry give
+lava panel=40_LIVES_LEFT | [exhausted] I took one. He laughed. Forty to go. | milo@250 sad ; ren@760 happy
+lava close=320 | [whispering, focused] Jump. Jump. Rest. It always rests. | milo@320 angry
+lava shake clang | [screaming] And I hit him with everything he ever taught me! | milo@430 angry give +sword ; ren@740 shock shake
+lava | [breathing hard, quiet] He fell. And he didn't get up. He was crying. | milo@280 sad ; ren@740 sad
+lava close=740 | [soft] I asked him why. | ren@740 sad "I didn't want to be alone."
+door panel=ONE_PLAYER_MAY_LEAVE | [torn] The door opened. One seat. I could've walked right out. | milo@330 sad ; ren@760 sad
+door | [crying, sure] I gave Ren my hand. And this time, nobody let go. | milo@400 happy ; ren@680 sad
+dawn shake | [joyful] And we turned that door around! | milo@200 happy cheer ; ren@430 happy cheer ; mags@670 happy cheer ; rattle@900 happy cheer
+dawn | [tearful, smiling] Four thousand people walked home. | kid@180 happy ; a@400 happy ; guard@640 happy ; b@880 happy
+room panel=PLAYERS_ONLINE:_0 | [peaceful] I woke up in my own bed. It was over. | milo@320 happy
+room knock close=320 | [frozen whisper] And then... | milo@320 scared
