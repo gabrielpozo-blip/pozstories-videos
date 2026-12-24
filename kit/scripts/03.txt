@@ -1,0 +1,39 @@
+03 | Don't Let Them Smile
+town shake tags | I won one fight. Now the whole village wants me dead. | poor@200 scared ; mags@560 blank ; kid@780 blank ; guard@940 blank
+town | I ran left. The guard was there. | poor@300<700 scared ; guard@800 blank "Stay with us, traveler."
+town | I ran right. The kid was there. | poor@640<200 scared ; kid@880 blank "Stay with us."
+hall shake | They don't run. They just walk. And they never stop. | poor@200 scared ; guard@620 blank ; mags@880 blank
+hall | I threw my stick at them. It bounced. | poor@250 shock give ; guard@800 blank
+hall | Now I don't even have a stick. | poor@320 sad
+cell | I locked the cell. Then I remembered the hole in the wall. | poor@320 shock
+cell shake | A hand came through it. | poor@200 shock shake ; mags@800 blank
+cell close=760 | It was the bread lady. She was smiling. | mags@760 blank "Nobody leaves."
+cell close=320 | I had nothing. No weapon. Nowhere to run. | poor@320 sad
+cell | So I said the only thing I could think of. | poor@300 sad "Thank you for the bread." ; mags@800 blank
+cell close=760 | And her smile fell off. | mags@760 shock "What did you say?"
+cell | Nobody had ever said that to her. In a hundred years. | poor@300 shock ; mags@800 sad
+cell | The light in her eyes went out. And she started crying. | poor@300 sad ; mags@800 sad "Where am I?"
+cell tense | NPCs can wake up. | poor@300 shock ; mags@800 sad
+hall shake | Then the others broke the door down. | poor@200 shock ; mags@440 shock ; guard@760 blank ; kid@950 blank
+hall close=540 | And Mags stepped in front of me, with a frying pan. | mags@540 calm "He's with me."
+hall shake clang | Clang! I've never loved anyone so much in my life. | poor@200 happy cheer ; mags@480 happy give ; guard@820 shock shake
+lava shake tense | Then the floor cracked open. | poor@200 shock ; gate@740 calm "Two of them awake? Cute."
+lava shake tags | He's huge. And he knows my name. | poor@220 scared ; gate@760 calm "Hello, Milo."
+lava close=320 | I have nine fingers I can feel, and zero weapons. | poor@320 scared
+lava | Rattle threw me his own arm. | poor@300 shock ; rattle@800 happy give "You'll need a hand!"
+lava close=320 | Really? A joke? NOW? | poor@320 angry
+lava shake | The Gatekeeper swung. The whole floor broke. | poor@200 shock shake ; gate@760 calm
+lava | I rolled. I actually rolled! | poor@150<500 happy +stick ; gate@800 calm
+lava | I looked for the pattern. Jump, jump, rest. | poor@220 calm +stick ; gate@760 calm
+lava tense | But he never rested. | poor@220 scared ; gate@760 calm "I'm not a shade, little boy."
+lava shake | He caught me with one hand. | poor@480 shock shake ; gate@760 calm
+lava | Mags hit him with the frying pan. He didn't even feel it. | mags@330 angry give ; gate@760 calm
+lava shake | He threw her into the wall. | mags@150<600 shock ; gate@780 calm
+lava close=320 | And something inside me snapped. | poor@320 angry
+lava shake | I bit him. I bit his giant stone finger! | poor@480 angry give ; gate@760 shock
+lava | He dropped me. He looked confused. | poor@200 angry ; gate@760 shock "Nobody ever bit me before."
+lava shake panel=LIVES_LEFT:_7 | Then he hit me so hard, I died before I landed. | poor@200 shock
+cell | I woke up in my cell. Rattle was there. Mags wasn't. | poor@300 sad ; rattle@800 sad
+cell close=320 | He took her. Because of me. | poor@320 sad
+cell | I cried until I couldn't. Then I stood up. | poor@320 angry
+cell shake close=320 | Teach me to fight. For real this time. | poor@320 angry

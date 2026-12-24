@@ -1,0 +1,38 @@
+02 | The Thing in the Wall
+cell knock close=320 tags | Something is alive inside my wall. | poor@320 scared
+cell | So I did the brave thing. I hid under a blanket. | poor@320 scared shake
+cell knock | It knocked again. Louder. | poor@320 shock
+cell close=320 | I yelled, nobody's home! | poor@320 angry
+cell shake | The bricks blew open. | poor@250 shock ; rattle@800 calm
+cell close=760 | A skeleton leaned in, and looked right at me. | rattle@760 calm "You're a terrible liar."
+cell | I screamed. He screamed. We both kept screaming. | poor@250 shock shake ; rattle@800 shock cheer
+cell | But wait. The guard never screamed. She never screamed. | poor@250 calm ; rattle@800 calm
+cell close=760 | So I asked him. Are you real? | rattle@760 sad "I don't know. Nobody ever asked."
+cell | His name is Rattle. He's been in that wall for years. | poor@300 sad ; rattle@800 calm
+cell tense | He told me how this place works. | poor@300 calm ; rattle@800 calm "A hundred floors. One door out."
+cell show=heart | And if my heart breaks ten times, I turn into one of them. | poor@300 scared ; rattle@800 sad
+cell panel=LIVES_LEFT:_10 | I looked at my own hands. They were shaking. | poor@320 sad
+hall | He said, prove you want to live. Kill one shade. | poor@300 scared +stick ; rattle@800 happy give
+hall shake | I ran at it, yelling. I tripped. | poor@330 shock shake +stick ; slime@800 happy jump
+dark panel=YOU_DIED | And everything went black. | 
+cell shake panel=LIVES_LEFT:_9 | It hurts. Dying here really hurts. | poor@320 shock
+cell close=320 | Then I saw my finger. It was turning gray. | poor@320 scared
+cell close=320 tags panel=LIVES_LEFT:_9 | One finger is already gray. I can't feel it anymore. | poor@320 scared
+cave | So Rattle took me down to his training cave. | poor@300<-150 sad ; rattle@800 happy "Step one. Stop crying."
+cave | Step one took a while. | poor@300 sad ; rattle@800 calm
+cave | He threw rocks. I had to block them. | poor@300 shock shake +stick ; rattle@800 happy give
+cave shake close=320 | I blocked the first one, with my face. | poor@320 sad shake
+hall | I fought the shade again. And I died again. | poor@330 shock +stick ; slime@700 happy jump
+dark panel=LIVES_LEFT:_8 | Eight. | 
+cave | I threw my stick, and told him I quit. | poor@300 angry ; rattle@800 sad
+cave close=760 | He didn't get mad. He just sat down. | rattle@760 sad "The last player said that too."
+cave tense close=320 | The LAST player? | poor@320 shock
+hall | I went back. But this time, I didn't swing. I watched. | poor@300 calm +stick ; slime@800 happy jump
+hall | Jump. Jump. Rest. It always rests. | poor@300 calm +stick ; slime@800 calm
+hall | It jumped once. I dodged. | poor@180<330 scared +stick ; slime@760 happy jump
+hall | It jumped twice. It ripped my shirt. | poor@200 shock shake +stick ; slime@700 happy jump
+hall close=330 | And then, it rested. | poor@330 angry +stick
+hall shake show=coin | I hit it with everything I had left! | poor@330 angry give +stick
+hall | I did it. I actually did it! | poor@540 happy jump
+town | I ran to tell the village. And they were all facing me. | poor@200 shock ; mags@520 blank ; kid@760 blank ; guard@930 blank
+town shake close=600 | They don't like it when a player wins. | mags@600 blank "The dark is hungry."

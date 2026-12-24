@@ -1,0 +1,37 @@
+04 | Again
+cave tags | [exhausted] Rattle hit me two hundred times today. | poor@300 sad shake +stick ; rattle@800 calm give "Again."
+cave | [breathless] I blocked four. Yesterday, I blocked zero. | poor@300 happy +stick ; rattle@800 happy
+cave close=320 | [hurting] My hands are bleeding. I don't care. | poor@320 angry
+cave | [sad, determined] Mags is down there because of me. | poor@300 sad +stick ; rattle@800 sad
+cave | [curious] Then I saw a name, carved into the cave wall. | poor@300 shock ; rattle@800 calm
+cave close=760 | [quiet] I asked him, who's June? | rattle@760 sad "She taught me my name."
+cave | [stunned] June was the last player. She got all the way to floor nine. | poor@300 shock ; rattle@800 sad
+cave tense | [afraid to ask] So I asked. Where is she now? | poor@300 scared ; rattle@800 sad "She ran out of lives."
+cave close=320 | [horrified whisper] She's one of them. She's out there. Smiling. | poor@320 scared
+hall | [fired up] So we went hunting. One shade. Then two. | poor@300 angry give +stick ; slime@800 shock
+hall shake | [excited] I beat three in a row, and I didn't even trip! | poor@400 happy cheer
+hall | [embarrassed] Then I tripped. | poor@540 shock shake
+hall show=sword | [amazed] And I landed on something sharp. A real sword. | poor@300 shock
+hall | [proud, then awkward] I swung it like a hero. It flew out of my hand. | poor@300 shock give ; rattle@800 shock "That was my foot."
+hall panel=LEVEL_2 | [thrilled] And finally, after all that. Level two! | poor@540 happy jump
+lava tense | [nervous] The Gatekeeper sleeps for one hour a day. | poor@300 scared +sword ; rattle@800 calm
+lava close=320 | [determined whisper] We're not going to fight him. We're going to sneak. | poor@320 calm
+lava tense shake | [terrified whisper] I made it six steps. Then I sneezed. | poor@300 shock ; gate@760 calm
+lava shake tags close=740 | [terrified whisper] I sneezed, and one giant eye opened. | gate@740 calm "Bless you."
+lava | [screaming] RUN! | poor@700<250 scared ; rattle@900<450 shock
+lava shake | [panicked, fast] He punched the floor right behind us. | poor@700 shock ; gate@250 calm
+lava tense | [desperate] The stairs were blocked. There was only a hole. | poor@540 scared ; rattle@850 shock
+lava | [scared] Rattle looked at it. I looked at it. | poor@300 scared ; rattle@760 happy "Ladies first."
+dark | [screaming, falling] I hate this game! | poor@440 shock jump ; rattle@760 shock cheer
+cave shake | [groaning in pain] We hit the bottom. Rattle hit it in nine pieces. | poor@300 sad ; rattle@800 calm
+cave | [awkward] I put him back together. Mostly. | poor@300 happy ; rattle@800 shock "Why is my arm a leg?"
+town panel=FLOOR_2 | [amazed whisper] Floor two. It's a city. And it's full of them. | poor@300 shock ; a@640 calm ; b@880 calm
+town | [whispering] Rule one down here. Don't let them see your eyes move. | poor@300 calm ; a@640 calm ; b@880 calm
+town close=320 | [barely breathing] So I walked like them. I smiled like them. | poor@320 happy
+town | [tense whisper] It was working. It was actually working. | poor@400 calm ; a@700 calm ; kid@920 calm
+town close=640 | [heart racing] Then a little kid stopped. | kid@640 calm "You blinked."
+town shake | [terrified] Every single head turned. | poor@200 scared ; kid@480 blank ; a@700 blank ; b@920 blank
+hall | [sprinting, breathless] We ran until we hit a dead end. | poor@700<100 scared ; rattle@900<300 shock
+hall | [hopeful] And there, in the corner, I saw red hair. | poor@300 shock ; mags@800 calm
+hall | [crying with relief] Mags! It's me! It's Milo! | poor@400 happy cheer ; mags@800 calm
+hall shake close=760 | [heartbroken whisper] She turned around. And she smiled. | mags@760 blank "Welcome. Nobody leaves."
