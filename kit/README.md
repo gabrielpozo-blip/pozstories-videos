@@ -3,7 +3,7 @@
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
 2. `python3 series.py scripts/06.txt ../out/06.mp4 --stills` draws every scene into ../out/06.mp4.parts/. Make a contact sheet with `montage` and look at it.
 3. `python3 align.py scripts/06.txt milo06.mp3` matches the recording to the script. Every line must say ok.
-4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video, at least 121 seconds. Run it in the background and poll.
+4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
 ## Script file

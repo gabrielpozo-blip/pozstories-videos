@@ -91,7 +91,7 @@ def speak(story, milo=None):
         sc['seconds'] = round((sc['seconds'] + pad) * M.FPS) / M.FPS
         for at, a in cl: i = int((t + at) * SR); out[i:i + len(a)] += a
         t += sc['seconds']
-    print(f"episode {story['num']}: {t:.1f}s, {len(clips)} scenes, {pad:.2f}s pause added per scene"); return out[:int(t * SR)]
+    print("TOO LONG for YouTube Shorts: cut scenes until it is under 179s") if t > 179 else None; print(f"episode {story['num']}: {t:.1f}s, {len(clips)} scenes, {pad:.2f}s pause added per scene"); return out[:int(t * SR)]
 
 if __name__ == '__main__':
     story = parse(sys.argv[1])
