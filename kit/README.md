@@ -32,9 +32,14 @@ The user asked for this: when a story finishes, he gets the whole story as one v
 ## YouTube
 The daily video also goes to YouTube Shorts. Only if a video is over 175 seconds, add a sped-up copy just for YouTube and put its link in the entry as "youtube_video".
 
+## Order of episodes: lots of variety
+The user asked for this on Dec 25, 2026: a lot of variety. After every finished 3-part story come TWO single episodes, then a new 3-part story, and so on.
+- The singles follow this order, again and again: 1 movie, 2 famous, 3 pokemon, 4 legend. So after one story: movie and famous; after the next: pokemon and legend; then movie and famous again. Look at the last single in stories.json to see which is next.
+- Never repeat a topic, person, movie or legend. Two videos in a row never share the same kind of joke, setting, mood or hook. Every single gets its own narrator voice and look, like a story.
+
 ## Movie episodes
 The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
-- Order: 3-part story, one movie episode, next 3-part story, next movie episode, and so on. Slug movie-NAME, a single part, badge "Movie Night". In stories.json: kind "movie", parts_total 1, plus the movie's title. Never the same movie twice. Don't build a full_video for it.
+- Order: see "Order of episodes". Slug movie-NAME, a single part, badge "Movie Night". In stories.json: kind "movie", parts_total 1, plus the movie's title. Never the same movie twice. Don't build a full_video for it.
 - Pick a movie that is being talked about now (search first): a new release, a sequel or an anniversary, or an all-time favourite. Big, family-friendly blockbusters.
 - It is a comedy talk ABOUT the movie, not a retelling of it. Our host gives wild true behind-the-scenes facts (each checked in two good sources), funny opinions, questions nobody asks, jokes about plot holes and odd choices, and what fans argue about. The premise in one or two sentences is enough; never walk through the plot or act out its scenes, and quote no lines.
 - CLIFFHANGER: keep the craziest true fact for the end and stop right before it ("and what really happened on set that day..."). Last line: "Want to know? Say so in the comments", or a tease of the next story.
@@ -42,7 +47,7 @@ The user asked for this: one single episode that explains a very popular nerdy m
 - The caption may name the movie and use its hashtag. Never suggest that the studio made or approved it. Jokes about the story, never insults about real actors.
 
 ## Famous people episodes
-The user asked for this too: entertaining stories about famous people. They share the single-episode slot with the movie episodes and take turns: wherever the task says "a movie episode", make a movie episode the first time, a famous person episode the next time, then a movie again, and so on (look at the last single episode in stories.json). Slug famous-NAME, one part, badge "True Story", kind "famous". Never the same person twice. No full_video.
+The user asked for this too: entertaining stories about famous people. For when, see "Order of episodes". Slug famous-NAME, one part, badge "True Story", kind "famous". Never the same person twice. No full_video.
 - Only TRUE stories, told funny: the craziest thing that really happened to them, a wild failure before the success, a bet, an escape, an unbelievable coincidence. Check every fact, date and number in at least two good sources. If a tale is only a legend, say so in the video.
 - Best choice: people from history (inventors, explorers, pirates, athletes, artists, kings and queens). A living star only for a harmless, well-documented story that they have told themselves or that was widely reported. No gossip, crime, health, love life, family, politics or religion, nothing embarrassing, and nobody who was under 18 at the time.
 - Never invent words, thoughts or scenes for a real person, and never imitate a voice. Jokes come from our host's reactions and laugh with the person, not at them.
@@ -50,9 +55,10 @@ The user asked for this too: entertaining stories about famous people. They shar
 - Same hook, length and cliffhanger rules as the movie episodes. Caption: may name the person; no wording that suggests they are part of it. "Should I finish it?" only if something is really left to tell.
 
 ## More single-episode ideas
-The user asked for this on Dec 25, 2026. After every finished 3-part story comes one single episode: a famous person's famous moment or a popular movie, taking turns as above.
+The user asked for this on Dec 25, 2026. For when, see "Order of episodes".
 - Movie episodes may also explain the movie: hidden meanings, clues people missed, what the ending could mean, fan theories. Say clearly what is a fact and what is only a theory. The movie rules above still apply: brief premise only, no scene-by-scene retelling, and none of its characters drawn.
-- POKEMON, sometimes: about every fourth single episode takes the movie slot (slug pokemon-TOPIC, kind "pokemon", badge "True Story"). True, checked facts about the games, cards and show, funny questions, strange lore, fan theories (called theories). The narrator may say the names. Never draw a Pokemon, a trainer, a ball, a card design or the logo, also not renamed, disguised or look-alike; no game or show music, sounds or clips. The pictures show our own host and creatures we invent ourselves, clearly different from any real Pokemon.
+- POKEMON episodes (slug pokemon-TOPIC, kind "pokemon", one part, badge "Poke Talk", no full_video). True, checked facts about the games, cards and show, funny questions, strange lore, fan theories (called theories). The narrator may say the names. Never draw a Pokemon, a trainer, a ball, a card design or the logo, also not renamed, disguised or look-alike; no game or show music, sounds or clips. The pictures show our own host and creatures we invent ourselves, clearly different from any real Pokemon.
+- LEGEND episodes (slug legend-NAME, kind "legend", one part, badge "Legend", no full_video): one famous copyright-free character from an old myth, fairy tale, legend or classic book, told in a funny and crazy way in our own words. Say that it is a legend or a story, not a true event.
 - COPYRIGHT-FREE CHARACTERS: when planning a new 3-part story or a single episode, also look for characters in the public domain (old myths, fairy tales, legends, classic books) and use one when it makes a funnier or more gripping story. Before drawing one, check in two good sources that the original work is in the public domain in the United States, and note the work, its year and the sources in stories.json as "public_domain". Use only what is in that original work, drawn in our own style, never a later film or studio version (its costume, colours, names or songs). If it isn't clear, invent our own character. Don't use their names in a way that suggests an official product.
 
 ## Script file
