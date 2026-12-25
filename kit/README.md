@@ -137,6 +137,14 @@ The user asked for this: important events. Slug event-NAME, kind "event", one pa
 - Only true: check every fact, date and number in at least two good sources, invent nothing, show the year on a panel. No recent tragedies, current politics, elections or religious conflict, and no jokes about victims.
 - Pictures: our own host and cast act it out. People from history may appear as simple cartoons in our style; living people aren't drawn.
 
+## History, myths and folklore (the user's wish, Dec 25, 2026)
+He said: anything from history, as long as it is entertaining, and also folklore and myths: Egyptians, Greeks "and everything".
+- HISTORY: any time and any place (this widens "Event episodes"). Take only the most entertaining parts: the craziest moment, the strangest person, the plan that went wrong, the detail nobody believes. No school lesson, no list of dates. The first history video (number 3 of the order at the top) is a true event told this way. All facts checked as in "Event episodes".
+- MYTHS AND FOLKLORE: Egyptian and Greek first, then Norse, Aztec, Maya, Taino and Caribbean, Japanese, African, Celtic and others, plus monsters, ghosts and legends from all over the world. Slug myth-NAME, kind "myth", one part (a big one may be a 3-part story), badge "Myth Time", no full_video for a single.
+- Say clearly that it is a myth or a legend, never sell it as something that happened. Check in two good sources how the old story really goes; where versions differ, choose one and say so in a few words. When real history stands behind a myth, that makes a great twist.
+- Draw gods, heroes and monsters in our own style from the old sources, never like a film, game, comic or show version. No gore, nothing sexual: skip or soften those parts. Be respectful: no jokes against a people or a faith, and leave out figures of religions that are widely followed today.
+- WHEN: the fixed order at the top stays as it is. In the free choice after number 13, about one video in three is history, a myth or folklore, switching between them and between cultures. Never the same culture twice in a row, never the same tale twice.
+
 ## Movie episodes
 The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
 - Order: see "Order of episodes". Slug movie-NAME, a single part, badge "Movie Night". In stories.json: kind "movie", parts_total 1, plus the movie's title. Never the same movie twice. Don't build a full_video for it.
