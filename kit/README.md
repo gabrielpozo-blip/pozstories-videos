@@ -8,6 +8,15 @@
 4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
+## High quality in EVERY video
+The user asked for this on Dec 25, 2026: "do this for every post, I don't want bad quality vids". It holds for every episode: movie, Pokemon, famous person, event and every part of a series. No video goes into the queue before all of this is true:
+- VOICES: every character that speaks has a natural ElevenLabs voice that fits, also the side characters in the speech bubbles. Never the robotic Kokoro voices in a finished video. Record all lines of one side character in one short request (it costs little), align and cut them like the narrator, and add what series.py still needs for this.
+- MOUTHS move with the sound: whoever speaks opens and closes the mouth with the loudness of the recording, also the main character while telling the story.
+- MOTION: smooth, 30 new drawings a second (STEP = 1), unless the style is meant to look like stop motion. Something always moves: camera, gestures, eyes, background. No scene is a still picture.
+- DEPTH AND LIGHT: several layers that move at different speeds, light and shadow that fit the place, rich backgrounds, and pictures that show what is being said (props, small actions), not only characters standing there.
+- SHARP: 1080x1920, encoded with -preset medium -crf 17 or 18 (under 95 MB), sound 192k, clear voice, music quieter than the voice.
+- CHECK: look at 10 frames at full size and at one 3-second piece frame by frame, and listen to the whole video. Fix anything blurry, covered, jerky, robotic or boring. If time or credits run short, make fewer scenes, never worse ones.
+
 ## A story with its own style
 Line 1 of the script may be `number or badge | title | style_NAME`: series.py then draws with kit/style_NAME.py (see style_doomsday.py: CAST, VOICE, SPEED, background, draw, render_scene, soundtrack). Too long? Cut the weakest lines from the script and the cuts.json together, or set TEMPO=1.2 (the default is 1.1). Up to 47 scenes with several speech bubbles fit into 175 seconds.
 
