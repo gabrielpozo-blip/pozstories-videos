@@ -32,6 +32,15 @@ The user asked for this: when a story finishes, he gets the whole story as one v
 ## YouTube
 The daily video also goes to YouTube Shorts. Only if a video is over 175 seconds, add a sped-up copy just for YouTube and put its link in the entry as "youtube_video".
 
+## Movie episodes
+The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
+- Order: 3-part story, one movie episode, next 3-part story, next movie episode, and so on. Slug movie-NAME, a single part, badge "Movie Night". In stories.json: kind "movie", parts_total 1, plus the movie's title. Never the same movie twice. Don't build a full_video for it.
+- Pick a movie that is being talked about now (search first): a new release, a sequel or an anniversary, or an all-time favourite. Big, family-friendly blockbusters.
+- Tell it in our own words, as a joking friend who can't believe this plot: the set-up, the craziest turns, jokes about plot holes and odd choices, a few true behind-the-scenes facts (each checked in two good sources). Don't quote lines from the movie. Don't retell it scene by scene: pick the 5 or 6 wildest moments. Everything said about the plot must be true.
+- CLIFFHANGER: stop right before the biggest moment ("and then he opens the door, and...") and don't give the ending away. Last line: "Want me to finish it? Say so in the comments", or a tease of the next story.
+- PICTURES: everything drawn is our own. The host is an original character of ours, with original friends who react and act out the jokes, and generic places and props (space, a swamp, a city, a castle, popcorn, a cinema seat). Never draw the movie's characters, costumes, masks, weapons, ships, logos, title lettering or poster, also not in blocky, disguised or renamed form. No clips, no screenshots, no music or sound effects from the movie, no imitation of an actor's voice. The narrator says the names; the pictures show our own cast.
+- The caption may name the movie and use its hashtag. Never suggest that the studio made or approved it. Jokes about the story, never insults about real actors.
+
 ## Script file
 Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
 - places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home
