@@ -8,15 +8,13 @@
 4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
-## Special requests for December 26 and 27, 2026 (this beats the usual order, also the order in the task's own prompt)
+## Special requests for December 26 to 28, 2026 (this beats the usual order, also the order in the task's own prompt)
 The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday.
 - Follow "Movie episodes" below. Search first: what is out, what people are talking about, and true, checked behind-the-scenes facts. Label theories as theories and rumours as rumours.
 - NO SPOILERS for the new film: nothing about its plot turns, deaths, surprise appearances or ending. Use what the trailers and official announcements showed, the making of it, the earlier films, and what fans argue about.
 - The usual rule stands: no Marvel character, costume, mask, logo or look-alike is drawn; our own host and cast act out the jokes.
-- SUNDAY, DEC 27, 2026: the user also asked for a single POKEMON episode right after the Doomsday one (slug pokemon-TOPIC). Follow the POKEMON rules under "More single-episode ideas": talk about it, never draw a Pokemon or a look-alike.
-- Afterwards: Dec 28 starts a new 3-part story. The movie and pokemon turns are then used, so the two singles after that story are famous and legend; the two after the next story are movie and pokemon, then famous and legend again, and so on.
-- If one of these two videos could not be made on its day, make it the next day and move everything after it by one day.
-- Once both are made, only the "Afterwards" line still counts, and it also beats the singles order in the task's prompt.
+- Then, as the user asked later the same day (this replaces the Pokemon episode first planned for Dec 27): Dec 27 is a FAMOUS person episode, Dec 28 an important EVENT episode, and Dec 29 starts a new 3-part story.
+- If one of these videos could not be made on its day, make it the next day and move everything after it by one day.
 
 ## New voice and new main character for every story
 The user asked for this: now that Milo is finished, switch it up.
@@ -43,9 +41,16 @@ The user asked for this: when a story finishes, he gets the whole story as one v
 The daily video also goes to YouTube Shorts. Only if a video is over 175 seconds, add a sped-up copy just for YouTube and put its link in the entry as "youtube_video".
 
 ## Order of episodes: lots of variety
-The user asked for this on Dec 25, 2026: a lot of variety. After every finished 3-part story come TWO single episodes, then a new 3-part story, and so on.
-- The singles follow this order, again and again: 1 movie, 2 famous, 3 pokemon, 4 legend. So after one story: movie and famous; after the next: pokemon and legend; then movie and famous again. Look at the last single in stories.json to see which is next.
-- Never repeat a topic, person, movie or legend. Two videos in a row never share the same kind of joke, setting, mood or hook. Every single gets its own narrator voice and look, like a story.
+The user asked for this on Dec 25, 2026. One round is: three single episodes, one a day, then a new 3-part story. Then the next round, and so on.
+- The three singles, in this order: 1 MOVIE, 2 FAMOUS person, 3 important EVENT. In every second round a POKEMON episode takes the movie's place. The first round (Dec 26, 2026) has the movie.
+- Look at stories.json to see what is next. Copyright-free characters (see below) are used in the 3-part stories.
+- Never repeat a topic, person, movie or event. Two videos in a row never share the same kind of joke, setting, mood or hook. Every single gets its own narrator voice and look, like a story.
+
+## Event episodes
+The user asked for this: important events. Slug event-NAME, kind "event", one part, badge "It Really Happened", no full_video.
+- One real, important or unbelievable event from history (a discovery, a first, an escape, a great mistake, a record, a strange day that changed the world), told funny and gripping, with a cliffhanger. One that fits the day's date is a bonus.
+- Only true: check every fact, date and number in at least two good sources, invent nothing, show the year on a panel. No recent tragedies, current politics, elections or religious conflict, and no jokes about victims.
+- Pictures: our own host and cast act it out. People from history may appear as simple cartoons in our style; living people aren't drawn.
 
 ## Movie episodes
 The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
@@ -68,7 +73,6 @@ The user asked for this too: entertaining stories about famous people. For when,
 The user asked for this on Dec 25, 2026. For when, see "Order of episodes".
 - Movie episodes may also explain the movie: hidden meanings, clues people missed, what the ending could mean, fan theories. Say clearly what is a fact and what is only a theory. The movie rules above still apply: brief premise only, no scene-by-scene retelling, and none of its characters drawn.
 - POKEMON episodes (slug pokemon-TOPIC, kind "pokemon", one part, badge "Poke Talk", no full_video). True, checked facts about the games, cards and show, funny questions, strange lore, fan theories (called theories). The narrator may say the names. Never draw a Pokemon, a trainer, a ball, a card design or the logo, also not renamed, disguised or look-alike; no game or show music, sounds or clips. The pictures show our own host and creatures we invent ourselves, clearly different from any real Pokemon.
-- LEGEND episodes (slug legend-NAME, kind "legend", one part, badge "Legend", no full_video): one famous copyright-free character from an old myth, fairy tale, legend or classic book, told in a funny and crazy way in our own words. Say that it is a legend or a story, not a true event.
 - COPYRIGHT-FREE CHARACTERS: when planning a new 3-part story or a single episode, also look for characters in the public domain (old myths, fairy tales, legends, classic books) and use one when it makes a funnier or more gripping story. Before drawing one, check in two good sources that the original work is in the public domain in the United States, and note the work, its year and the sources in stories.json as "public_domain". Use only what is in that original work, drawn in our own style, never a later film or studio version (its costume, colours, names or songs). If it isn't clear, invent our own character. Don't use their names in a way that suggests an official product.
 
 ## Script file
