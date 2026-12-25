@@ -7,9 +7,9 @@
 - NO ASKING: the user does not want to be asked before a video is made or posted. Make it, check it, queue it.
 - TELL HIM ABOUT VOICE CREDITS (the user asked on Dec 25, 2026): check account_get_usage at the start and the end of each run. When fewer than 25000 credits are left, begin the final message with it: "Voice credits are almost out: N left, about X more videos." Say it in every run until there are more. If there are too few to finish the next video, start no recording, make nothing, and say "Voice credits are out. No new videos until you add credits or connect another account." He connects accounts himself; never do it for him.
 - Work down this list. The next video is the first one that is not in stories.json as done:
-  1. movie-doomsday (Dec 26 noon, ALREADY MADE and queued)
-  2. FAMOUS person episode (Dec 26, 7 pm)
-  3. EVENT episode
+  1. movie-doomsday (moved by the user to Dec 25, 7 pm, ALREADY MADE and queued)
+  2. FAMOUS person episode (Dec 26, noon)
+  3. EVENT episode (Dec 26, 7 pm)
   4. to 6. the new 3-part story, parts 1, 2 and 3
   7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
 - AFTER number 13 the choice is free (the user: "you decide, whatever videos could become popular"). No fixed rounds any more. Each time, look at the views of our own videos and search what is popular now, and choose the idea with the best chance: any kind in this file or a new one, a single or a 3-part story.
