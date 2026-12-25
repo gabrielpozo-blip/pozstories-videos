@@ -5,6 +5,7 @@
 - The making task runs twice a day, about 5:17 am for the noon slot and about 1:17 pm for the 7 pm slot. Each run makes exactly ONE video, for its own slot. Stop as "nothing to make" only if THIS slot already has an entry in queue.json, not because the other slot of the day has one.
 - If the noon video is not ready by 11:45, or the 7 pm video by 18:45, it takes the next free slot. Nothing is skipped, everything after it moves back one slot. A full story after part 3 must be pushed before that same deadline.
 - NO ASKING: the user does not want to be asked before a video is made or posted. Make it, check it, queue it.
+- TELL HIM ABOUT VOICE CREDITS (the user asked on Dec 25, 2026): check account_get_usage at the start and the end of each run. When fewer than 25000 credits are left, begin the final message with it: "Voice credits are almost out: N left, about X more videos." Say it in every run until there are more. If there are too few to finish the next video, start no recording, make nothing, and say "Voice credits are out. No new videos until you add credits or connect another account." He connects accounts himself; never do it for him.
 - Work down this list. The next video is the first one that is not in stories.json as done:
   1. movie-doomsday (Dec 26 noon, ALREADY MADE and queued)
   2. FAMOUS person episode (Dec 26, 7 pm)
