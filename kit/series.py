@@ -27,16 +27,22 @@ CAST = {
 }
 VOICE = dict(ren='am_michael', sky='af_bella', guard='am_onyx', mags='bf_emma', rattle='am_fenrir', slime='am_puck', gate='bm_lewis', kid='af_sky', milo='am_puck', poor='am_puck', bo='bm_george', vince='am_onyx', nia='af_heart', a='af_bella', b='am_michael')
 SPEED = dict(ren=1.08, sky=1.08, guard=1.0, mags=1.05, rattle=1.12, slime=1, gate=.85, kid=1.1, milo=1.08, poor=1.12, bo=.98, vince=1.0, nia=1.08, a=1.1, b=1.1)
-MOODS = {'sad', 'happy', 'shock', 'calm', 'scared', 'angry', 'blank'}; ACTS = {'idle', 'talk', 'give', 'cheer', 'jump', 'shake'}
+MOODS = {'sad', 'happy', 'shock', 'calm', 'scared', 'angry', 'blank'}; ACTS = {'run', 'idle', 'talk', 'give', 'cheer', 'jump', 'shake'}
+
+def use_style(name):
+    """Line 1 'number | title | style_x' draws the story with style_x.py (CAST, VOICE, SPEED, background, draw, render_scene, soundtrack) instead of Milo's look."""
+    global M, CAST, VOICE, SPEED
+    import importlib; M = importlib.import_module(name); CAST, VOICE, SPEED = M.CAST, M.VOICE, M.SPEED
 
 def parse(path):
     if '+' in path:  # 'dungeon/03.txt+dungeon/04.txt@3' joins files into one episode numbered 3
         files, num = path.split('@'); S = [parse(f) for f in files.split('+')]; sc = [s for x in S for s in x['scenes']]
         for s in sc: s['badge'] = f'Episode {num}' if num.isdigit() else num  # '@The Title' shows the title: used for the full story
         return dict(title=S[0]['title'], num=num, cast=CAST, scenes=sc, counts=[len(x['scenes']) for x in S])
-    L = [l.strip() for l in open(path) if l.strip() and not l.startswith('#')]; num, title = [p.strip() for p in L[0].split('|')]; scenes = []
+    L = [l.strip() for l in open(path) if l.strip() and not l.startswith('#')]; num, title, *style = [p.strip() for p in L[0].split('|')]; scenes = []
+    if style: use_style(style[0])
     for l in L[1:]:
-        place, cap, cast = [p.strip() for p in l.split('|')]; tone = re.match(r'\[[^\]]*\]\s*', cap); cap = cap[tone.end():] if tone else cap; p = place.split(); sc = dict(place=p[0], caption=cap, tone=tone[0].strip() if tone else '', cast=[], badge=f'Episode {num}', tags=True)
+        place, cap, cast = [p.strip() for p in l.split('|')]; tone = re.match(r'\[[^\]]*\]\s*', cap); cap = cap[tone.end():] if tone else cap; p = place.split(); sc = dict(place=p[0], caption=cap, tone=tone[0].strip() if tone else '', cast=[], badge=f'Episode {num}' if num.isdigit() else num, tags=True)
         for f in p[1:]:
             if f.startswith('show='): sc['show'] = f[5:]
             elif f.startswith('close='): sc['close'] = int(f[6:])

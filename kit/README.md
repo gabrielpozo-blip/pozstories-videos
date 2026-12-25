@@ -8,8 +8,11 @@
 4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
+## A story with its own style
+Line 1 of the script may be `number or badge | title | style_NAME`: series.py then draws with kit/style_NAME.py (see style_doomsday.py: CAST, VOICE, SPEED, background, draw, render_scene, soundtrack). Too long? Cut the weakest lines from the script and the cuts.json together, or set TEMPO=1.2 (the default is 1.1). Up to 47 scenes with several speech bubbles fit into 175 seconds.
+
 ## Special requests for December 26 to 28, 2026 (this beats the usual order, also the order in the task's own prompt)
-The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday.
+The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday. ALREADY MADE on Dec 25 and in the queue: do not make it again.
 - Follow "Movie episodes" below. Search first: what is out, what people are talking about, and true, checked behind-the-scenes facts. Label theories as theories and rumours as rumours.
 - NO SPOILERS for the new film: nothing about its plot turns, deaths, surprise appearances or ending. Use what the trailers and official announcements showed, the making of it, the earlier films, and what fans argue about.
 - The usual rule stands: no Marvel character, costume, mask, logo or look-alike is drawn; our own host and cast act out the jokes.

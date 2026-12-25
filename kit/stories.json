@@ -1,1 +1,14 @@
-[]
+[
+ {
+  "slug": "movie-doomsday",
+  "title": "Doomsday Chaos",
+  "kind": "movie",
+  "movie": "Avengers: Doomsday",
+  "premise": "Poppy, a piece of popcorn living under cinema seat 12, tells the wild true making of the film until the vacuum comes. Open cliffhanger: what the boss of Marvel did after Mark Ruffalo streamed a premiere by accident (he hugged him and called it genius: more press than the premiere).",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+  "look": "layered paper cut-outs with white edges, stop-motion wobble, torn paper captions (style_doomsday.py)",
+  "why_it_should_work": "the most talked-about film of the week, fast jokes, true facts, no spoilers"
+ }
+]

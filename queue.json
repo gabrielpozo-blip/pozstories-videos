@@ -1,16 +1,22 @@
 [
  {
-  "episode": 2,
-  "post_at": "2026-12-24T20:30:00-04:00",
-  "video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-02.mp4",
-  "caption": "Something is alive inside my wall 💀 Episode 2. Would you open it? Follow for Episode 3 #storytime #aistory #animation #gaming #fyp"
+   "episode": 2,
+   "post_at": "2026-12-24T20:30:00-04:00",
+   "video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-02.mp4",
+   "caption": "Something is alive inside my wall 💀 Episode 2. Would you open it? Follow for Episode 3 #storytime #aistory #animation #gaming #fyp"
  },
  {
-  "episode": 3,
-  "post_at": "2026-12-25T12:00:00-04:00",
-  "video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-03.mp4",
-  "caption": "I finally found a REAL person. I wish I hadn't 😨 Episode 3, THE FINALE #storytime #aistory #animation #gaming #fyp",
-  "youtube_video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-03-youtube.mp4",
-  "full_video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/milo-full-story.mp4"
+   "episode": 3,
+   "post_at": "2026-12-25T12:00:00-04:00",
+   "video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-03.mp4",
+   "caption": "I finally found a REAL person. I wish I hadn't 😨 Episode 3, THE FINALE #storytime #aistory #animation #gaming #fyp",
+   "youtube_video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/episode-03-youtube.mp4",
+   "full_video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/milo-full-story.mp4"
+ },
+ {
+   "episode": "movie-doomsday",
+   "post_at": "2026-12-26T12:00:00-04:00",
+   "video": "https://raw.githubusercontent.com/gabrielpozo-blip/pozstories-videos/main/movie-doomsday.mp4",
+   "caption": "An actor read the Avengers: Doomsday script. It had NO ENDING 😳 No spoilers. Should I finish it? Tell me in the comments #storytime #aistory #fyp #avengersdoomsday #movietok"
  }
 ]
