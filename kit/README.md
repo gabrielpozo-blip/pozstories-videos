@@ -12,12 +12,13 @@
   3. EVENT episode (Dec 26, 7 pm)
   4. to 6. the new 3-part story, parts 1, 2 and 3
   7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
-- AFTER number 13: SETS OF SIX VIDEOS, topics and order are free (the user, Dec 25, 2026: "you can decide whatever topic you want", in any order, but cover all topics within six videos). Every set of six holds:
+- AFTER number 13: SETS OF SEVEN VIDEOS, topics and order are free (the user, Dec 25, 2026: "you can decide whatever topic you want", in any order, but cover all topics in every set; it was six videos until he added the what-if videos). Every set of seven holds:
   - one new 3-part story (3 videos, its parts directly after each other)
     NEVER INTERRUPT A STORY (the user insists, for every story, also numbers 4 to 6): after part 1 the very next video is part 2, and after that part 3. No history, anime, movie or other video in between, also when a part is late: then the story waits for its part and nothing else takes its place.
   - one ANIME video (in some sets Pokemon, games or cartoons instead)
   - one MOVIE or SHOW video (in some sets a famous person or another pop culture hot take instead)
   - one PROFESSOR TICK video: true HISTORY, a MYTH or FOLKLORE tale, ANIMALS or PLANTS (take turns, never the same of these twice in a row)
+  - one WHAT IF video (see "What if videos")
   Choose the order anew for each set, so that it does not feel like a pattern. For each video look at the views of our own videos and at what is popular now, and take the idea with the best chance. Note "set" (1, 2, 3...) for each entry in stories.json, so that the next run sees what the set still needs.
 - NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime, and the stories with Milo) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
 
@@ -75,7 +76,7 @@ The user asked for these seven single episodes on Dec 25, 2026. They come after 
 ## The cast of a story
 - Main character and narrator of every made-up story: Milo, with his own voice (see "One fixed host for each section"). This replaces the older wish for a new main character in every story.
 - Everybody around him is new in every story: friends, enemies, animals, each with a fitting new ElevenLabs voice, kept for all 3 parts and saved in stories.json.
-- Episodes without a fixed host (famous people, versus, Pokemon talk) get a new character and a new voice, never one already used in stories.json.
+- Episodes without a fixed host (famous people, what if, versus, Pokemon talk) get a new character and a new voice, never one already used in stories.json.
 
 ## One fixed host for each section
 **Check this before writing any script, every time: HISTORY, MYTHS, ANIMALS and PLANTS = Professor Tick. MOVIES = Poppy. ANIME = Onzo. STORIES (every 3-part story and every random made-up story, also the creepy ones) = MILO.** (The user repeated this on Dec 25, 2026: "he should always be the main character, because that's my main character".)
@@ -149,7 +150,7 @@ He said: anything from history, as long as it is entertaining, and also folklore
 - MYTHS AND FOLKLORE: Egyptian and Greek first, then Norse, Aztec, Maya, Taino and Caribbean, Japanese, African, Celtic and others, plus monsters, ghosts and legends from all over the world. Slug myth-NAME, kind "myth", one part (a big one may be a 3-part story), badge "Myth Time", no full_video for a single.
 - Say clearly that it is a myth or a legend, never sell it as something that happened. Check in two good sources how the old story really goes; where versions differ, choose one and say so in a few words. When real history stands behind a myth, that makes a great twist.
 - Draw gods, heroes and monsters in our own style from the old sources, never like a film, game, comic or show version. No gore, nothing sexual: skip or soften those parts. Be respectful: no jokes against a people or a faith, and leave out figures of religions that are widely followed today.
-- WHEN: the fixed order at the top stays as it is. After number 13, one video in every set of six, see the top. Never the same culture twice in a row, never the same tale twice.
+- WHEN: the fixed order at the top stays as it is. After number 13, one video in every set of seven, see the top. Never the same culture twice in a row, never the same tale twice.
 
 ## Animals and plants with Professor Tick
 The user asked for this on Dec 25, 2026: Professor Tick also tells stories about animals, facts about them and interesting things people might not know, and the same with plants. Slugs animal-NAME and plant-NAME, kind "animal" or "plant", one part, badge "Wild But True", no full_video.
@@ -158,6 +159,14 @@ The user asked for this on Dec 25, 2026: Professor Tick also tells stories about
 - Draw the animals and plants as our own characters with big feelings, but with the real body and colours, so that people recognise them. Not like a known cartoon animal. No gore: hunting and eating are shown funny or only hinted at.
 - Never make a dangerous thing look safe to try: no touching wild animals, no eating or using wild plants, no home remedies.
 - Never the same animal or plant twice.
+
+## What if videos
+The user asked for this on Dec 25, 2026: theoretical things that might happen, played out step by step. His example: your car races a cop car. Who is quicker? Yours is, but it burns all its gas, and then the police catches you. Slug whatif-TOPIC, kind "whatif", one part, badge "What If?", no full_video.
+- The first one is his: whatif-car-vs-cop. Your car is faster, you pull away, you celebrate, the needle drops, the engine dies, and here comes the siren.
+- HOW IT WORKS: one clear question in the first two seconds, two sides or one crazy choice, then it plays out like a race: who leads, what goes wrong, who leads now. The answer everybody expects turns out wrong because of a real thing nobody thought of (gas, heat, weight, sleep, hunger, radio). End with the winner and a question for the comments.
+- The situation is made up, the reasons are true: speeds, fuel, distances, strength and time are checked in two good sources and shown on a panel. Say "in theory" and say what was assumed. Never invent a number.
+- Kinds: car against anything, animal against animal, you against a thousand chickens, last one awake, stuck in a lift, the Earth stops for a second, a normal person in ancient Rome. Never the same kind twice in a row.
+- Everything is a cartoon with our own cast. No real car brands or logos, no real people. Never a guide: no real tips for getting away from the police, breaking the law or doing something dangerous, and whoever does it pays for it in a funny way. No gore, nothing about real attacks, wars or disasters.
 
 ## Movie episodes
 The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
