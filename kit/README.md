@@ -14,6 +14,7 @@
   7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
 - AFTER number 13: SETS OF SIX VIDEOS, topics and order are free (the user, Dec 25, 2026: "you can decide whatever topic you want", in any order, but cover all topics within six videos). Every set of six holds:
   - one new 3-part story (3 videos, its parts directly after each other)
+    NEVER INTERRUPT A STORY (the user insists, for every story, also numbers 4 to 6): after part 1 the very next video is part 2, and after that part 3. No history, anime, movie or other video in between, also when a part is late: then the story waits for its part and nothing else takes its place.
   - one ANIME video (in some sets Pokemon, games or cartoons instead)
   - one MOVIE or SHOW video (in some sets a famous person or another pop culture hot take instead)
   - one HISTORY, MYTH or FOLKLORE video (take turns between true history and myths)
