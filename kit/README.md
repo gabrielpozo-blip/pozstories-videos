@@ -72,6 +72,12 @@ The user asked for this: now that Milo is finished, switch it up.
 - Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
 - Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
 
+## Characters as good as Poppy, Milo, Gus and Chip
+The user said this on Dec 25, 2026: Poppy, Milo and the others don't have to be the main characters, but every new character has to be as good as they are.
+- Make new characters for every story, each with: a simple shape you know at once, even tiny; big, expressive eyes and a clear mouth; strong colours; one special thing (Poppy's 3D glasses, Gus's straw, Milo's red shirt); a funny personality in one sentence (Gus: a tired, flat soda; Chip: scared of everything); and a voice that fits.
+- A group needs contrast: different shapes, sizes, colours and tempers that make each other funny.
+- Test: put the new cast side by side with Poppy and Gus (style_doomsday.py). If they look plainer or duller, redraw them before going on.
+
 ## New animation style for every story
 The user asked for this: change the animation in every story, not only the characters.
 - Every new story gets its own animation style, clearly different at first glance from Milo's blocky dungeon look and from every earlier story. Change how the characters are built (for example round and soft, paper cut-outs, stick figures with big heads, pixel art, clay-like, comic-book ink, shadow puppets, chalk on a board), the colours and light, the backgrounds, the way they move (bouncy, snappy, floaty, stop-motion), the camera moves and scene changes, and the caption style.
