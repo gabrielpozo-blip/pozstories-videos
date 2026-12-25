@@ -1,48 +1,48 @@
 Movie Night | Doomsday Chaos | style_doomsday
-floor shake close=540 | [urgent, amazed] An actor read the Avengers: Doomsday script. He says it had no ending! | pop@540 shock
-cinema panel=NO_ENDING? | [incredulous] One of the biggest movies ever. No. Ending. | pop@300 shock ; gus@780 calm "Same as my divorce."
+floor shake close=540 hook panel=NO_ENDING! late pages | [urgent, amazed] An actor read the Avengers: Doomsday script. He says it had no ending! | pop@540 shock
+cinema panel=NO_ENDING? | [incredulous] One of the biggest movies ever. No. Ending. | pop@300 shock then:sad ; gus@780 calm "Same as my divorce."
 floor | [proud, cheeky] I know everything about movies. I live under seat twelve. | pop@540 happy cheer
-floor | [cheerful, then a bit embarrassed] I'm Poppy. I'm popcorn. Somebody dropped me in 2019. | pop@540<-150 happy
-floor | [deadpan] This is Gus. He's a flat soda. Inside and out. | pop@280 happy ; gus@740 sad "I used to have bubbles."
-floor | [whispering, playful] And Chip is scared of everything. | pop@280 calm ; chip@740 scared "Who said that?"
+floor | [cheerful, then a bit embarrassed] I'm Poppy. I'm popcorn. Somebody dropped me in 2019. | pop@540<-150 happy then:sad
+floor bubbles | [deadpan] This is Gus. He's a flat soda. Inside and out. | pop@280 happy ; gus@740 sad "I used to have bubbles."
+floor | [whispering, playful] And Chip is scared of everything. | pop@280 calm ; chip@740 scared then:shock "Who said that?"
 cinema | [reassuring] Don't worry, no spoilers. I'm salty, not evil. | pop@540 happy
-burst panel=$365,000,000 | [excited] Opening weekend? Three hundred sixty-five million dollars. Just in America! | pop@540 shock jump
-burst | [shouting happily] That's the biggest opening in American history! | pop@280 happy cheer ; gus@760 calm "I cost six dollars. No refills."
-studio shake | [gossipy] But how they made it? Pure chaos. | pop@240 happy ; clap@780 scared shake
-chairs | [building up] First, they announced the actors. By showing chairs. | pop@200 calm ; star@800 happy
+burst panel=$365,000,000 money | [excited] Opening weekend? Three hundred sixty-five million dollars. Just in America! | pop@540 shock then:happy jump
+burst money | [shouting happily] That's the biggest opening in American history! | pop@280 happy cheer ; gus@760 calm "I cost six dollars. No refills."
+studio shake sparks | [gossipy] But how they made it? Pure chaos. | pop@240 happy then:shock ; clap@780 scared shake
+chairs | [building up] First, they announced the actors. By showing chairs. | pop@200 calm then:shock ; star@800 happy
 chairs close=540 | [flat, confused] Not the actors. Chairs. With names on the back. | pop@540 calm
-chairs panel=5_HOURS_27_MINUTES | [disbelief] One chair at a time. For five and a half hours! | pop@300 shock ; chip@780 scared
+chairs panel=5_HOURS_27_MINUTES clock | [disbelief] One chair at a time. For five and a half hours! | pop@300 shock ; chip@780 scared
 chairs | [laughing] The movie is two and a half hours. The chairs were longer! | pop@300 happy jump ; gus@780 calm "The chairs had better pacing."
-burst panel=275_MILLION_VIEWS | [amazed] Two hundred seventy-five million views. For furniture! | pop@540 shock
-floor | [sad, then funny] So we livestreamed our chair. | pop@260 happy +phone ; gus@740 sad "One viewer. It's my mom."
-desk | [juicy gossip] Now, that script. One actor says the plot changed a thousand times. | pop@230 shock ; pen@760 scared shake
-desk shake | [fast, panicking] New page! New page! New page! | pen@540 scared jump +script
-desk panel=CODE_NAMES | [sneaky whisper] Some pages even used code names, to hide secret characters. | pop@260 calm ; pen@780 happy
-desk | [pretending to be serious] Imagine reading your big emotional scene like that. | star@280 shock +script ; pen@780 calm "It says you hug... Potato."
-studio | [impressed] And Thor's big speech? Written the day before they filmed it. | pop@240 shock ; clap@780 happy
-studio | [teasing] The day before! That's not a script. That's my homework. | pop@280 happy ; chip@760 happy "I do mine on the bus!"
-burst | [warm, emotional] Robert Downey Junior was Iron Man for eleven years. | star@540 happy cheer
-floor | [sniffling] The greatest hero. I cried. And I'm made of salt. | pop@300 sad ; gus@760 sad
-board tense | [suspicious] So who did they pick to play the villain, Doctor Doom? | pop@300 calm ; chip@780 scared
-board shake close=540 | [screaming with laughter] THE SAME GUY! | pop@540 shock jump
-home | [laughing, outraged] That's like Santa coming back to rob your house! | pop@160 shock ; chip@440 scared "He knows about the CHIMNEY!" ; santa@850 happy +sack
-board panel=FAN_THEORY_1 | [mysterious] Fans went crazy with theories. One: he's an evil Iron Man. | pop@300 calm ; chip@780 scared
-board panel=FAN_THEORY_2 | [mysterious, faster] Two: Doom stole his face. | pop@300 shock ; chip@780 shock
-board panel=POPPY'S_THEORY | [very confident] Three, my theory: he just missed the free snacks. | pop@300 happy cheer ; gus@780 calm
+burst panel=275_MILLION_VIEWS hearts | [amazed] Two hundred seventy-five million views. For furniture! | pop@540 shock then:happy
+floor live | [sad, then funny] So we livestreamed our chair. | pop@260 happy then:sad +phone ; gus@740 sad "One viewer. It's my mom."
+desk pages | [juicy gossip] Now, that script. One actor says the plot changed a thousand times. | pop@230 shock ; pen@760 scared shake
+desk shake pages | [fast, panicking] New page! New page! New page! | pen@540 scared jump +script
+desk panel=CODE_NAMES pages | [sneaky whisper] Some pages even used code names, to hide secret characters. | pop@260 calm ; pen@780 happy
+desk pages | [pretending to be serious] Imagine reading your big emotional scene like that. | star@280 shock then:sad +script ; pen@780 calm "It says you hug... Potato."
+studio bolt | [impressed] And Thor's big speech? Written the day before they filmed it. | pop@240 shock ; clap@780 happy
+studio pages | [teasing] The day before! That's not a script. That's my homework. | pop@280 happy ; chip@760 happy "I do mine on the bus!"
+burst sparks | [warm, emotional] Robert Downey Junior was Iron Man for eleven years. | star@540 happy cheer
+floor dim | [sniffling] The greatest hero. I cried. And I'm made of salt. | pop@300 sad ; gus@760 sad
+board tense | [suspicious] So who did they pick to play the villain, Doctor Doom? | pop@300 calm then:shock ; chip@780 scared
+board shake close=540 sparks | [screaming with laughter] THE SAME GUY! | pop@540 shock jump
+home | [laughing, outraged] That's like Santa coming back to rob your house! | pop@160 shock ; chip@440 scared then:shock "He knows about the CHIMNEY!" ; santa@850 happy +sack
+board panel=FAN_THEORY_1 | [mysterious] Fans went crazy with theories. One: he's an evil Iron Man. | pop@300 calm then:scared ; star@780 happy then:angry
+board panel=FAN_THEORY_2 steal | [mysterious, faster] Two: Doom stole his face. | pop@270 shock ; star@760 shock
+board panel=POPPY'S_THEORY donuts | [very confident] Three, my theory: he just missed the free snacks. | pop@300 happy cheer ; gus@780 calm
 cinema | [teasing] I won't say who's right. Go watch it. Buy popcorn! | pop@540 happy
-cinema close=540 | [slow realization, horror] Wait. No. Don't buy popcorn. | pop@540 scared
+cinema close=540 tense | [slow realization, horror] Wait. No. Don't buy popcorn. | pop@540 scared then:shock
 office panel=THE_EARLY_2000s | [storytelling] Go back. Years before Iron Man. | pop@540 calm
-office | [storytelling, faster] Another studio is making a Fantastic Four movie. | clap@300 happy ; pen@780 happy
+office flashes | [storytelling, faster] Another studio is making a Fantastic Four movie. | clap@300 happy ; pen@780 happy
 office tense | [slowly, delighted] And the man who made Iron Man says somebody already met about playing Doom. | clap@250 calm ; star@760<1230 happy
-office shake close=540 | [shouting each word] Robert! Downey! Junior! | star@540 happy cheer
-office | [laughing] He didn't get it. So he became Iron Man instead. | star@300 sad ; clap@780 calm "We'll call you."
-burst panel=20_YEARS_LATER | [triumphant] And about twenty years later... they called! | star@300 shock +phone ; gus@790 calm "Longest job interview ever."
+office shake close=540 sparks flashes | [shouting each word] Robert! Downey! Junior! | star@540 happy cheer
+office dim | [laughing] He didn't get it. So he became Iron Man instead. | star@300 sad ; clap@780 calm "We'll call you."
+burst panel=20_YEARS_LATER ring | [triumphant] And about twenty years later... they called! | star@300 shock then:happy +phone ; gus@790 calm "Longest job interview ever."
 premiere tense | [low, juicy] But the craziest story is about spoilers. | pop@540 calm
-premiere | [storytelling] A Marvel premiere, in 2017. Mark Ruffalo, the Hulk, goes live on his phone. | star@540 happy +phone
-premiere | [nervous laugh] The movie starts. He puts the phone in his pocket. | star@540 calm
-burst panel=STILL_LIVE | [horrified] He never turned it off! | pop@300 shock ; chip@780 scared
-cinema | [amazed, giggling] Thousands of people heard the first ten minutes. For free! | kid@200 happy jump ; kid@420 happy ; kid@640 happy jump ; kid@860 happy
-premiere tense | [tense whisper] Then the boss of Marvel called him. Furious. And the next day... | star@300 scared +phone ; pop@780 scared
+premiere flashes live | [storytelling] A Marvel premiere, in 2017. Mark Ruffalo, the Hulk, goes live on his phone. | star@540 happy +phone
+premiere live | [nervous laugh] The movie starts. He puts the phone in his pocket. | star@540 calm then:happy
+burst panel=STILL_LIVE ring | [horrified] He never turned it off! | pop@300 shock ; chip@780 scared
+cinema waves | [amazed, giggling] Thousands of people heard the first ten minutes. For free! | kid@200 happy jump ; kid@420 happy ; kid@640 happy jump ; kid@860 happy
+premiere tense ring | [tense whisper] Then the boss of Marvel called him. Furious. And the next day... | star@300 scared +phone ; pop@780 scared
 floor shake vacuum | [terrified scream] Oh no. The lights are on. It's the vacuum! | pop@250 scared ; vac@1000<1500 angry
-floor vacuum shake | [running, screaming] This is MY doomsday! Run, Gus! | pop@200 scared jump ; gus@450 shock "I'm a CUP!" ; vac@1010 angry
-floor vacuum close=540 | [shouting quickly over the noise] Want to know what the boss did? Tell me in the comments! | pop@540 scared jump
+floor vacuum shake chase | [running, screaming] This is MY doomsday! Run, Gus! | pop@200 scared run ; gus@450 shock run "I'm a CUP!" ; vac@1010 angry
+floor vacuum close=540 chase | [shouting quickly over the noise] Want to know what the boss did? Tell me in the comments! | pop@540 scared run

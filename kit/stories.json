@@ -9,6 +9,11 @@
   "parts_done": 1,
   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
   "look": "layered paper cut-outs with white edges, stop-motion wobble, torn paper captions (style_doomsday.py)",
-  "why_it_should_work": "the most talked-about film of the week, fast jokes, true facts, no spoilers"
+  "why_it_should_work": "the most talked-about film of the week, fast jokes, true facts, no spoilers",
+  "side_voices": {
+   "gus": "N2lVS1w4EtoT3dr4eOWO",
+   "chip": "o7bn7T3k6h58H9hn9j3y",
+   "crew": "SOYHLrjzK2X1ezoPC6cr"
+  }
  }
 ]

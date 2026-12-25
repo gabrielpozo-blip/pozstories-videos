@@ -55,6 +55,7 @@ def parse(path):
                 if t[0] == '+': d['hold'] = t[1:]
                 elif t in MOODS: d['mood'] = t
                 elif t in ACTS: d['act'] = t
+                elif t.startswith('then:') and t[5:] in MOODS: d['then'] = t[5:]
                 else: raise SystemExit(f'unknown word {t!r} in: {l}')
             if say: d['says'] = say[1]
             sc['cast'].append(d)
@@ -80,17 +81,28 @@ def load_milo(path, n):
     for a, b in zip(st, en): c = x[max(0, a * hop - 1500):(b + 1) * hop + 3500].copy(); out.append(tidy(c))
     return out
 
-def speak(story, milo=None):
+def lips(a, SR=44100):
+    """loudness of a clip, 30 values a second from 0 to 1: opens and closes the mouth"""
+    n = SR // 30; e = np.array([np.sqrt((a[i:i + n] ** 2).mean()) for i in range(0, max(1, len(a) - n), n)]); e = e / max(1e-6, np.percentile(e, 92)); e = np.where(e < .16, 0, e); return [float(v) for v in np.clip(np.convolve(e, (.25, .5, .25), 'same'), 0, 1)]
+
+def cast_lines(path):
+    """json {spoken line: [mp3 beside the json, start, end]} -> clips"""
+    out = {}
+    for t, (f, a, b) in json.load(open(path)).items():
+        x = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(a), '-t', str(b - a), '-i', os.path.join(os.path.dirname(path), f), '-ac', '1', '-ar', '44100', '-f', 'f32le', '-'], stdout=subprocess.PIPE, check=True).stdout, dtype=np.float32); out[t] = tidy(x, 1.1)
+    return out
+
+def speak(story, milo=None, cast=None):
     from kokoro_onnx import Kokoro
     d = os.environ.get('KOKORO', os.path.join(os.path.dirname(os.path.abspath(__file__)), '../voice')); k = Kokoro(f'{d}/kokoro.onnx', f'{d}/voices.bin'); SR = 44100
     def tts(who, text):
         a, sr = k.create(text, voice=VOICE[who], speed=SPEED[who]); a = np.interp(np.arange(int(len(a) * SR / sr)) * sr / SR, np.arange(len(a)), a); return a / np.abs(a).max() * .8
-    clips = []
+    clips = []; said = cast_lines(cast) if cast else {}
     lines = [c for f, n in zip(milo.split('+'), story.get('counts', [len(story['scenes'])])) for c in load_milo(f, n)] if milo else None
     for q, sc in enumerate(story['scenes']):
-        a = lines[q] if lines else tts('milo', sc['caption']); at = .12; end = at + len(a) / SR; sc['rate'] = len(sc['caption'].split()) / (end - .1); cl = [(at, a)]
+        a = lines[q] if lines else tts('milo', sc['caption']); sc['lips'] = lips(a); at = .12; end = at + len(a) / SR; sc['rate'] = len(sc['caption'].split()) / (end - .1); cl = [(at, a)]
         for c in sc['cast']:
-            if c.get('says'): b = tts(c['who'], c['says']); c['says_at'] = end + .12; end = c['says_at'] + len(b) / SR; c['says_end'] = end; cl.append((c['says_at'], b))
+            if c.get('says'): b = said[c['says']] if c['says'] in said else tts(c['who'], c['says']); c['lips'] = lips(b); c['says_at'] = end + .12; end = c['says_at'] + len(b) / SR; c['says_end'] = end; cl.append((c['says_at'], b))
         sc['seconds'] = end + (1.45 if sc.get('knock') else .28); clips.append(cl)
     pad = max(0, float(os.environ.get('MIN', 121)) - sum(s['seconds'] for s in story['scenes'])) / len(clips); t = 0; out = np.zeros(int(900 * SR))
     for sc, cl in zip(story['scenes'], clips):
@@ -105,11 +117,11 @@ if __name__ == '__main__':
     out = sys.argv[2]; w = out + '.parts'; os.makedirs(w, exist_ok=True)
     if '--stills' in sys.argv:
         for i, s in enumerate(story['scenes']):
-            s['seconds'] = 5
-            for c in s['cast']: c['says_at'], c['says_end'] = 1, 9
+            s['seconds'] = 5; s['lips'] = [.8] * 60
+            for c in s['cast']: c['says_at'], c['says_end'], c['lips'] = 3, 9, [.8] * 99
             M.draw(s, CAST, M.background(s['place']), 4.6, i).write_to_png(f'{w}/{i:02}.png')
         sys.exit()
-    milo = next((a[7:] for a in sys.argv if a.startswith('--milo=')), None); voice = speak(story, milo)
+    milo = next((a[7:] for a in sys.argv if a.startswith('--milo=')), None); voice = speak(story, milo, next((a[7:] for a in sys.argv if a.startswith('--cast=')), None))
     with ProcessPoolExecutor() as ex: parts = list(ex.map(M.render_scene, [(story, i, f'{w}/{i:02}.mp4') for i in range(len(story['scenes']))]))
     open(f'{w}/list.txt', 'w').write(''.join(f"file '{os.path.abspath(p)}'\n" for p in parts)); M.soundtrack(story, f'{w}/a.wav', voice)
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{w}/list.txt', '-i', f'{w}/a.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], check=True)
+    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{w}/list.txt', '-i', f'{w}/a.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], check=True)
