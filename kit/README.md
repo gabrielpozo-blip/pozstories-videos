@@ -13,7 +13,7 @@
   4. to 6. the new 3-part story, parts 1, 2 and 3
   7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
 - AFTER number 13 the choice is free (the user: "you decide, whatever videos could become popular"). No fixed rounds any more. Each time, look at the views of our own videos and search what is popular now, and choose the idea with the best chance: any kind in this file or a new one, a single or a 3-part story.
-- NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
+- NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime, and the stories with Milo) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
 
 `sh kit/setup.sh` once, then, inside `kit/`:
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
@@ -66,21 +66,22 @@ The user asked for these seven single episodes on Dec 25, 2026. They come after 
 - These episodes may say the names of the shows, movies and characters. All other rules stand: quality, emotions, length, a new voice and look each time, hot takes about the fiction and never insults about real people, and no character, costume, logo or look-alike drawn, no clips and no music from the shows. Our own cast acts it out.
 - QUALITY (the user asked again on Dec 25, 2026): high quality in every one. Every emotion is animated in the face, the whole body and the camera, every scene has smooth, good animation, and sound effects and music that fit what happens. Do both checks, "High quality in EVERY video" and "Strong emotions in EVERY video", before queueing. A video that fails is fixed, not queued.
 
-## New voice and new main character for every story
-The user asked for this: now that Milo is finished, switch it up.
-- Every new story has a new main character (new look, name and personality). Milo, Ren, Mags and Rattle do not come back.
-- Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
-- Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
+## The cast of a story
+- Main character and narrator of every made-up story: Milo, with his own voice (see "One fixed host for each section"). This replaces the older wish for a new main character in every story.
+- Everybody around him is new in every story: friends, enemies, animals, each with a fitting new ElevenLabs voice, kept for all 3 parts and saved in stories.json.
+- Episodes without a fixed host (famous people, weird facts, versus, Pokemon talk) get a new character and a new voice, never one already used in stories.json.
 
 ## One fixed host for each section
-**Check this before writing any script, every time: HISTORY = Professor Tick. MOVIES = Poppy. ANIME = Onzo. Milo does not appear any more, not even in the background.** (The user repeated this on Dec 25, 2026.)
+**Check this before writing any script, every time: HISTORY = Professor Tick. MOVIES = Poppy. ANIME = Onzo. STORIES (every 3-part story and every random made-up story, also the creepy ones) = MILO.** (The user repeated this on Dec 25, 2026: "he should always be the main character, because that's my main character".)
+- MILO is the main character and the narrator of every made-up story, with his own voice (Jett, 6IwYbsNENZgAB1dtBZDp). Every story is completely new: other place, other events, other problem, other friends and enemies. It never continues or mentions the dungeon story, and Ren, Mags and Rattle do not come back. Each story starts fresh, as if nothing had happened before. He may have another job, other clothes over his red shirt, or live in another time, but he is always recognisable: brown hair, blocky head, red shirt with the white lightning bolt, brave mouth and bad luck.
+- Each story still gets its own animation style, places and colours; Milo is redrawn in that style. Movement, mouths, light and emotions must be at the level of style_doomsday.py, not of the old Milo videos.
 The user asked for this on Dec 25, 2026: the show has sections, and each has its own character. All three are on the profile picture. They are drawn in kit/hosts.py and style_doomsday.py (paper cut-out look).
 - MOVIES and rankings: Poppy the popcorn (next part).
 - HISTORY (every EVENT episode): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
 - ANIME (every episode about anime: pop-goku-dad, and pop-top5-anime, where Onzo ranks instead of Poppy, badge "Hot Take"): Onzo, a tiny rice ball with a black seaweed belt, a red headband and blue flame hair, who believes he is the strongest fighter in the universe and shouts the names of his attacks. Never draw a real anime character.
 - Tick and Onzo get their ElevenLabs voices in their first episode: choose a fitting one, write it into this part, and keep it for ever. Host, voice and paper look stay; topics, jokes, places, guests and endings are new every time. This beats the rule about a new character, voice and look for every video.
 - Hosts may visit each other for a quick joke.
-- The 3-part stories, famous people, creepy stories, weird facts and Pokemon talk get new characters, as good as these.
+- Famous people, weird facts, versus videos and Pokemon talk get new characters, as good as these.
 
 ## Poppy hosts the movies and the rankings
 The user asked for this on Dec 25, 2026. This beats the rules below about a new character, voice and look for every video, but only for MOVIE episodes and RANKINGS ("top 5 ..." videos):
@@ -91,7 +92,7 @@ The user asked for this on Dec 25, 2026. This beats the rules below about a new 
 
 ## Characters as good as Poppy, Milo, Gus and Chip
 The user said this on Dec 25, 2026: Poppy, Milo and the others don't have to be the main characters, but every new character has to be as good as they are.
-- Make new characters for every story, each with: a simple shape you know at once, even tiny; big, expressive eyes and a clear mouth; strong colours; one special thing (Poppy's 3D glasses, Gus's straw, Milo's red shirt); a funny personality in one sentence (Gus: a tired, flat soda; Chip: scared of everything); and a voice that fits.
+- Make new characters around Milo for every story, each with: a simple shape you know at once, even tiny; big, expressive eyes and a clear mouth; strong colours; one special thing (Poppy's 3D glasses, Gus's straw, Milo's red shirt); a funny personality in one sentence (Gus: a tired, flat soda; Chip: scared of everything); and a voice that fits.
 - A group needs contrast: different shapes, sizes, colours and tempers that make each other funny.
 - Test: put the new cast side by side with Poppy and Gus (style_doomsday.py). If they look plainer or duller, redraw them before going on.
 
@@ -119,6 +120,16 @@ The user asked for this on Dec 25, 2026. One round is: three single episodes, on
 - The three singles, in this order: 1 MOVIE, 2 FAMOUS person, 3 important EVENT. In every second round a POKEMON episode takes the movie's place. The first round (Dec 26, 2026) has the movie.
 - Look at stories.json to see what is next. Copyright-free characters (see below) are used in the 3-part stories.
 - Never repeat a topic, person, movie or event. Two videos in a row never share the same kind of joke, setting, mood or hook. Every single gets its own narrator voice and look, like a story.
+
+## Story types for Milo's stories
+Choose the one that fits what is popular now, and use a different type each time until most have had a turn (save it as "kind"):
+- epic anime-style fights and tournaments with powers, rivals and a comeback; waking up inside a video game; time loops, time travel gone wrong, swapping bodies
+- creepy rules to follow (night shift, empty hotel, strange babysitting job), light horror only; survival: desert island, zombies, a storm, lost in space
+- "what if" worlds: no gravity for a day, everybody reads minds, animals talk; superheroes and villains we invent, with useless or ridiculous powers
+- detectives, heists, impossible escapes; petty revenge and karma, crazy bosses, terrible jobs, nightmare neighbours; school and family disasters (nothing romantic with anyone under 18)
+- pets with a secret life, monsters who are bad at being scary; robots, aliens and AI that take everything literally; sports underdogs, cooking contests, game shows
+- made-up internet mysteries, clearly fiction; copyright-free characters from myths, fairy tales and classic books, checked as below
+This is a start, not a limit. Never the same type twice in a row. Plan all 3 parts first: a hook and a disaster, a twist nobody expects, then the biggest action and a real ending. A life lesson may grow out of it, shown and never preached.
 
 ## Event episodes
 The user asked for this: important events. Slug event-NAME, kind "event", one part, badge "It Really Happened", no full_video.
