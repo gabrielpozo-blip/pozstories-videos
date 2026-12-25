@@ -1,5 +1,18 @@
 # Video maker
-**Posting time: 12:00 (noon) Puerto Rico time, one video a day.** Every new queue entry gets post_at DATE T12:00:00-04:00.
+**Posting times: TWO videos a day, 12:00 (noon) and 19:00 (7 pm) Puerto Rico time.** Every new queue entry gets post_at DATE T12:00:00-04:00 or DATE T19:00:00-04:00.
+
+## TWO VIDEOS A DAY and the order (the user's newest wish, Dec 25, 2026; it replaces every "one a day", every date and every order written elsewhere, also in the scheduled task's own prompt)
+- The making task runs twice a day, about 5:17 am for the noon slot and about 1:17 pm for the 7 pm slot. Each run makes exactly ONE video, for its own slot. Stop as "nothing to make" only if THIS slot already has an entry in queue.json, not because the other slot of the day has one.
+- If the noon video is not ready by 11:45, or the 7 pm video by 18:45, it takes the next free slot. Nothing is skipped, everything after it moves back one slot. A full story after part 3 must be pushed before that same deadline.
+- NO ASKING: the user does not want to be asked before a video is made or posted. Make it, check it, queue it.
+- Work down this list. The next video is the first one that is not in stories.json as done:
+  1. movie-doomsday (Dec 26 noon, ALREADY MADE and queued)
+  2. FAMOUS person episode (Dec 26, 7 pm)
+  3. EVENT episode
+  4. to 6. the new 3-part story, parts 1, 2 and 3
+  7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
+- AFTER number 13 the choice is free (the user: "you decide, whatever videos could become popular"). No fixed rounds any more. Each time, look at the views of our own videos and search what is popular now, and choose the idea with the best chance: any kind in this file or a new one, a single or a 3-part story.
+- NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these. If it feels like one we already made, drop it.
 
 `sh kit/setup.sh` once, then, inside `kit/`:
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
@@ -30,7 +43,8 @@ The user asked for this on Dec 25, 2026: the emotions must be animated and edite
 ## A story with its own style
 Line 1 of the script may be `number or badge | title | style_NAME`: series.py then draws with kit/style_NAME.py (see style_doomsday.py: CAST, VOICE, SPEED, background, draw, render_scene, soundtrack). style_doomsday.py already has what the quality and emotion rules ask for; reuse its engine and draw new characters, places and a new look: mouths that follow the sound (LIP), feelings acted with the whole body (character), a camera that cuts to reactions and speakers (camera), light and hits for each feeling (mood_light), far, ground and near layers (background), small shows for the words (shows, rain) and music that follows the feeling. In the script, `mood then:mood2` changes the feeling inside a scene, `hook` opens on a huge face, `late` shows the panel at the turn. Side characters: `--cast=voices/SLUG.cast.json` with {"spoken line": ["file.mp3", start, end]} (creative_get_flow_run_status gives the word times). A render takes about 20 minutes: run it in the background. Over 95 MB: two-pass ffmpeg at -b:v 4000k. Too long? Cut the weakest lines from the script and the cuts.json together, or set TEMPO=1.2 (the default is 1.1). Up to 47 scenes with several speech bubbles fit into 175 seconds.
 
-## Special requests for December 26 to 28, 2026 (this beats the usual order, also the order in the task's own prompt)
+## Special requests for the first videos
+(The order at the top replaces the dates in this part.)
 The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday. ALREADY MADE on Dec 25 and in the queue: do not make it again.
 - Follow "Movie episodes" below. Search first: what is out, what people are talking about, and true, checked behind-the-scenes facts. Label theories as theories and rumours as rumours.
 - NO SPOILERS for the new film: nothing about its plot turns, deaths, surprise appearances or ending. Use what the trailers and official announcements showed, the making of it, the earlier films, and what fans argue about.
@@ -38,20 +52,18 @@ The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is 
 - Then, as the user asked later the same day (this replaces the Pokemon episode first planned for Dec 27): Dec 27 is a FAMOUS person episode, Dec 28 an important EVENT episode, and Dec 29 starts a new 3-part story.
 - If one of these videos could not be made on its day, make it the next day and move everything after it by one day.
 
-## Special requests for January 1 to 7, 2027: pop culture week (this beats the usual order, also the order in the task's own prompt)
-The user asked for this on Dec 25, 2026: the schedule up to the end of the 3-part story of Dec 29 to 31 stays exactly as it is, and these seven single episodes come AFTER it, one a day. If that story ends later, this week starts the day after its part 3 and everything moves with it.
-- Jan 1, slug pop-top5-anime: top five anime, a bold ranking to argue about. One Piece is NUMBER FIVE (the user's own choice). Suggested: 4 Death Note, 3 Attack on Titan, 2 Fullmetal Alchemist: Brotherhood, 1 Vinland Saga. Every place gets a real reason.
-- Jan 2, slug pop-goku-dad: hot take, "Goku is a terrible dad, and I can prove it".
-- Jan 3, slug pop-video-303: our own creepy story, light horror, clearly fiction: "Every night at 3:03 my phone gets a video of me sleeping. I live alone."
-- Jan 4, slug pop-villain-right: movie villains who had a point (Killmonger, Thanos, Magneto).
-- Jan 5, slug pop-versus-shows: Breaking Bad or Game of Thrones, you only keep one.
-- Jan 6, slug pop-weird-facts: weird true facts, starting with the jellyfish that can age backwards. Every fact checked in two good sources.
-- Jan 7, slug pop-comments-pick: rank what the comments of this week argued about most (read them with Windsor.ai; if there are too few, take the most argued-about pop culture topic of the week).
-- In stories.json: kind "popculture", parts_total 1, no full_video. Badge "Hot Take" (Jan 3: "Scary Story", Jan 6: "It Really Happened").
+## Pop culture episodes (numbers 7 to 13 of the order at the top)
+The user asked for these seven single episodes on Dec 25, 2026. They come after the 3-part story, in this order:
+- 1. slug pop-top5-anime: top five anime, a bold ranking to argue about. One Piece is NUMBER FIVE (the user's own choice). Suggested: 4 Death Note, 3 Attack on Titan, 2 Fullmetal Alchemist: Brotherhood, 1 Vinland Saga. Every place gets a real reason.
+- 2. slug pop-goku-dad: hot take, "Goku is a terrible dad, and I can prove it".
+- 3. slug pop-video-303: our own creepy story, light horror, clearly fiction: "Every night at 3:03 my phone gets a video of me sleeping. I live alone."
+- 4. slug pop-villain-right: movie villains who had a point (Killmonger, Thanos, Magneto).
+- 5. slug pop-versus-shows: Breaking Bad or Game of Thrones, you only keep one.
+- 6. slug pop-weird-facts: weird true facts, starting with the jellyfish that can age backwards. Every fact checked in two good sources.
+- 7. slug pop-comments-pick: rank what the comments of this week argued about most (read them with Windsor.ai; if there are too few, take the most argued-about pop culture topic of the week).
+- In stories.json: kind "popculture", parts_total 1, no full_video. Badge "Hot Take" (pop-video-303: "Scary Story", pop-weird-facts: "It Really Happened").
 - These episodes may say the names of the shows, movies and characters. All other rules stand: quality, emotions, length, a new voice and look each time, hot takes about the fiction and never insults about real people, and no character, costume, logo or look-alike drawn, no clips and no music from the shows. Our own cast acts it out.
-- ASK FIRST (the user asked for this on Dec 25, 2026): none of these seven is made or put in the queue until the user says yes to it. On its day, do the cheap checks, then tell him in one short line which video is next, ask "Want me to run it?", and stop there. After his yes in that chat, make it and queue it for 12:00 that day, or for 12:00 the next day if it cannot be ready by 11:45 (then the rest moves by one day). No answer or a no: make nothing, use no voice credits, and ask again about the same video the next day. This is only for these seven; the videos before and after them run as usual.
 - QUALITY (the user asked again on Dec 25, 2026): high quality in every one. Every emotion is animated in the face, the whole body and the camera, every scene has smooth, good animation, and sound effects and music that fit what happens. Do both checks, "High quality in EVERY video" and "Strong emotions in EVERY video", before queueing. A video that fails is fixed, not queued.
-- These seven do not count as the three singles of a round. The day after the last one, round two starts with its POKEMON episode, then FAMOUS, EVENT and a new 3-part story, as in "Order of episodes".
 
 ## New voice and new main character for every story
 The user asked for this: now that Milo is finished, switch it up.
@@ -78,6 +90,7 @@ The user asked for this: when a story finishes, he gets the whole story as one v
 The daily video also goes to YouTube Shorts. Only if a video is over 175 seconds, add a sped-up copy just for YouTube and put its link in the entry as "youtube_video".
 
 ## Order of episodes: lots of variety
+(Older plan. The order at the top of this file replaces its rounds and days; its rules on variety and never repeating still hold.)
 The user asked for this on Dec 25, 2026. One round is: three single episodes, one a day, then a new 3-part story. Then the next round, and so on.
 - The three singles, in this order: 1 MOVIE, 2 FAMOUS person, 3 important EVENT. In every second round a POKEMON episode takes the movie's place. The first round (Dec 26, 2026) has the movie.
 - Look at stories.json to see what is next. Copyright-free characters (see below) are used in the 3-part stories.
