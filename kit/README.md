@@ -72,6 +72,13 @@ The user asked for this: now that Milo is finished, switch it up.
 - Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
 - Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
 
+## Poppy hosts the movies and the rankings
+The user asked for this on Dec 25, 2026. This beats the rules below about a new character, voice and look for every video, but only for MOVIE episodes and RANKINGS ("top 5 ..." videos):
+- Poppy the popcorn is always the main character and tells the video, with Gus and Chip as her friends. Same voices (Poppy FGY2WhTYpPnrIDTdsKH5, Gus N2lVS1w4EtoT3dr4eOWO, Chip o7bn7T3k6h58H9hn9j3y) and the same paper cut-out look (style_doomsday.py), so that people recognise the show. Badge "Movie Night", or "Poppy Ranks" for a ranking.
+- Every episode still has new places, new guest characters, new jokes and another ending: never the vacuum ending twice in a row.
+- A ranking counts down to number 1, keeps the most surprising one for the end, gives a true, checked reason or a clearly funny opinion for each place, and asks people to argue in the comments. All drawing rules for movies and Pokemon hold here too.
+- Everything else (series, famous people, events, Pokemon talk) gets new characters, not Poppy.
+
 ## Characters as good as Poppy, Milo, Gus and Chip
 The user said this on Dec 25, 2026: Poppy, Milo and the others don't have to be the main characters, but every new character has to be as good as they are.
 - Make new characters for every story, each with: a simple shape you know at once, even tiny; big, expressive eyes and a clear mouth; strong colours; one special thing (Poppy's 3D glasses, Gus's straw, Milo's red shirt); a funny personality in one sentence (Gus: a tired, flat soda; Chip: scared of everything); and a voice that fits.
