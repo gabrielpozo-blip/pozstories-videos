@@ -17,7 +17,7 @@
     NEVER INTERRUPT A STORY (the user insists, for every story, also numbers 4 to 6): after part 1 the very next video is part 2, and after that part 3. No history, anime, movie or other video in between, also when a part is late: then the story waits for its part and nothing else takes its place.
   - one ANIME video (in some sets Pokemon, games or cartoons instead)
   - one MOVIE or SHOW video (in some sets a famous person or another pop culture hot take instead)
-  - one HISTORY, MYTH or FOLKLORE video (take turns between true history and myths)
+  - one PROFESSOR TICK video: true HISTORY, a MYTH or FOLKLORE tale, ANIMALS or PLANTS (take turns, never the same of these twice in a row)
   Choose the order anew for each set, so that it does not feel like a pattern. For each video look at the views of our own videos and at what is popular now, and take the idea with the best chance. Note "set" (1, 2, 3...) for each entry in stories.json, so that the next run sees what the set still needs.
 - NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime, and the stories with Milo) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
 
@@ -75,19 +75,19 @@ The user asked for these seven single episodes on Dec 25, 2026. They come after 
 ## The cast of a story
 - Main character and narrator of every made-up story: Milo, with his own voice (see "One fixed host for each section"). This replaces the older wish for a new main character in every story.
 - Everybody around him is new in every story: friends, enemies, animals, each with a fitting new ElevenLabs voice, kept for all 3 parts and saved in stories.json.
-- Episodes without a fixed host (famous people, weird facts, versus, Pokemon talk) get a new character and a new voice, never one already used in stories.json.
+- Episodes without a fixed host (famous people, versus, Pokemon talk) get a new character and a new voice, never one already used in stories.json.
 
 ## One fixed host for each section
-**Check this before writing any script, every time: HISTORY = Professor Tick. MOVIES = Poppy. ANIME = Onzo. STORIES (every 3-part story and every random made-up story, also the creepy ones) = MILO.** (The user repeated this on Dec 25, 2026: "he should always be the main character, because that's my main character".)
+**Check this before writing any script, every time: HISTORY, MYTHS, ANIMALS and PLANTS = Professor Tick. MOVIES = Poppy. ANIME = Onzo. STORIES (every 3-part story and every random made-up story, also the creepy ones) = MILO.** (The user repeated this on Dec 25, 2026: "he should always be the main character, because that's my main character".)
 - MILO is the main character and the narrator of every made-up story, with his own voice (Jett, 6IwYbsNENZgAB1dtBZDp). Every story is completely new: other place, other events, other problem, other friends and enemies. It never continues or mentions the dungeon story, and Ren, Mags and Rattle do not come back. Each story starts fresh, as if nothing had happened before. He may have another job, other clothes over his red shirt, or live in another time, but he is always recognisable: brown hair, blocky head, red shirt with the white lightning bolt, brave mouth and bad luck.
 - Each story still gets its own animation style, places and colours; Milo is redrawn in that style. Movement, mouths, light and emotions must be at the level of style_doomsday.py, not of the old Milo videos.
 The user asked for this on Dec 25, 2026: the show has sections, and each has its own character. All three are on the profile picture. They are drawn in kit/hosts.py and style_doomsday.py (paper cut-out look).
 - MOVIES and rankings: Poppy the popcorn (next part).
-- HISTORY (every EVENT episode): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
+- HISTORY (every EVENT episode), myths and folklore, animals and plants (also pop-weird-facts, which opens with the jellyfish): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
 - ANIME (every episode about anime: pop-goku-dad, and pop-top5-anime, where Onzo ranks instead of Poppy, badge "Hot Take"): Onzo, a tiny rice ball with a black seaweed belt, a red headband and blue flame hair, who believes he is the strongest fighter in the universe and shouts the names of his attacks. Never draw a real anime character.
 - Tick and Onzo get their ElevenLabs voices in their first episode: choose a fitting one, write it into this part, and keep it for ever. Host, voice and paper look stay; topics, jokes, places, guests and endings are new every time. This beats the rule about a new character, voice and look for every video.
 - Hosts may visit each other for a quick joke.
-- Famous people, weird facts, versus videos and Pokemon talk get new characters, as good as these.
+- Famous people, versus videos and Pokemon talk get new characters, as good as these.
 
 ## Poppy hosts the movies and the rankings
 The user asked for this on Dec 25, 2026. This beats the rules below about a new character, voice and look for every video, but only for MOVIE episodes and RANKINGS ("top 5 ..." videos):
@@ -150,6 +150,14 @@ He said: anything from history, as long as it is entertaining, and also folklore
 - Say clearly that it is a myth or a legend, never sell it as something that happened. Check in two good sources how the old story really goes; where versions differ, choose one and say so in a few words. When real history stands behind a myth, that makes a great twist.
 - Draw gods, heroes and monsters in our own style from the old sources, never like a film, game, comic or show version. No gore, nothing sexual: skip or soften those parts. Be respectful: no jokes against a people or a faith, and leave out figures of religions that are widely followed today.
 - WHEN: the fixed order at the top stays as it is. After number 13, one video in every set of six, see the top. Never the same culture twice in a row, never the same tale twice.
+
+## Animals and plants with Professor Tick
+The user asked for this on Dec 25, 2026: Professor Tick also tells stories about animals, facts about them and interesting things people might not know, and the same with plants. Slugs animal-NAME and plant-NAME, kind "animal" or "plant", one part, badge "Wild But True", no full_video.
+- A STORY, not a list: one animal or plant (or one strange thing that a few of them do) with a hook, trouble, a surprise and an ending. For example an octopus that breaks out of its tank, a plant that counts before it bites, trees that warn each other. Tick was there, of course, and is offended.
+- Only things most people don't know. Skip the facts everybody has heard. Everything is true: check every fact and number in at least two good sources (museums, universities, science magazines), and say so when scientists are not sure.
+- Draw the animals and plants as our own characters with big feelings, but with the real body and colours, so that people recognise them. Not like a known cartoon animal. No gore: hunting and eating are shown funny or only hinted at.
+- Never make a dangerous thing look safe to try: no touching wild animals, no eating or using wild plants, no home remedies.
+- Never the same animal or plant twice.
 
 ## Movie episodes
 The user asked for this: one single episode that explains a very popular nerdy movie (Star Wars, Marvel and Avengers, Shrek and the like), funny, ending on a cliffhanger, and then back to the series.
