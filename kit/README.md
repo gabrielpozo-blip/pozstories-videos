@@ -17,6 +17,16 @@ The user asked for this on Dec 25, 2026: "do this for every post, I don't want b
 - SHARP: 1080x1920, encoded with -preset medium -crf 17 or 18 (under 95 MB), sound 192k, clear voice, music quieter than the voice.
 - CHECK: look at 10 frames at full size and at one 3-second piece frame by frame, and listen to the whole video. Fix anything blurry, covered, jerky, robotic or boring. If time or credits run short, make fewer scenes, never worse ones.
 
+## Strong emotions in EVERY video
+The user asked for this on Dec 25, 2026: the emotions must be animated and edited into every video, so that it grabs the viewers' attention. Plan one clear feeling for each scene and show it in all of these at once:
+- FACE AND BODY: big, exaggerated expressions that change within the scene; the whole body acts (jumps back, shakes, collapses, hugs, runs), never only the mouth.
+- CAMERA AND CUTS: a fast zoom onto the face at the moment of the reaction, a cut to whoever speaks, a shake on an impact, a slow push-in for sadness or suspense, a wide shot for something big. A new picture or camera move every 2 to 3 seconds.
+- LIGHT, COLOUR, EFFECTS: shock = flash, speed lines, big "!"; fear = cold and dark, trembling, heartbeat; sadness = blue, slow, tears, quiet; anger = red pulse, steam; joy = warm glow, confetti, bouncing; love = soft light, hearts. The change must be easy to see.
+- SOUND: the music follows the feeling (stops before a shock, gets soft when sad, races in a chase), with a hit, a riser or a silence at the right moment. The voice really laughs, whispers, cries, screams.
+- UPS AND DOWNS: the feeling changes at least every 3 or 4 scenes; the strongest one comes near the end.
+- FIRST SECOND: open in the middle of the strongest picture, a huge face or something impossible, moving at once, with the most surprising words. No greeting, no slow start.
+- CHECK: mute the video and look at 10 frames: is the feeling clear in each without the words? Is there any stretch of 4 seconds in which nothing surprising happens? Then fix it.
+
 ## A story with its own style
 Line 1 of the script may be `number or badge | title | style_NAME`: series.py then draws with kit/style_NAME.py (see style_doomsday.py: CAST, VOICE, SPEED, background, draw, render_scene, soundtrack). Too long? Cut the weakest lines from the script and the cuts.json together, or set TEMPO=1.2 (the default is 1.1). Up to 47 scenes with several speech bubbles fit into 175 seconds.
 
