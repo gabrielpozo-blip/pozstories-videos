@@ -13,7 +13,7 @@
   4. to 6. the new 3-part story, parts 1, 2 and 3
   7. to 13. the seven pop culture episodes below, in their order: pop-top5-anime, pop-goku-dad, pop-video-303, pop-villain-right, pop-versus-shows, pop-weird-facts, pop-comments-pick
 - AFTER number 13 the choice is free (the user: "you decide, whatever videos could become popular"). No fixed rounds any more. Each time, look at the views of our own videos and search what is popular now, and choose the idea with the best chance: any kind in this file or a new one, a single or a 3-part story.
-- NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the movie and ranking show with Poppy keeps its host, friends, voices and look (see "Poppy hosts the movies and the rankings"); its topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
+- NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
 
 `sh kit/setup.sh` once, then, inside `kit/`:
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
@@ -72,13 +72,21 @@ The user asked for this: now that Milo is finished, switch it up.
 - Every new story has a new ElevenLabs narrator voice that fits that character. Never use Milo's voice (Jett, 6IwYbsNENZgAB1dtBZDp), and never a voice_id already listed in stories.json for another story. Vary it: girls and boys, women and men, young and old, funny, creepy, dramatic.
 - Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
 
+## One fixed host for each section
+The user asked for this on Dec 25, 2026: the show has sections, and each has its own character. All three are on the profile picture. They are drawn in kit/hosts.py and style_doomsday.py (paper cut-out look).
+- MOVIES and rankings: Poppy the popcorn (next part).
+- HISTORY (every EVENT episode): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
+- ANIME (every episode about anime: pop-goku-dad, and pop-top5-anime, where Onzo ranks instead of Poppy, badge "Hot Take"): Onzo, a tiny rice ball with a black seaweed belt, a red headband and blue flame hair, who believes he is the strongest fighter in the universe and shouts the names of his attacks. Never draw a real anime character.
+- Tick and Onzo get their ElevenLabs voices in their first episode: choose a fitting one, write it into this part, and keep it for ever. Host, voice and paper look stay; topics, jokes, places, guests and endings are new every time. This beats the rule about a new character, voice and look for every video.
+- Hosts may visit each other for a quick joke. Milo appears at most as a tiny guest in the background.
+- The 3-part stories, famous people, creepy stories, weird facts and Pokemon talk get new characters, as good as these.
+
 ## Poppy hosts the movies and the rankings
 The user asked for this on Dec 25, 2026. This beats the rules below about a new character, voice and look for every video, but only for MOVIE episodes and RANKINGS ("top 5 ..." videos):
 - Poppy the popcorn is always the main character and tells the video, with Gus and Chip as her friends. Same voices (Poppy FGY2WhTYpPnrIDTdsKH5, Gus N2lVS1w4EtoT3dr4eOWO, Chip o7bn7T3k6h58H9hn9j3y) and the same paper cut-out look (style_doomsday.py), so that people recognise the show. Badge "Movie Night", or "Poppy Ranks" for a ranking.
 - Every episode still has new places, new guest characters, new jokes and another ending: never the vacuum ending twice in a row.
 - A ranking counts down to number 1, keeps the most surprising one for the end, gives a true, checked reason or a clearly funny opinion for each place, and asks people to argue in the comments. All drawing rules for movies and Pokemon hold here too.
-- From the pop culture list this means pop-top5-anime, pop-villain-right and pop-comments-pick when it is a ranking: Poppy hosts them, with the badge "Poppy Ranks" for the rankings.
-- Everything else (series, famous people, events, Pokemon talk) gets new characters, not Poppy.
+- From the pop culture list this means pop-villain-right and pop-comments-pick when it is a ranking: Poppy hosts them, with the badge "Poppy Ranks" for the rankings.
 
 ## Characters as good as Poppy, Milo, Gus and Chip
 The user said this on Dec 25, 2026: Poppy, Milo and the others don't have to be the main characters, but every new character has to be as good as they are.
