@@ -8,13 +8,15 @@
 4. `python3 series.py scripts/06.txt ../out/06.mp4 --milo=milo06.mp3` makes the video. Run it in the background and poll. Length: 150 to 175 seconds. Over 179 seconds YouTube no longer treats it as a Short, so cut scenes instead.
 5. `python3 listen.py ../out/06.mp4` writes down what can be heard.
 
-## Special request for December 26, 2026 (this beats the usual order, also the order in the task's own prompt)
+## Special requests for December 26 and 27, 2026 (this beats the usual order, also the order in the task's own prompt)
 The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday.
 - Follow "Movie episodes" below. Search first: what is out, what people are talking about, and true, checked behind-the-scenes facts. Label theories as theories and rumours as rumours.
 - NO SPOILERS for the new film: nothing about its plot turns, deaths, surprise appearances or ending. Use what the trailers and official announcements showed, the making of it, the earlier films, and what fans argue about.
 - The usual rule stands: no Marvel character, costume, mask, logo or look-alike is drawn; our own host and cast act out the jokes.
-- Afterwards: the next video (Dec 27) starts a new 3-part story. After that story come two singles as usual, and because the movie turn is used, they are famous and pokemon; then legend and movie, and so on.
-- After Dec 26, 2026 only the "Afterwards" line still counts.
+- SUNDAY, DEC 27, 2026: the user also asked for a single POKEMON episode right after the Doomsday one (slug pokemon-TOPIC). Follow the POKEMON rules under "More single-episode ideas": talk about it, never draw a Pokemon or a look-alike.
+- Afterwards: Dec 28 starts a new 3-part story. The movie and pokemon turns are then used, so the two singles after that story are famous and legend; the two after the next story are movie and pokemon, then famous and legend again, and so on.
+- If one of these two videos could not be made on its day, make it the next day and move everything after it by one day.
+- Once both are made, only the "Afterwards" line still counts, and it also beats the singles order in the task's prompt.
 
 ## New voice and new main character for every story
 The user asked for this: now that Milo is finished, switch it up.
