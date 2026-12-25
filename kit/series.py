@@ -32,7 +32,7 @@ MOODS = {'sad', 'happy', 'shock', 'calm', 'scared', 'angry', 'blank'}; ACTS = {'
 def parse(path):
     if '+' in path:  # 'dungeon/03.txt+dungeon/04.txt@3' joins files into one episode numbered 3
         files, num = path.split('@'); S = [parse(f) for f in files.split('+')]; sc = [s for x in S for s in x['scenes']]
-        for s in sc: s['badge'] = f'Episode {num}'
+        for s in sc: s['badge'] = f'Episode {num}' if num.isdigit() else num  # '@The Title' shows the title: used for the full story
         return dict(title=S[0]['title'], num=num, cast=CAST, scenes=sc, counts=[len(x['scenes']) for x in S])
     L = [l.strip() for l in open(path) if l.strip() and not l.startswith('#')]; num, title = [p.strip() for p in L[0].split('|')]; scenes = []
     for l in L[1:]:
@@ -86,7 +86,7 @@ def speak(story, milo=None):
         for c in sc['cast']:
             if c.get('says'): b = tts(c['who'], c['says']); c['says_at'] = end + .12; end = c['says_at'] + len(b) / SR; c['says_end'] = end; cl.append((c['says_at'], b))
         sc['seconds'] = end + (1.45 if sc.get('knock') else .28); clips.append(cl)
-    pad = max(0, float(os.environ.get('MIN', 121)) - sum(s['seconds'] for s in story['scenes'])) / len(clips); t = 0; out = np.zeros(int(400 * SR))
+    pad = max(0, float(os.environ.get('MIN', 121)) - sum(s['seconds'] for s in story['scenes'])) / len(clips); t = 0; out = np.zeros(int(900 * SR))
     for sc, cl in zip(story['scenes'], clips):
         sc['seconds'] = round((sc['seconds'] + pad) * M.FPS) / M.FPS
         for at, a in cl: i = int((t + at) * SR); out[i:i + len(a)] += a

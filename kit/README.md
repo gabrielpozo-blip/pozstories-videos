@@ -22,6 +22,16 @@ The user asked for this: change the animation in every story, not only the chara
 - Save it in stories.json as "look", and never repeat a look that is already listed there.
 - Quality first: test the style on 6 stills and one 5-second moving clip before drawing the whole video. Faces must show clear emotions, captions must be easy to read, and nothing may flicker or overlap. If a style doesn't look good, simplify it or pick another one.
 
+## Full story after part 3
+The user asked for this: when a story finishes, he gets the whole story as one video and posts it on YouTube himself.
+- After recording each part, save its recording and its .cuts.json as kit/voices/SLUG-N.mp3 and kit/voices/SLUG-N.mp3.cuts.json and commit them: the full story is built from them two days later.
+- On the day of part 3, after part 3 is queued, also build the full story: `MIN=0 python3 series.py "scripts/SLUG-1.txt+scripts/SLUG-2.txt+scripts/SLUG-3.txt@Story Title" ../out/SLUG-full.mp4 --milo=voices/SLUG-1.mp3+voices/SLUG-2.mp3+voices/SLUG-3.mp3`. The badge then shows only the story title, never parts. Its "TOO LONG" note doesn't matter here. If it is over 90 MB, re-encode it with -crf 24.
+- Check it like the others, copy it to SLUG-full.mp4 in the repository, and add "full_video": its raw.githubusercontent.com link to part 3's entry in queue.json. The posting task sends it to him; it is never posted automatically.
+- If the full story fails, part 3 still goes out: say so.
+
+## YouTube
+The daily video also goes to YouTube Shorts. Only if a video is over 175 seconds, add a sped-up copy just for YouTube and put its link in the entry as "youtube_video".
+
 ## Script file
 Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
 - places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home

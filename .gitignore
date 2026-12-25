@@ -3,3 +3,5 @@ out/
 __pycache__/
 *.mp3
 *.json.tmp
+
+!kit/voices/*.mp3
