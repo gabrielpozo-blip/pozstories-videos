@@ -38,6 +38,19 @@ The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is 
 - Then, as the user asked later the same day (this replaces the Pokemon episode first planned for Dec 27): Dec 27 is a FAMOUS person episode, Dec 28 an important EVENT episode, and Dec 29 starts a new 3-part story.
 - If one of these videos could not be made on its day, make it the next day and move everything after it by one day.
 
+## Special requests for January 1 to 7, 2027: pop culture week (this beats the usual order, also the order in the task's own prompt)
+The user asked for this on Dec 25, 2026: the schedule up to the end of the 3-part story of Dec 29 to 31 stays exactly as it is, and these seven single episodes come AFTER it, one a day. If that story ends later, this week starts the day after its part 3 and everything moves with it.
+- Jan 1, slug pop-top5-anime: top five anime, a bold ranking to argue about. One Piece is NUMBER FIVE (the user's own choice). Suggested: 4 Death Note, 3 Attack on Titan, 2 Fullmetal Alchemist: Brotherhood, 1 Vinland Saga. Every place gets a real reason.
+- Jan 2, slug pop-goku-dad: hot take, "Goku is a terrible dad, and I can prove it".
+- Jan 3, slug pop-video-303: our own creepy story, light horror, clearly fiction: "Every night at 3:03 my phone gets a video of me sleeping. I live alone."
+- Jan 4, slug pop-villain-right: movie villains who had a point (Killmonger, Thanos, Magneto).
+- Jan 5, slug pop-versus-shows: Breaking Bad or Game of Thrones, you only keep one.
+- Jan 6, slug pop-weird-facts: weird true facts, starting with the jellyfish that can age backwards. Every fact checked in two good sources.
+- Jan 7, slug pop-comments-pick: rank what the comments of this week argued about most (read them with Windsor.ai; if there are too few, take the most argued-about pop culture topic of the week).
+- In stories.json: kind "popculture", parts_total 1, no full_video. Badge "Hot Take" (Jan 3: "Scary Story", Jan 6: "It Really Happened").
+- These episodes may say the names of the shows, movies and characters. All other rules stand: quality, emotions, length, a new voice and look each time, hot takes about the fiction and never insults about real people, and no character, costume, logo or look-alike drawn, no clips and no music from the shows. Our own cast acts it out.
+- These seven do not count as the three singles of a round. The day after the last one, round two starts with its POKEMON episode, then FAMOUS, EVENT and a new 3-part story, as in "Order of episodes".
+
 ## New voice and new main character for every story
 The user asked for this: now that Milo is finished, switch it up.
 - Every new story has a new main character (new look, name and personality). Milo, Ren, Mags and Rattle do not come back.
