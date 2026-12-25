@@ -73,12 +73,13 @@ The user asked for this: now that Milo is finished, switch it up.
 - Within one story, keep the same voice and the same main character for all 3 parts. Save the voice_id in stories.json.
 
 ## One fixed host for each section
+**Check this before writing any script, every time: HISTORY = Professor Tick. MOVIES = Poppy. ANIME = Onzo. Milo does not appear any more, not even in the background.** (The user repeated this on Dec 25, 2026.)
 The user asked for this on Dec 25, 2026: the show has sections, and each has its own character. All three are on the profile picture. They are drawn in kit/hosts.py and style_doomsday.py (paper cut-out look).
 - MOVIES and rankings: Poppy the popcorn (next part).
 - HISTORY (every EVENT episode): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
 - ANIME (every episode about anime: pop-goku-dad, and pop-top5-anime, where Onzo ranks instead of Poppy, badge "Hot Take"): Onzo, a tiny rice ball with a black seaweed belt, a red headband and blue flame hair, who believes he is the strongest fighter in the universe and shouts the names of his attacks. Never draw a real anime character.
 - Tick and Onzo get their ElevenLabs voices in their first episode: choose a fitting one, write it into this part, and keep it for ever. Host, voice and paper look stay; topics, jokes, places, guests and endings are new every time. This beats the rule about a new character, voice and look for every video.
-- Hosts may visit each other for a quick joke. Milo appears at most as a tiny guest in the background.
+- Hosts may visit each other for a quick joke.
 - The 3-part stories, famous people, creepy stories, weird facts and Pokemon talk get new characters, as good as these.
 
 ## Poppy hosts the movies and the rankings
