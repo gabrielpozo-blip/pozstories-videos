@@ -49,6 +49,12 @@ The user asked for this too: entertaining stories about famous people. They shar
 - Pictures: our own host tells it and acts it out with our own cast. A person from history may appear as a simple cartoon in our style. A living person isn't drawn: show the places, the things and the host's reactions.
 - Same hook, length and cliffhanger rules as the movie episodes. Caption: may name the person; no wording that suggests they are part of it. "Should I finish it?" only if something is really left to tell.
 
+## More single-episode ideas
+The user asked for this on Dec 25, 2026. After every finished 3-part story comes one single episode: a famous person's famous moment or a popular movie, taking turns as above.
+- Movie episodes may also explain the movie: hidden meanings, clues people missed, what the ending could mean, fan theories. Say clearly what is a fact and what is only a theory. The movie rules above still apply: brief premise only, no scene-by-scene retelling, and none of its characters drawn.
+- POKEMON, sometimes: about every fourth single episode takes the movie slot (slug pokemon-TOPIC, kind "pokemon", badge "True Story"). True, checked facts about the games, cards and show, funny questions, strange lore, fan theories (called theories). The narrator may say the names. Never draw a Pokemon, a trainer, a ball, a card design or the logo, also not renamed, disguised or look-alike; no game or show music, sounds or clips. The pictures show our own host and creatures we invent ourselves, clearly different from any real Pokemon.
+- COPYRIGHT-FREE CHARACTERS: when planning a new 3-part story or a single episode, also look for characters in the public domain (old myths, fairy tales, legends, classic books) and use one when it makes a funnier or more gripping story. Before drawing one, check in two good sources that the original work is in the public domain in the United States, and note the work, its year and the sources in stories.json as "public_domain". Use only what is in that original work, drawn in our own style, never a later film or studio version (its costume, colours, names or songs). If it isn't clear, invent our own character. Don't use their names in a way that suggests an official product.
+
 ## Script file
 Line 1: `number | title`. Then one scene per line: `place flags | [tone] what Milo says | who@x<start mood act +item "spoken line" ; next character`
 - places: cell hall dark cave lava town(red moon) ruins(night, no moon) city market streetday street room shop village home
