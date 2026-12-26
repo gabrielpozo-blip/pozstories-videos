@@ -1,8 +1,10 @@
 import * as E from './engine.js'; const { THREE, box, person, pose, house, tree, cloud, look, ease, lerp, clamp, pop, caption, sky } = E;
-const TEMPO = 1.08; let WORDS = [], LIPS = [];
+const TEMPO = window.TEMPO || 1.40; let WORDS = [], LIPS = [], KO = [0], KN = [0];
+// the shots are written in the times of ref_words.json; toRef turns the recording's time into them
+const toRef = t => { let i = 1; while (i < KN.length - 1 && KN[i] < t) i++; const a = KN[i - 1], b = KN[i]; return KO[i - 1] + (KO[i] - KO[i - 1]) * (b > a ? (t - a) / (b - a) : 1); };
 E.ground();
 const cols = [['#ffd76a', '#d9523f'], ['#8fd3f0', '#3f6fb5'], ['#ffb0a0', '#9a4a6a'], ['#c8e6a0', '#4f8f5a'], ['#f4ead2', '#c9713d'], ['#d5bff0', '#6a55a8']];
-const town = []; for (let i = -5; i <= 5; i++) { town.push(house(i * 6.2, -6.2, ...cols[(i + 12) % 6], { h: i % 2 ? 5 : 3.6 })); E.tree(i * 6.2 + 3.1, -5, .9 + .15 * (i & 1)); if (i % 2) E.tree(i * 6.2, 11, 1.1, '#4fa845'); }
+const town = []; for (let i = -5; i <= 5; i++) { town.push(house(i * 6.2, -6.2, ...cols[(i + 12) % 6], { h: i % 2 ? 5 : 3.6 })); E.tree(i * 6.2 + 3.1, -5, .9 + .15 * (i & 1)); }
 const hall = house(0, -30, '#f7efe0', '#3f6fb5', { w: 9, h: 6 }); hall.visible = false;
 const clouds = [[-14, 15, -34, 1.6], [6, 19, -40, 2], [20, 14, -36, 1.5], [-28, 20, -44, 2.2]].map(c => cloud(...c));
 const milo = person({ skin: '#f2c08d', shirt: '#e5403a', pants: '#2f4c8f', hair: '#5a3520', bolt: 1 });
@@ -69,10 +71,10 @@ pose(mayor, { x: 0, z: lerp(-23.4, -26.6, run), ry: .16 * S(k * 2), walk: -k * 1
  [36.02, 99, (T, k, p, L) => { day(); const n = Math.floor(k / .62), q = (k / .62) % 1, y = 2.2 + k * 2.5 - Math.max(0, .5 - q) * .5; pose(milo, { x: S(k * 1.4) * .5, y, z: 0, head: 3.7, squash: q < .2 ? .06 : 0, mood: 'scared', mouth: q < .55 ? 1 : .25, armz: [lerp(2.7, .5, ease(q * 2)), lerp(2.7, .5, ease(q * 2))], legs: [S(k * 18) * .8, -S(k * 18) * .8], tilt: S(k * 3) * .12 });
    folk.slice(0, 4).concat(mayor).forEach((P, i) => pose(P, { x: [-3.4, 3.5, -5.4, 5.4, 1.4][i], z: 1 - (i % 2) * 1.4, ry: 0, hx: -.35, head: 1.25, mood: 'scared', mouth: .6, armz: [2.7 + S(k * 12 + i) * .2, 2.7], bob: Math.abs(S(k * 9 + i)) * .2 })); look(0, 1.5 + k * .5, 13.4, 0, y * .75 + 2.3, 0, 52); return { lines: q < .3, t: k }; }],
 ];
-window.setup = async (words, lips) => { WORDS = words; LIPS = lips; await document.fonts.load('100px "Lilita One"'); await document.fonts.ready; return (words[words.length - 1].end + .1) / TEMPO; };
-window.frame = (i, fps = 30, jpg = true) => { const T = i / fps * TEMPO, L = LIPS[Math.min(LIPS.length - 1, i)] || 0, s = shots.find(s => T < s[1]) || shots[shots.length - 1];
+window.setup = async (words, lips, ref) => { WORDS = words; LIPS = lips; (ref || words).forEach((w, i) => { KO.push(w.start, w.end); KN.push(words[i].start, words[i].end); }); await document.fonts.load('100px "Lilita One"'); await document.fonts.ready; return (words[words.length - 1].end + .1) / TEMPO; };
+window.frame = (i, fps = 30, jpg = true) => { const V = i / fps * TEMPO, T = V > KN[KN.length - 1] ? KO[KO.length - 1] + V - KN[KN.length - 1] : toRef(V), L = LIPS[Math.min(LIPS.length - 1, i)] || 0, s = shots.find(s => T < s[1]) || shots[shots.length - 1];
   all.forEach(P => P.visible = false); bits.forEach(m => m.visible = false); ropes.forEach(m => m.visible = false); car.visible = false; hall.visible = false; town.forEach(h => h.visible = true); clouds.forEach((c, j) => c.position.x += 0);
   const fx = s[2](T, T - s[0], clamp((T - s[0]) / (s[1] - s[0])), L) || {}; E.present(fx);
-  const w = WORDS.filter(w => w.start <= T + .02).pop(); if (w && T < w.end + .45) { const u = w.text.toUpperCase().replace(/[.,!?…]+$/, m => /[!?]/.test(m) ? m : '').replace(/^[.…]+/, ''), hs = u.startsWith('HUSS'), hot = /BRAG|BIGGER|DOOR|ROOF|SMALLEST|WIND|BALLOON|HERO|NO$/.test(u); caption(u, T - w.start, { size: hs ? 250 : hot ? 185 : 150, color: hs ? '#ffe14d' : hot ? '#ffe14d' : '#fff', shake: hs, rot: hs ? .08 * (Math.round(w.start * 10) % 2 ? 1 : -1) : 0, y: 1400 }); }
+  const w = WORDS.filter(w => w.start <= V + .02).pop(); if (w && V < w.end + .45) { const u = w.text.toUpperCase().replace(/[.,!?…]+$/, m => /[!?]/.test(m) ? m : '').replace(/^[.…]+/, ''), hs = u.startsWith('HUSS'), hot = /BRAG|BIGGER|DOOR|ROOF|SMALLEST|WIND|BALLOON|HERO|NO$/.test(u); caption(u, (V - w.start) / TEMPO, { size: hs ? 250 : hot ? 185 : 150, color: hs ? '#ffe14d' : hot ? '#ffe14d' : '#fff', shake: hs, rot: hs ? .08 * (Math.round(w.start * 10) % 2 ? 1 : -1) : 0, y: 1400 }); }
   return jpg ? E.out.toDataURL('image/jpeg', .94) : 0; };
 window.ready = true;

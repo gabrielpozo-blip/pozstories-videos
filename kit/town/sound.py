@@ -1,10 +1,12 @@
-"""python3 sound.py voice.mp3 words.json out.wav lips.json TEMPO   Our own dreamy beat and effects, mixed with the voice; also writes the mouth curve."""
+"""python3 sound.py voice.mp3 words.json out.wav lips.json TEMPO [ref_words.json]   out.wav has our beat, out-nomusic.wav only voice and effects. TEMPO raises the pitch with the speed (tape style), like the trend. ref_words = the word times the shots were written for.
+Our own dreamy beat and effects, mixed with the voice; also writes the mouth curve."""
 import sys, json, subprocess, numpy as np, soundfile as sf
-v, wj, out, lj, TEMPO = sys.argv[1:5] + [float(sys.argv[5])]; SR = 44100
-subprocess.run(['ffmpeg','-y','-loglevel','error','-i',v,'-af',f'atempo={TEMPO}','-ar',str(SR),'-ac','1','/tmp/v.wav'],check=True)
+v, wj, out, lj, TEMPO = sys.argv[1:5] + [float(sys.argv[5])]; REF = sys.argv[6] if len(sys.argv) > 6 else None; SR = 44100
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',v,'-af',f'aresample=44100,asetrate={int(44100*TEMPO)},aresample=44100','-ar',str(SR),'-ac','1','/tmp/v.wav'],check=True)
 a,_ = sf.read('/tmp/v.wav'); a = a/np.abs(a).max()*.9; W = json.load(open(wj)); n = int((W[-1]['end']+.1)/TEMPO*SR); N = n+4*SR; mus = np.zeros((N,2)); fx = np.zeros(N); rg = np.random.default_rng(3)
 r = np.array([np.sqrt((a[int(i*SR/30):int((i+1)*SR/30)]**2).mean()) if (i+1)*SR/30 < len(a) else 0 for i in range(int(n/SR*30)+2)]); json.dump([round(float(x),2) for x in np.clip(r/np.percentile(r,92),0,1)], open(lj,'w'))
-T = lambda x: x/TEMPO
+R = json.load(open(REF)) if REF else W; kn = sorted({(o[k], w[k]) for o, w in zip(R, W) for k in ('start','end')}); XO=[0]+[k[0] for k in kn]; XN=[0]+[k[1] for k in kn]
+T = lambda x: float(np.interp(x, XO, XN))/TEMPO
 q = lambda d: np.arange(int(d*SR))/SR
 hz = lambda m: 440*2**((m-69)/12)
 def add(b, at, w, p=0):
@@ -35,13 +37,15 @@ for i in range(1,4): mus[int(.29*i*SR):] += mus[:-int(.29*i*SR)]*.16*.6**i      
 inflate=lambda: np.concatenate([sweep(180,900,.45,.3)*(1+.4*np.sin(2*np.pi*22*q(.45)))])
 for x in (2.52,5.72,11.27,34.78): add(fx,T(x),inflate()); add(fx,T(x)+.42,sweep(700,240,.16,.3)); add(fx,T(x),kick(.7))
 for j in range(4): add(fx,T(6.45+(.42+j)/1.45),kick(1)); add(fx,T(6.45+(.42+j)/1.45),noise(.08,.4,40,6)); add(fx,T(6.45+(.42+j)/1.45)+.02,sweep(320,140,.25,.22))
-e=q(T(3.9)); add(fx,T(8.85),.07*np.sign(np.sin(2*np.pi*(62+8*np.sin(2*np.pi*.7*e))*e))*np.minimum(1,e*4)*np.minimum(1,(T(3.9)-e)*6)); [add(fx,T(9)+o,.13*np.sign(np.sin(2*np.pi*392*q(.13)))*np.exp(-q(.13)*6)) for o in (0,.19)]
+d=T(12.75)-T(8.85); e=q(d); add(fx,T(8.85),.07*np.sign(np.sin(2*np.pi*(62+8*np.sin(2*np.pi*.7*e))*e))*np.minimum(1,e*4)*np.minimum(1,(d-e)*6)); [add(fx,T(9)+o,.13*np.sign(np.sin(2*np.pi*392*q(.13)))*np.exp(-q(.13)*6)) for o in (0,.19)]
 add(fx,T(15.85),sweep(1100,300,.28,.25))
-d=T(27.6-17.6); e=q(d); w=np.convolve(rg.normal(size=len(e)),np.ones(60)/60,'same')*7.7; add(fx,T(17.9),w*(.10+.07*np.sin(2*np.pi*.6*e)+.04*np.sin(2*np.pi*1.7*e))*np.minimum(1,e*1.5)*np.minimum(1,(d-e)*2))
+d=T(27.6)-T(17.6); e=q(d); w=np.convolve(rg.normal(size=len(e)),np.ones(60)/60,'same')*7.7; add(fx,T(17.9),w*(.10+.07*np.sin(2*np.pi*.6*e)+.04*np.sin(2*np.pi*1.7*e))*np.minimum(1,e*1.5)*np.minimum(1,(d-e)*2))
 for j in range(7): add(fx,T(19.7)+.11*j,sweep(300+60*j,900+110*j,.5,.1))
-for j in range(3): at=T(25.52+.64*j); add(fx,at,kick(1.1)); add(fx,at,noise(.12,.3,25,10)); add(fx,at,sweep(900,260,.3,.16))
-d=T(3.9); e=q(d); cr=np.convolve(rg.normal(size=len(e)),np.ones(9)/9,'same')*3; add(fx,T(27.6),cr*.12*np.minimum(1,e*5)*np.minimum(1,(d-e)*1.4)*(1+.4*np.sin(2*np.pi*3.1*e))); [add(fx,T(27.65)+rg.random()*3.2,noise(.03,.2,120,2)) for _ in range(90)]; [add(fx,T(27.7)+.35*j,sweep(700+rg.random()*500,1300,.28,.05)) for j in range(9)]
-add(fx,T(32.72),sweep(1400,2600,.2,.16)); e=q(T(.8)); add(fx,T(34),.35*np.sin(2*np.pi*44*e+4*np.sin(2*np.pi*19*e))*e/e[-1])
+for j in range(3): at=T(R[[i for i,w in enumerate(R) if 'uss' in w['text']][j]]['start']); add(fx,at,kick(1.1)); add(fx,at,noise(.12,.3,25,10)); add(fx,at,sweep(900,260,.3,.16))
+d=T(31.5)-T(27.6); e=q(d); cr=np.convolve(rg.normal(size=len(e)),np.ones(9)/9,'same')*3; add(fx,T(27.6),cr*.12*np.minimum(1,e*5)*np.minimum(1,(d-e)*1.4)*(1+.4*np.sin(2*np.pi*3.1*e))); [add(fx,T(27.65)+rg.random()*3.2,noise(.03,.2,120,2)) for _ in range(90)]; [add(fx,T(27.7)+.35*j,sweep(700+rg.random()*500,1300,.28,.05)) for j in range(9)]
+add(fx,T(32.72),sweep(1400,2600,.2,.16)); e=q(T(34.76)-T(34)); add(fx,T(34),.35*np.sin(2*np.pi*44*e+4*np.sin(2*np.pi*19*e))*e/e[-1])
 for j in range(3): add(fx,T(36.07+.62*j),sweep(260,560,.3,.2)); add(fx,T(36.07+.62*j),kick(.6))
 env=np.zeros(N); aa=np.abs(a); k=int(.12*SR); s=np.convolve(aa,np.ones(k)/k,'same')[:N]; env[:len(s)]=np.clip(s/.12,0,1); duck=1-.45*env
-m=mus*duck[:,None]*1.15+(fx*.55*(1-.25*env))[:,None]; m[:min(len(a),N)]+=a[:N,None]*.95; m=m[:n]; m=np.tanh(m*1.1); m/=np.abs(m).max()/.96; sf.write(out,m,SR); print('seconds',n/SR)
+for M, name in ((mus, out), (mus*0, out.replace('.wav','-nomusic.wav'))):
+    m=M*duck[:,None]*1.0+(fx*.5*(1-.25*env))[:,None]; m[:min(len(a),N)]+=a[:N,None]*.95; m=m[:n]; m=np.tanh(m*1.1); m/=np.abs(m).max()/.96; sf.write(name,m,SR)
+print('seconds',n/SR)
