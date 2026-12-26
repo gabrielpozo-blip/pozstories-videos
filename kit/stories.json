@@ -74,12 +74,12 @@
   "kind": "town",
   "rule": "In this town, your head gets bigger every time you brag",
   "context": "pride and wind",
-  "premise": "The mayor is stuck in front of his own door, the neighbor's head is the roof of his car. Milo never brags and has the smallest head. A storm lifts all big heads like balloons, he pulls them down with ropes (huss huss huss), gets called a hero, brags once and floats away himself.",
+  "premise": "The mayor is stuck in front of his own door, the neighbor's head is the roof of his car. Milo never brags and has the smallest head. A storm lifts all big heads like balloons, he pulls them down with ropes (huss huss huss), gets called a hero, brags once and floats away himself. One-minute version: also the tent on the mayor's face, six people under the neighbor's head in the rain, the teacher whose head is the classroom, the gym guy who lifts his own head, the hat on a grape, the dog, the golden statue; Milo stays modest in the interview and then thinks he is the most humble person in the world.",
   "parts_total": 1,
   "parts_done": 1,
   "voice_id": "pNInz6obpgDQGcFmaJgB",
   "look": "kit/town: our own blocky 3D town, street with colourful houses, town hall",
-  "seconds": 26.4,
+  "seconds": 60,
   "applied": "First video of the new In this town theme: big heads in frame 1, 35 seconds, one rule, twist at the end.",
   "posted": "First version (voice Jett, own beat) was posted Dec 26, 2026 and deleted by the user because of the voice and the music. Second version with Adam's voice, no music, was given to him to post with the real song. Never queue it."
  }

@@ -23,5 +23,5 @@ if __name__ == '__main__':
         sys.exit()
     ps = [Process(target=part, args=(k, 2)) for k in range(2)]; [p.start() for p in ps]; [p.join() for p in ps]
     open(f'{work}/l.txt', 'w').write("file 'p0.mp4'\nfile 'p1.mp4'\n"); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-i', f'{work}/l.txt', '-c', 'copy', f'{work}/silent.mp4'], check=True)
-    for a, o in (('mix.wav', 'out.mp4'), ('mix-nomusic.wav', 'out-nomusic.mp4')): subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/silent.mp4', '-i', f'{work}/{a}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{work}/{o}'], check=True)
+    for a, o in [x for x in (('mix.wav', 'out.mp4'), ('mix-nomusic.wav', 'out-nomusic.mp4')) if os.path.exists(f'{work}/{x[0]}')]: subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{work}/silent.mp4', '-i', f'{work}/{a}', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', f'{work}/{o}'], check=True)
     print('DONE')

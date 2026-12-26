@@ -33,7 +33,7 @@ export function person(o) {
   if (o.bolt) { const s = new THREE.Shape(); [[.08, .32], [-.17, -.03], [-.01, -.03], [-.08, -.33], [.18, .07], [.02, .07]].forEach((p, i) => i ? s.lineTo(...p) : s.moveTo(...p)); const m = new THREE.Mesh(new THREE.ExtrudeGeometry(s, { depth: .03, bevelEnabled: false }), mat('#ffffff')); m.position.set(0, 1.46, .25); body.add(m); }
   if (o.tie) body.add(box(.14, .6, .05, o.tie, 0, 1.6, .27, .02));
   P.armL = limb(.32, .95, .36, o.shirt, -.66, 1.92, o.skin); P.armR = limb(.32, .95, .36, o.shirt, .66, 1.92, o.skin);
-  const head = P.head = new THREE.Group(); head.position.y = 1.97; body.add(head); P.body = body;
+  const head = P.head = new THREE.Group(); head.position.y = 1.97; body.add(head); P.body = body; P.neck = box(.42, 1, .42, o.skin, 0, 1.97, 0, .05); P.neck.visible = false; body.add(P.neck); if (o.wide) { torso.scale.x = o.wide; P.armL.position.x *= o.wide; P.armR.position.x *= o.wide; P.armL.scale.set(1.35, 1, 1.35); P.armR.scale.set(1.35, 1, 1.35); }
   head.add(box(1.02, .98, .98, o.skin, 0, .5, 0, .12));
   const cv = document.createElement('canvas'); cv.width = cv.height = 256; P.g = cv.getContext('2d'); P.tex = new THREE.CanvasTexture(cv); P.tex.colorSpace = THREE.SRGBColorSpace; P.tex.anisotropy = 8;
   const face = new THREE.Mesh(new THREE.PlaneGeometry(.98, .94), new THREE.MeshStandardMaterial({ map: P.tex, transparent: true, roughness: .8 })); face.position.set(0, .49, .496); head.add(face);
@@ -62,7 +62,7 @@ export function pose(P, o = {}) {   // x y z ry head walk(phase) arms [l, r] (x)
   P.legL.rotation.x = o.legs ? o.legs[0] : -w; P.legR.rotation.x = o.legs ? o.legs[1] : w; P.armL.rotation.set(a[0], 0, -az[0]); P.armR.rotation.set(a[1], 0, az[1]);
   P.body.position.y = o.walk === undefined ? (o.bob || 0) : Math.abs(Math.cos(o.walk)) * .07; P.body.rotation.set(o.lean || 0, 0, o.tilt || 0);
   const h = o.head || 1, q = o.squash || 0; P.head.scale.set(h * (1 + q), h * (1 - q), h * (1 + q)); P.head.rotation.set(o.hx || 0, o.hy || 0, o.hz || 0);
-  if (o.shades !== undefined) P.shades.visible = o.shades; faceDraw(P, o.mood, o.mouth, o.blink, o.look);
+  const lf = o.lift || 0; P.head.position.y = 1.97 + lf; P.neck.visible = lf > .02; P.neck.scale.y = lf + .1; P.neck.position.y = 1.97 + lf / 2; if (o.shades !== undefined) P.shades.visible = o.shades; faceDraw(P, o.mood, o.mouth, o.blink, o.look);
 }
 // ---------- town ----------
 export function house(x, z, c, roof, o = {}) {
@@ -81,8 +81,10 @@ export function ground() {
 }
 // ---------- picture ----------
 export const out = document.createElement('canvas'); out.width = W; out.height = H; const G = out.getContext('2d');
-export function caption(word, age, o = {}) { if (!word) return; const s = (o.size || 150) * (1 + .22 * Math.max(0, 1 - age * 9)); G.save(); G.translate(W / 2 + (o.shake ? Math.sin(age * 90) * 10 : 0), o.y || 1330); G.rotate(o.rot || 0); let f = s; G.font = `${f}px Lilita One`; const w = G.measureText(word).width; if (w > 940) { f *= 940 / w; G.font = `${f}px Lilita One`; } G.textAlign = 'center'; G.textBaseline = 'middle'; G.lineJoin = 'round'; G.strokeStyle = '#17131f'; G.lineWidth = f * .24; G.strokeText(word, 0, f * .05); G.fillStyle = o.color || '#ffffff'; G.fillText(word, 0, 0); G.restore(); }
+export function caption(word, age, o = {}) { if (!word) return; const s = (o.size || 150) * (1 + .22 * Math.max(0, 1 - age * 9)); G.save(); G.translate((o.x || W / 2) + (o.shake ? Math.sin(age * 90) * 10 : 0), o.y || 1330); G.rotate(o.rot || 0); let f = s; G.font = `${f}px Lilita One`; const w = G.measureText(word).width; if (w > 940) { f *= 940 / w; G.font = `${f}px Lilita One`; } G.textAlign = 'center'; G.textBaseline = 'middle'; G.lineJoin = 'round'; G.strokeStyle = '#17131f'; G.lineWidth = f * .24; G.strokeText(word, 0, f * .05); G.fillStyle = o.color || '#ffffff'; G.fillText(word, 0, 0); G.restore(); }
 export function present(fx = {}) { renderer.render(scene, camera); G.globalAlpha = 1; G.drawImage(renderer.domElement, 0, 0); const v = G.createRadialGradient(W / 2, H * .47, H * .32, W / 2, H * .47, H * .72); v.addColorStop(0, 'rgba(20,10,40,0)'); v.addColorStop(1, `rgba(20,10,40,${fx.vig ?? .32})`); G.fillStyle = v; G.fillRect(0, 0, W, H);
   if (fx.lines) { G.strokeStyle = 'rgba(255,255,255,.75)'; for (let i = 0; i < 46; i++) { const a = i * 2.399 + Math.floor(fx.t * 15) * .7, r0 = 620 + 170 * Math.abs(Math.sin(i * 5 + Math.floor(fx.t * 15))); G.lineWidth = 5 + 9 * Math.abs(Math.sin(i * 3)); G.beginPath(); G.moveTo(W / 2 + Math.cos(a) * r0 * .8, H * .45 + Math.sin(a) * r0 * 1.25); G.lineTo(W / 2 + Math.cos(a) * 1500, H * .45 + Math.sin(a) * 2000); G.stroke(); } }
   if (fx.flash) { G.fillStyle = `rgba(255,255,255,${fx.flash})`; G.fillRect(0, 0, W, H); } }
 export const look = (px, py, pz, x, y, z, fov = 42, shake = 0, t = 0) => { camera.position.set(px + Math.sin(t * 71) * shake, py + Math.sin(t * 83) * shake, pz); camera.fov = fov; camera.updateProjectionMatrix(); camera.lookAt(x, y, z); sun.target.position.set(x, 2, z); sun.position.set(x + 14, 26, z + 16); };
+
+export function sign(text, w, h, o = {}) { const c = document.createElement('canvas'); c.width = 1024; c.height = Math.round(1024 * h / w); const g = c.getContext('2d'); g.fillStyle = o.bg || '#1f6b4a'; g.fillRect(0, 0, c.width, c.height); g.fillStyle = o.fg || '#fff'; g.textAlign = 'center'; g.textBaseline = 'middle'; const L = text.split('|'), f = Math.min(c.height / L.length * .72, 1800 / Math.max(...L.map(l => l.length))); g.font = `${f}px Lilita One`; L.forEach((l, i) => g.fillText(l, 512, c.height * (i + .5) / L.length)); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; const G = new THREE.Group(); G.add(box(w + .2, h + .2, .16, o.frame || '#8a5a36', 0, 0, 0, .04)); const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: t, roughness: .9 })); m.position.z = .09; G.add(m); return G; }
