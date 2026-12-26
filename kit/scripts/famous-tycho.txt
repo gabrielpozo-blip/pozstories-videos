@@ -1,0 +1,44 @@
+True Story | The Nose Duel | style_tycho
+duel hook shake late panel=OVER_MATH! | [urgent, amazed] My boss got his nose chopped off! Over MATH! | moose@540 shock
+study | [proud, storytelling] This is Tycho Brahe, superstar astronomer. Look closely. The nose is metal. | ty@540 calm then:happy
+study sparks | [amused] And this is the nose. | moose@270 happy ; nose@770 angry then:happy "Solid gold, darling. Do not touch."
+island | [cheerful, proud] I'm his pet moose. Yes, a real moose. Look it up! | moose@540<-200 happy cheer
+island dim | [awkward, quieter] Why am I floating? We'll get to that. I'm not ready. | moose@540 shock then:sad
+hall panel=DECEMBER_1566 | [storytelling, sly] Germany, 1566. Tycho is twenty, and he's at a party. | tyn@330 happy cheer ; cousin@760 happy
+hall | [building up] He and his cousin start arguing. People say it was about math! | tyn@300 calm then:angry shake ; cousin@780 calm then:angry shake
+hall | [deadpan] Normal people solve math with a pencil. | moose@280 calm ; nose@770 calm "Boring. Fetch a sword."
+duel panel=DECEMBER_29 | [shocked, rising] They picked swords. Outside. In the dark! | tyn@300 angry +sword ; cousin@780 angry +sword
+duel dark swords | [fast, whispering, giggling] Two angry nerds, swinging swords, seeing absolutely nothing! | tyn@330 scared shake +sword ; cousin@750 scared shake +sword
+duel shake flynose swords | [action, then flat] Swish! Swoosh! And then... plop. | cousin@800 angry then:shock +sword ; moose@240 scared then:shock
+burst panel=460_YEARS_AGO | [excited] A piece of his nose. Gone. 460 years ago this week! | moose@540 shock then:happy jump
+study | [impressed] So he wore a metal one. For the rest of his life! | ty@280 sad then:happy ; nose@780<1230 happy "Enter me. Applause, please."
+study gluey | [laughing] He even carried a little box of glue. Everywhere! | ty@300 happy +glue ; moose@780 happy
+hall flynose | [horrified giggle] Now imagine he sneezes at dinner. | moose@280 happy then:shock ; nose@770 scared then:angry "We do not discuss Tuesday."
+sky | [mysterious whisper] Then one night in 1572, Tycho looks up. Something is wrong. | ty@540 calm then:shock
+sky shake novashow | [amazed shout] A brand new star! Where no star was before! | ty@240 shock ; nova@740 happy cheer "Surprise, babies!"
+island novashow | [impressed] So bright, you could see it in the daytime! | moose@270 shock then:happy ; nova@770 calm "I'm not bright. I'm FAMOUS."
+throne | [teasing, slow] So the king gave him a present. Not a medal. Not a hat. | king@300 happy ; ty@780 calm then:happy
+island shake sparks fanfare panel=A_WHOLE_ISLAND! | [screaming with joy] An ISLAND! A whole island! | moose@280 shock jump ; nose@780 happy "Finally. Some privacy."
+tower | [awed] He built a castle just to watch the stars. With giant machines! | ty@300 happy ; moose@780 shock then:happy
+throne money | [gossipy] Some say he owned one percent of all the wealth in Denmark! | ty@280 happy cheer ; nose@780 angry "And I got paid in glue."
+under eyes | [spooky whisper] And under his dinner table sat Jepp, his jester. | moose@290 scared
+under eyes | [mysterious] Tycho believed Jepp could see the future. | moose@280 calm then:shock ; nose@770 calm "Did he warn the moose?"
+stairs dim | [long sigh, sad] Fine. Let's talk about me. | moose@540 shock then:sad
+island hearts | [nostalgic, happy] I was a great pet! I ran next to his carriage like a dog. | moose@540<-200 happy run
+hall beer | [ashamed, small voice] But I had one problem. I really loved beer. | moose@540 happy then:sad +mug
+throne sparks | [excited] Then a nobleman borrows me. As the star of his party! | lord@280 happy cheer ; moose@760 shock then:happy cheer
+hall beer woozy | [drunk, slurring happily] I went upstairs. I drank. And drank. And drank. | moose@540 happy cheer +mug
+stairs tense | [slow, worried] And then I learned something. Stairs also go down. | moose@540 calm then:scared
+stairs shake tumble | [yelling, falling] Boom! Bang! Bonk! Ouch! | moose@540 shock
+stairs dim ghosty | [quiet, sad] And that's how I died. A real moose. Real history. | moose@300 sad ; nose@780 sad "I laughed. Then cried."
+hall panel=PRAGUE_1601 | [storytelling, hushed] Now his own ending. 1601. A very fancy dinner. | ty@540 happy
+hall drops | [whispering, tense] He really needs to pee. But leaving the table early is rude. | ty@540 calm then:scared shake
+hall clock drops | [strained, slower and slower] So he holds it. And holds it. And holds it! | ty@300 scared shake ; moose@790 scared
+sky dim | [soft, tender] Eleven days later, he was gone. Killed by good manners. | moose@300 sad ; nova@780 sad
+lab panel=2010 | [suspenseful] In 2010, scientists opened his grave. They were looking for poison. | doc@300 calm ; nose@780 calm then:scared
+lab | [relieved, then teasing] No murder! But they did test where the nose had been. | doc@280 happy ; nose@780 shock then:happy "It's gold! Tell them it's GOLD!"
+burst shake brass panel=BRASS! | [gleeful shout] Not gold. It was BRASS! | nose@540 shock "Brass?! Like a DOORKNOB?!"
+burst brass sparks | [laughing hard, out of breath] Four hundred years of attitude! From a doorknob! | moose@290 happy cheer ; nose@780 angry then:sad
+study tense vanish | [low, mysterious] One mystery is left. While his family planned the funeral, something vanished. | moose@540 calm then:scared
+study tense vanish | [suspenseful whisper] His own assistant took it. And later, he admitted it! | kep@300 calm then:happy +secret ; moose@780 scared then:shock
+sky close=540 sparks | [excited, urgent] It changed how we see the whole sky! Want to know? Tell me in the comments! | moose@540 shock then:happy

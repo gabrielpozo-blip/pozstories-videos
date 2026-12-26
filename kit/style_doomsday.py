@@ -4,6 +4,8 @@ import cairocffi as C
 import numpy as np
 W, H, FPS = 1080, 1920, 30
 STEP = 1            # a new drawing for every frame
+HOST = 'pop'        # who tells the video: this character's mouth follows the narration (a new style sets D.HOST)
+ZOOM = {}; SIZE = {}  # a new style adds the camera zoom and the size of its own characters here
 LIP = None          # how far the mouth of the character being drawn is open, 0 to 1
 FLOOR = 1450
 FONT = 'Lilita One'
@@ -179,10 +181,10 @@ def env(v, t): k = t * 30; j = int(k); return 0 if not v or k < 0 or j >= len(v)
 def character(g, c, t, i, n, sc):
     global LIP
     x0, x, k = c.get('from', c.get('was', c['x'])), c['x'], min(1, t / (1.1 if 'from' in c else .45)); mov = x0 != x and k < 1; who = c['who']; d = c.get('face', 1); mood = feeling(c, sc, t); ts = sc.get('turn', 1.3) if c.get('then') and t > sc.get('turn', 1.3) else 0; tm = t - ts   # time since this feeling began
-    talking = c.get('says') and c['says_at'] < t < c['says_end']; LIP = env(c.get('lips'), t - c['says_at']) if talking else env(sc.get('lips'), t - .12) if who == 'pop' else None
+    talking = c.get('says') and c['says_at'] < t < c['says_end']; LIP = env(c.get('lips'), t - c['says_at']) if talking else env(sc.get('lips'), t - .12) if who == HOST else None
     if LIP is not None and not talking and LIP < .02 and t > len(sc.get('lips', [])) / 30 + .2: LIP = None
     act = 'walk' if mov else c.get('act', 'idle')
-    if act == 'idle' and (talking or (who == 'pop' and LIP is not None and mood in ('calm', 'happy', 'angry'))) and not c.get('hold'): act = 'talk'
+    if act == 'idle' and (talking or (who == HOST and LIP is not None and mood in ('calm', 'happy', 'angry'))) and not c.get('hold'): act = 'talk'
     hop = abs(math.sin(t * 7)) * 90 if act == 'jump' else abs(math.sin(t * 9)) * 30 if act == 'cheer' else abs(math.sin(t * 13)) * 20 if mov or act == 'run' else 0
     ent = 1 if 'from' in c or 'was' in c else back((t - .03 - .08 * n) / .3); lean = 0; dx = 0; sx = sy = 1 + .012 * math.sin(t * 4 + n); sy = 2 - sx
     if mood == 'shock' and tm < .5: q = tm / .5; hop += 120 * math.sin(pi * min(1, q * 1.15)) * (q < .87); sy *= 1 + .26 * math.sin(pi * q) - .16 * max(0, 1 - abs(q - .95) * 8); sx = 1 / sy; lean = -.1 * d * math.sin(pi * q)      # leaps back in surprise
@@ -193,11 +195,11 @@ def character(g, c, t, i, n, sc):
     elif mood == 'happy': lean = .035 * math.sin(t * 5 + n); hop += 9 * abs(math.sin(t * 5 + n))
     if act == 'shake': dx += 6 * math.sin(t * 44)
     if act == 'jump': sy *= 1 + .08 * math.cos(t * 14); sx /= 1 + .08 * math.cos(t * 14)
-    if talking or (who == 'pop' and LIP): sy *= 1 + .035 * (LIP or 0); sx /= 1 + .02 * (LIP or 0)
+    if talking or (who == HOST and LIP): sy *= 1 + .035 * (LIP or 0); sx /= 1 + .02 * (LIP or 0)
     if sc.get('vacuum') and who != 'vac': lean += .2 + .05 * math.sin(t * 21); dx += 10 * math.sin(t * 5)                                                    # sucked towards the vacuum
     g.save(); g.translate(x0 + (x - x0) * ease(k) + dx, FLOOR + (1 - ent) * 560)
     for q, al in ((1.18, .12), (1, .16), (.8, .16)): g.save(); g.scale(1, .17); g.new_path(); g.arc(0, 0, (150 if who != 'vac' else 330) * q * (1 - min(hop, 150) / 260), 0, 2 * pi); g.restore(); g.set_source_rgba(.03, .02, .1, al); g.fill()
-    g.translate(0, -hop); g.rotate(lean); z = {'kid': .5, 'vac': 1.22}.get(who, 1.0); g.scale(z * sx, z * sy)
+    g.translate(0, -hop); g.rotate(lean); z = ({'kid': .5, 'vac': 1.22} | SIZE).get(who, 1.0); g.scale(z * sx, z * sy)
     if who == 'kid': pop(g, mood, act, t + n, d, c.get('hold'), True)
     elif who == 'santa': star(g, mood, act, t, d, c.get('hold'), True)
     elif who == 'star' and mood == 'happy' and c.get('hold') is None and sc.get('steal'): star(g, 'shock', act, t, d, None)
@@ -336,8 +338,8 @@ def bubble(g, s, c, t, close):
 # ---------- the camera: cuts to whoever feels or says something
 def camera(sc, t, i):
     D = sc['seconds']; C0 = sc['cast']; one = len(C0) == 1; nar = len(sc.get('lips', [])) / 30
-    Z = dict(pop=1.62, gus=1.36, chip=1.62, star=1.5, santa=1.4, pen=1.36, clap=1.5, kid=1.3, vac=1.0)
-    near = lambda c, m=1: (Z[c['who']] * m, c['x'], FLOOR - FACE[c['who']], 1190 if c['who'] != 'gus' else 1160); wide = (1.03, 540, FLOOR, FLOOR); main = next((c for c in C0 if c['who'] == 'pop'), C0[0]); K = [(-9, wide)]
+    Z = dict(pop=1.62, gus=1.36, chip=1.62, star=1.5, santa=1.4, pen=1.36, clap=1.5, kid=1.3, vac=1.0) | ZOOM
+    near = lambda c, m=1: (Z[c['who']] * m, c['x'], FLOOR - FACE[c['who']], 1190 if c['who'] != 'gus' else 1160); wide = (1.03, 540, FLOOR, FLOOR); main = next((c for c in C0 if c['who'] == HOST), C0[0]); K = [(-9, wide)]
     if sc.get('hook'): K = [(-9, near(main, 1.75)), (.42, near(main, .92)), (sc['turn'], near(main, 1.2))]
     elif sc.get('close'): K = [(-9, near(main, .86)), (.0, near(main))]
     elif one: K = [(-9, (1.16, 540, FLOOR - 120, FLOOR - 120))]

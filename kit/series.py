@@ -89,7 +89,7 @@ def cast_lines(path):
     """json {spoken line: [mp3 beside the json, start, end]} -> clips"""
     out = {}
     for t, (f, a, b) in json.load(open(path)).items():
-        x = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(a), '-t', str(b - a), '-i', os.path.join(os.path.dirname(path), f), '-ac', '1', '-ar', '44100', '-f', 'f32le', '-'], stdout=subprocess.PIPE, check=True).stdout, dtype=np.float32); out[t] = tidy(x, 1.1)
+        x = np.frombuffer(subprocess.run(['ffmpeg', '-loglevel', 'error', '-ss', str(a), '-t', str(b - a), '-i', os.path.join(os.path.dirname(path), f), '-ac', '1', '-ar', '44100', '-f', 'f32le', '-'], stdout=subprocess.PIPE, check=True).stdout, dtype=np.float32); out[t] = tidy(x)
     return out
 
 def speak(story, milo=None, cast=None):

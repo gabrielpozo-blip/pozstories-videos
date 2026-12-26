@@ -7,4 +7,5 @@ K=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 [ -d sherpa-onnx-whisper-base.en ] || { curl -sSL -o w.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2; tar xjf w.tar.bz2; rm w.tar.bz2; }
 fc-list | grep -qi poppins || { mkdir -p ~/.fonts; curl -sSL -o ~/.fonts/Poppins-Bold.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf; fc-cache -f; }
 fc-list | grep -qi lilita || { mkdir -p ~/.fonts; curl -sSL -o ~/.fonts/LilitaOne-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/lilitaone/LilitaOne-Regular.ttf; fc-cache -f; }
+fc-list | grep -qi berkshire || { mkdir -p ~/.fonts; curl -sSL -o ~/.fonts/BerkshireSwash-Regular.ttf https://raw.githubusercontent.com/google/fonts/main/ofl/berkshireswash/BerkshireSwash-Regular.ttf; fc-cache -f; }
 echo ready

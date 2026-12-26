@@ -15,5 +15,29 @@
    "chip": "o7bn7T3k6h58H9hn9j3y",
    "crew": "SOYHLrjzK2X1ezoPC6cr"
   }
+ },
+ {
+  "slug": "famous-tycho",
+  "title": "The Nose Duel",
+  "kind": "famous",
+  "person": "Tycho Brahe",
+  "premise": "The ghost of Tycho Brahe's pet moose tells the true story of his boss: a sword duel over math in the dark (Dec 29, 1566), a metal nose, a new star, a whole island, the moose who drank beer and fell down the stairs, death by good manners. Twist: the vain golden Nose turns out to be brass, like a doorknob. Open cliffhanger: what his assistant took from the house (Kepler took the star observations, and with them found that planets move in ellipses).",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "VjgsT5aF5XmdS15rVG4F",
+  "look": "living 1500s manuscript: brown ink lines, hatching, watercolour, gold and vine page border, ribbon captions, pages that turn, lute music (style_tycho.py)",
+  "why_it_should_work": "absurd but true, the duel was 460 years ago this very week, a vain talking nose, the narrator's own death as the middle twist",
+  "side_voices": {
+   "nose": "NXaTw4ifg0LAguvKuIwZ",
+   "nova": "f0vNdtH72khW5Ijep30q"
+  },
+  "sources": [
+   "https://www.astronomy.com/science/tycho-brahe-timeline",
+   "https://mathshistory.st-andrews.ac.uk/Biographies/Brahe.html",
+   "https://www.livescience.com/24835-astronomer-tycho-brahe-death.html",
+   "https://www.mentalfloss.com/article/50409/tycho-brahe-astronomer-drunken-moose",
+   "https://galileoandeinstein.phys.virginia.edu/lectures/tychob.html",
+   "https://gizmodo.com/the-crazy-life-and-crazier-death-of-tycho-brahe-histor-5696469"
+  ]
  }
 ]
