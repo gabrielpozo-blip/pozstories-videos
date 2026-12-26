@@ -1,0 +1,15 @@
+It Really Happened | The Emu War | style_emu
+wheat hook now shake feathers hat panel=BIRDS_1,_ARMY_0 | [shouting, stunned, urgent] These birds beat an army with MACHINE GUNS! | boss@540<540 angry then:happy ; digger@850<851 scared +gun
+wheat low flock panel=AUSTRALIA,_1932 | [offended, huffy] True story. Australia, 1932. I was there. Nobody asked me! | tick@540 happy then:angry
+farm shake flock | [alarmed, fast] Twenty thousand hungry emus storm the farms! | farmer@540 shock then:scared
+farm sparks | [disbelief, laughing] The farmers ask for machine guns. And they GET them! | farmer@280 sad then:happy ; digger@780<1200 happy +gun
+wheat low bullets panel=10,000_BULLETS | [proud, like a parade announcer] Three soldiers. Two guns. Ten thousand bullets. What could go wrong? | major@290 happy cheer ; boss@800 calm "Cute."
+dam tense flock | [whispering, excited] The big ambush. A thousand birds walk right in! | major@300 happy ; digger@760 calm then:scared +gun
+dam jam | [building up, then flat and embarrassed] And then... the gun jams. | digger@300 happy then:shock +gun ; boss@790 calm "Awkward."
+road chase | [shouting over an engine, thrilled] So they put a gun on a truck. The birds are FASTER! | truck@330 happy then:scared ; boss@830 happy run "Nice truck, grandpa!"
+night tense eyes | [spooky whisper] Now it gets creepy. Soldiers notice each flock has a leader. | tick@300 scared ; digger@770 calm then:scared
+night tense eyes close=540 | [very slow, frightened whisper] A tall one. On guard. Watching them. | boss@540 calm then:angry "Nice hat. It's mine now."
+camp low shake panel=LIKE_TANKS! | [panicked shout] The major says emus take bullets like TANKS! | tank@700 angry ; major@230 shock then:scared
+wheat dim hat nohat | [tired, defeated sigh] Thousands of shots later, the army goes home. | digger@300 sad ; boss@780 calm then:happy "Bye-bye!"
+hall sparks medals hat | [amused, delighted] Medals? One politician says: give them to the EMUS! | pol@280 calm then:happy cheer ; boss@770 happy cheer "Finally. Respect."
+burst low hat panel=ROUND_2! | [wild excitement, like a boxing announcer] But the army came back for round two. So, who REALLY won? | tick@540 happy cheer +bell ; boss@220 angry ; major@870 angry

@@ -5,7 +5,7 @@ import numpy as np
 W, H, FPS = 1080, 1920, 30
 STEP = 1            # a new drawing for every frame
 HOST = 'pop'        # who tells the video: this character's mouth follows the narration (a new style sets D.HOST)
-ZOOM = {}; SIZE = {}  # a new style adds the camera zoom and the size of its own characters here
+ZOOM = {}; SIZE = {}; MARK = {}  # MARK lifts the ! and anger signs of tall characters; a new style adds the camera zoom and the size of its own characters here
 LIP = None          # how far the mouth of the character being drawn is open, 0 to 1
 FLOOR = 1450
 FONT = 'Lilita One'
@@ -204,7 +204,7 @@ def character(g, c, t, i, n, sc):
     elif who == 'santa': star(g, mood, act, t, d, c.get('hold'), True)
     elif who == 'star' and mood == 'happy' and c.get('hold') is None and sc.get('steal'): star(g, 'shock', act, t, d, None)
     else: DRAW[who](g, mood, act, t, d, c.get('hold'))
-    LIP = None; F = FACE.get(who, 250)
+    LIP = None; F = FACE.get(who, 250) + MARK.get(who, 0)
     if mood == 'shock' and tm < 1.1 and who != 'kid':     # !
         q = back(tm / .18) * (1 if tm < .9 else max(0, 1 - (tm - .9) / .2)); g.save(); g.translate(150 * d if who != 'gus' else 165 * d, -F - 190); g.rotate(.18 * d + .06 * math.sin(t * 30)); g.scale(q, q); poly(g, [(-24, -120), (24, -120), (13, -10), (-13, -10)]); cut(g, '#ff2f3f', 7, 7); dot(g, 0, 26, 19); cut(g, '#ff2f3f', 7, 7); g.restore()
     if mood == 'angry':                                    # steam and an angry mark
@@ -433,7 +433,7 @@ def draw(sc, cast, bg, t, i):
     s = C.ImageSurface(C.FORMAT_RGB24, W, H); g = C.Context(s); far, floor, near = bg; sc.setdefault('turn', max(.8, .56 * len(sc.get('lips', [])) / 30)); cam = camera(sc, t, i); main = next((c for c in sc['cast'] if c['who'] == 'pop'), sc['cast'][0])
     hit = max([1 - t / .5 if sc.get('shake') else 0] + [1 - (t - sc['turn']) / .35 for c in sc['cast'] if c.get('then') == 'shock' and t >= sc['turn']] + [.8 - t / .35 if any(c.get('mood') == 'shock' for c in sc['cast']) else 0] + [.5 * (1 - (t - .3) / .25) if sc.get('panel') and not sc.get('late') and t > .3 else 0]); hit = max(0, hit); q = 5 if sc.get('vacuum') else 0
     g.translate(math.sin(t * 75) * 20 * hit + q * math.sin(t * 61), math.cos(t * 63) * 14 * hit + q * math.cos(t * 53)); j = 1 + .025 * (hit > 0) + (.012 if q else 0); g.translate(540, 1000); g.scale(j, j); g.translate(-540, -1000)
-    g.save(); place(g, cam, .72); g.set_source_surface(far); g.get_source().set_filter(C.FILTER_BILINEAR); g.paint(); shows(g, sc, t, i); g.restore()
+    g.save(); place(g, cam, .72); g.set_source_surface(far); g.get_source().set_filter(C.FILTER_BILINEAR); g.get_source().set_extend(C.EXTEND_PAD); g.paint(); shows(g, sc, t, i); g.restore()
     (sc.get('pages') or sc.get('money')) and rain(g, sc, t, i)      # paper flies behind the faces
     g.save(); z, fx = place(g, cam); g.set_source_surface(floor); g.get_source().set_filter(C.FILTER_BILINEAR); g.paint()
     for n, c in enumerate(sc['cast']): character(g, c, t, i, n, sc)

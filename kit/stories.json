@@ -39,5 +39,33 @@
    "https://galileoandeinstein.phys.virginia.edu/lectures/tychob.html",
    "https://gizmodo.com/the-crazy-life-and-crazier-death-of-tycho-brahe-histor-5696469"
   ]
+ },
+ {
+  "slug": "event-emu",
+  "title": "The Emu War",
+  "kind": "event",
+  "event": "The Emu War, Western Australia, November 1932",
+  "premise": "Professor Tick reports from a war between three soldiers with two machine guns and 20,000 emus: the gun jams at the big ambush, the truck is slower than the birds, each flock has a leader who watches the soldiers, and a politician wants to give the medals to the emus. The Boss, the emus' bored and regal leader, steals the soldier's hat. Open question: who really won, because the army came back for round two.",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "fGIZlgPQ75MMlvQ6WxgY",
+  "look": "Professor Tick's paper cut-outs in the Australian outback: wheat, red hills, wind pump, billabong, night full of eyes, marching band (style_emu.py)",
+  "why_it_should_work": "the whole twist fits into one sentence, true, absurd, a villain with style, ends on a question to argue about and loops back into the first line",
+  "side_voices": {
+   "boss": "mJiaxdei54CMciYXeCtS"
+  },
+  "length_test": true,
+  "week": "2026-12-21",
+  "seconds": 58.9,
+  "applied": "Lessons 3 and 4: the twist (BIRDS 1, ARMY 0) is on screen in the very first frame, and it is the weekly short test video (59 instead of 171 seconds).",
+  "flop_check": 15,
+  "sources": [
+   "https://en.wikipedia.org/wiki/Emu_War",
+   "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+   "https://australiangeographic.com.au/?p=23036",
+   "https://www.historyhit.com/the-great-emu-war/",
+   "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+   "https://sandboxx.us/news/no-australia-never-lost-the-great-emu-war-of-1932"
+  ]
  }
 ]

@@ -1,0 +1,32 @@
+{
+ "Cute.": [
+  "event-emu-boss.mp3",
+  0.05,
+  1.0
+ ],
+ "Awkward.": [
+  "event-emu-boss.mp3",
+  1.95,
+  2.95
+ ],
+ "Nice truck, grandpa!": [
+  "event-emu-boss.mp3",
+  3.42,
+  5.85
+ ],
+ "Nice hat. It's mine now.": [
+  "event-emu-boss.mp3",
+  6.48,
+  9.4
+ ],
+ "Bye-bye!": [
+  "event-emu-boss.mp3",
+  9.95,
+  11.4
+ ],
+ "Finally. Respect.": [
+  "event-emu-boss.mp3",
+  12.0,
+  14.4
+ ]
+}

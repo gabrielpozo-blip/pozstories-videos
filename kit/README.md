@@ -58,6 +58,8 @@ Line 1 of the script may be `number or badge | title | style_NAME`: series.py th
 
 A second worked example: style_tycho.py (ink and watercolour manuscript). It imports style_doomsday.py as D and replaces only what looks different: D.HOST = who tells the video (their mouth follows the narration), D.cut, D.limb, D.prop, D.DRAW, D.FACE, D.TOP, D.ZOOM, D.SIZE. Rendered with TEMPO=1.2, which now also sets the pace of the side voices. After align.py, check that no line starts or ends with a word of its neighbour, and correct the cuts.json by hand if it does. A whole render takes about 8 minutes.
 
+A third worked example, for Professor Tick: style_emu.py (his paper look with people, animals, a truck and moving flocks). Useful scene flags there: `low` puts the panel under the faces and still lets the camera cut in, `now` shows the panel from the very first frame. For the first scene write `who@540<540`, so that the character already stands there in frame 1 and doesn't pop up from below. D.MARK lifts the ! and anger signs of tall characters off their face.
+
 ## Special requests for the first videos
 (The order at the top replaces the dates in this part.)
 The user asked for this on Dec 25, 2026: the video of Saturday, Dec 26, 2026 is a single MOVIE episode about Avengers: Doomsday, not Part 1 of a new story. Slug movie-doomsday. ALREADY MADE on Dec 25 and in the queue: do not make it again.
@@ -93,6 +95,7 @@ The user asked for this on Dec 25, 2026: the show has sections, and each has its
 - MOVIES and rankings: Poppy the popcorn (next part).
 - HISTORY (every EVENT episode), myths and folklore, animals and plants, what-if videos (also pop-weird-facts, which opens with the jellyfish): Professor Tick, an old hourglass with an explorer's hat, a monocle and a huge white moustache. He was there for everything and is offended that nobody asked him.
 - ANIME (every episode about anime: pop-goku-dad, and pop-top5-anime, where Onzo ranks instead of Poppy, badge "Hot Take"): Onzo, a tiny rice ball with a black seaweed belt, a red headband and blue flame hair, who believes he is the strongest fighter in the universe and shouts the names of his attacks. Never draw a real anime character.
+- PROFESSOR TICK'S VOICE, chosen in his first episode (event-emu, Dec 26, 2026), keep it for ever: Gerald, fGIZlgPQ75MMlvQ6WxgY. He speaks slowly, so render with TEMPO=1.24.
 - Tick and Onzo get their ElevenLabs voices in their first episode: choose a fitting one, write it into this part, and keep it for ever. Host, voice and paper look stay; topics, jokes, places, guests and endings are new every time. This beats the rule about a new character, voice and look for every video.
 - Hosts may visit each other for a quick joke.
 - Famous people, versus videos and Pokemon talk get new characters, as good as these.
