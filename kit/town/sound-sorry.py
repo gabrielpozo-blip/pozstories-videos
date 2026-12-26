@@ -1,5 +1,5 @@
 """python3 sound-sorry.py WORK   Voice, effects and our own bouncy music for town-sorry. The music stops at the big moments. Writes mix.wav (music) and mix-nomusic.wav."""
-import sys, json, numpy as np, soundfile as sf
+import sys, json, subprocess, numpy as np, soundfile as sf
 K=sys.argv[1]+'/'; a,SR=sf.read(K+'voice.wav'); N=len(a); W=json.load(open(K+'words.json')); rg=np.random.default_rng(3); fx=np.zeros(N+SR*4); S=[]; c=[]
 for w in W:
     c.append(w)
@@ -59,6 +59,15 @@ def mute(a,b): g[(X>=a-.02)&(X<b)]=0
 mute(st(8,3)-.35,st(8,3)); mute(st(11)-.1,st(12)); mute(st(17)-.1,st(18)); mute(st(21)-.05,st(26)); mute(st(30),st(31,3)); mute(st(31,8)-.1,st(33)); mute(st(35),st(37)); mute(st(39,1),N/SR+2)
 r=int(.03*SR); g=np.convolve(g,np.ones(r)/r,'same'); mu=(mu*g)[:N]
 fx=fx[:N]; k=int(.12*SR); env=np.clip(np.convolve(np.abs(a),np.ones(k)/k,'same')/.12,0,1)
-for nm,mv in (('mix.wav',.62),('mix-nomusic.wav',0)):
-    m=a*.95+fx*.42*(1-.35*env)+mu*mv*(1-.45*env); fo=np.ones(N); fo[-int(.4*SR):]=np.linspace(1,0,int(.4*SR)); m=np.tanh(m*1.1)*fo; m/=np.abs(m).max()/.96; sf.write(K+nm,m,SR)
-print('ok',N/SR)
+# WORK/music.wav: a track the user chose, from START to END seconds, sped up (pitch and all) so that it lasts exactly as long as the video
+import os
+T=N/SR; stereo=lambda x: np.stack([x,x],1)
+if os.path.exists(K+'music.wav'):
+    START,END=.9,77.7; x,_=sf.read(K+'music.wav'); x=x[int(START*SR):int(END*SR)]; p=np.linspace(0,len(x)-1,N); mu2=np.stack([np.interp(p,np.arange(len(x)),x[:,c]) for c in (0,1)],1); print('music speed',round((END-START)/T,3))
+    rms=lambda y: np.sqrt((y**2).mean()); mu2*=rms(a)/rms(mu2)*10**(-9/20); g=np.ones(N); X=np.arange(N)/SR; mute(st(21)-.03,st(22,1)+.05); mute(st(42)-.1,st(44)); r=int(.04*SR); g=np.convolve(g,np.ones(r)/r,'same')[:N]; mu2*=(g*(1-.38*env))[:,None]
+else: mu2=stereo(mu*.62*(1-.45*env))
+fo=np.ones(N); fo[-int(.5*SR):]=np.linspace(1,0,int(.5*SR))
+for nm,mv in (('mix.wav',1),('mix-nomusic.wav',0)):
+    m=stereo(a*.95+fx*.4*(1-.35*env))+mu2*mv; m=np.tanh(m*1.1)*fo[:,None]; m/=np.abs(m).max()/.96; sf.write(K+nm,m,SR)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',K+nm,'-af','volume=3.2dB,alimiter=limit=0.89:level=0','-ar','44100',K+'x.wav'],check=True); os.replace(K+'x.wav',K+nm)
+print('ok',T)
