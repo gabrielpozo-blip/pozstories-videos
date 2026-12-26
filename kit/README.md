@@ -21,6 +21,12 @@
   Choose the order anew for each set, so that it does not feel like a pattern. For each video look at the views of our own videos and at what is popular now, and take the idea with the best chance. Note "set" (1, 2, 3...) for each entry in stories.json, so that the next run sees what the set still needs.
 - NO COPYCATS OF OUR OWN PAST VIDEOS (the user insists): before choosing, read all of stories.json and queue.json. A new video never reuses the topic, premise, hook, twist, main joke, setting, main character, narrator voice or look of an earlier one. Only parts of one story share these, and the sections with a fixed host (movies and rankings, history, anime, and the stories with Milo) keep the host, voice and look (see "One fixed host for each section"); their topics, jokes, places and endings are still new every time. If it feels like one we already made, drop it.
 
+## One short test video a week (the user said yes on Dec 26, 2026; for this one video it replaces the 150 to 175 seconds)
+- Once a week (Monday to Sunday) ONE single episode is 45 to 60 seconds long instead of 150 to 175. All others keep their usual length. Never a part of a 3-part story and never a full story. It takes a normal slot in the order; it is not an extra video.
+- About 12 to 17 scenes: the twist in the first second, one idea only, no detours, a real ending or a question for the comments. Hosts, quality, emotions and all other rules stay the same. Always render it with MIN=0, because series.py otherwise stretches it to at least 121 seconds with pauses.
+- Write "length_test": true and "week" (its Monday's date) in its stories.json entry. If an entry of this week already has it, make the normal length.
+- In kit/lessons.md, compare it with the long videos on the same site once it is 48 hours old: views, share still watching after 5 seconds, average watch time, new followers. After 3 tests tell the user which length works better, with the numbers, and let him decide.
+
 `sh kit/setup.sh` once, then, inside `kit/`:
 1. `python3 series.py scripts/06.txt x.mp4 --voice` prints Milo's lines for ElevenLabs (over 40 lines or 3000 characters: record it in two halves and join the mp3 files with ffmpeg).
 2. `python3 series.py scripts/06.txt ../out/06.mp4 --stills` draws every scene into ../out/06.mp4.parts/. Make a contact sheet with `montage` and look at it.
