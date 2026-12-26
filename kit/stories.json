@@ -67,5 +67,20 @@
    "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
    "https://sandboxx.us/news/no-australia-never-lost-the-great-emu-war-of-1932"
   ]
+ },
+ {
+  "slug": "town-bighead",
+  "title": "The Bighead Town",
+  "kind": "town",
+  "rule": "In this town, your head gets bigger every time you brag",
+  "context": "pride and wind",
+  "premise": "The mayor is stuck in front of his own door, the neighbor's head is the roof of his car. Milo never brags and has the smallest head. A storm lifts all big heads like balloons, he pulls them down with ropes (huss huss huss), gets called a hero, brags once and floats away himself.",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "6IwYbsNENZgAB1dtBZDp",
+  "look": "kit/town: our own blocky 3D town, street with colourful houses, town hall",
+  "seconds": 35.3,
+  "applied": "First video of the new In this town theme: big heads in frame 1, 35 seconds, one rule, twist at the end.",
+  "posted": "Dec 26, 2026, about 2:05 pm, by hand, outside the two daily slots; never queue it again"
  }
 ]
