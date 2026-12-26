@@ -44,7 +44,8 @@ for j in range(7): add(fx,T(19.7)+.11*j,sweep(300+60*j,900+110*j,.5,.1))
 for j in range(3): at=T(R[[i for i,w in enumerate(R) if 'uss' in w['text']][j]]['start']); add(fx,at,kick(1.1)); add(fx,at,noise(.12,.3,25,10)); add(fx,at,sweep(900,260,.3,.16))
 d=T(31.5)-T(27.6); e=q(d); cr=np.convolve(rg.normal(size=len(e)),np.ones(9)/9,'same')*3; add(fx,T(27.6),cr*.12*np.minimum(1,e*5)*np.minimum(1,(d-e)*1.4)*(1+.4*np.sin(2*np.pi*3.1*e))); [add(fx,T(27.65)+rg.random()*3.2,noise(.03,.2,120,2)) for _ in range(90)]; [add(fx,T(27.7)+.35*j,sweep(700+rg.random()*500,1300,.28,.05)) for j in range(9)]
 add(fx,T(32.72),sweep(1400,2600,.2,.16)); e=q(T(34.76)-T(34)); add(fx,T(34),.35*np.sin(2*np.pi*44*e+4*np.sin(2*np.pi*19*e))*e/e[-1])
-for j in range(3): add(fx,T(36.07+.62*j),sweep(260,560,.3,.2)); add(fx,T(36.07+.62*j),kick(.6))
+HU=[w['start'] for w in R if 'uss' in w['text']]
+for j in range(3): add(fx,T(HU[3+j]),sweep(260,560,.2,.2)); add(fx,T(HU[3+j]),kick(.6))
 env=np.zeros(N); aa=np.abs(a); k=int(.12*SR); s=np.convolve(aa,np.ones(k)/k,'same')[:N]; env[:len(s)]=np.clip(s/.12,0,1); duck=1-.45*env
 for M, name in ((mus, out), (mus*0, out.replace('.wav','-nomusic.wav'))):
     m=M*duck[:,None]*1.0+(fx*.5*(1-.25*env))[:,None]; m[:min(len(a),N)]+=a[:N,None]*.95; m=m[:n]; m=np.tanh(m*1.1); m/=np.abs(m).max()/.96; sf.write(name,m,SR)

@@ -1,5 +1,5 @@
 import * as E from './engine.js'; const { THREE, box, person, pose, house, tree, cloud, look, ease, lerp, clamp, pop, caption, sky } = E;
-const TEMPO = window.TEMPO || 1.40; let WORDS = [], LIPS = [], KO = [0], KN = [0];
+const TEMPO = window.TEMPO || 1.0; let WORDS = [], LIPS = [], KO = [0], KN = [0];
 // the shots are written in the times of ref_words.json; toRef turns the recording's time into them
 const toRef = t => { let i = 1; while (i < KN.length - 1 && KN[i] < t) i++; const a = KN[i - 1], b = KN[i]; return KO[i - 1] + (KO[i] - KO[i - 1]) * (b > a ? (t - a) / (b - a) : 1); };
 E.ground();

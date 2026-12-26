@@ -2,7 +2,7 @@
 import sys, os, json, base64, subprocess, time
 from multiprocessing import Process
 from playwright.sync_api import sync_playwright
-ep, work = sys.argv[1], sys.argv[2]; FPS = 30; here = os.path.dirname(os.path.abspath(__file__)); TEMPO = 1.40   # the speed of the famous narrator: Adam, faster and higher
+ep, work = sys.argv[1], sys.argv[2]; FPS = 30; here = os.path.dirname(os.path.abspath(__file__)); TEMPO = 1.0   # assemble.py has already set the speed
 def page(pw):
     b = pw.chromium.launch(args=['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist']); p = b.new_page(); p.on('pageerror', lambda e: print('ERR', e)); p.set_content('<body style="font-family:Lilita One">x</body>'); p.add_script_tag(path=f'{work}/bundle.js')
     return p, p.evaluate('([w,l,r]) => window.setup(w,l,r)', [json.load(open(f'{work}/words.json')), json.load(open(f'{work}/lips.json')), json.load(open(f'{work}/ref_words.json')) if os.path.exists(f'{work}/ref_words.json') else None])
