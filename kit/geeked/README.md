@@ -27,7 +27,12 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 - Everything drawn is our own: no character, logo or brand of somebody else. Never copy a story, joke or character of @foggedkev, @yougeekedagain or anybody else.
 - EVENTS OF RIGHT NOW: one web search, then put ONE thing people celebrate or talk about on the posting day into the story (New Year's, Three Kings Day on January 6, the season, a big final, a known meme), seen in the picture and used for a joke. True, still on, funny without knowing it. Never deaths, disasters, crimes, wars, politics or real persons. Never the same event joke twice.
 
-## IDEAS (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
+## ONE FROM REDDIT, ONE NEW (the user, Dec 27, 2026: "do one from Reddit and one new, keep the hype")
+- 7:00 AM SLOT = A REDDIT STORY. Search the web for a really funny, stupid true story that people told on Reddit and that got a lot of attention (for example from tifu, funny confessions, dumbest thing you did, worst roommate, awkward first day at work). Take only what HAPPENED, the situation and the twist. Tell it completely in our own words, with the blue guy and Kevin living through it, over-exaggerated until it is out of hand, with our own jokes and our own ending. Never copy sentences, never show or name the user, the post or a real person, no private details, and never screenshots or the Reddit logo. Don't claim it is a true story word for word. If Reddit itself can't be opened, use articles that retell funny Reddit stories. Never stories about death, abuse, illness, sex, crimes, somebody's children, or drugs. In stories.json: "kind": "geeked", "source": "reddit", the link in "sources" and an honest premise, no "geeked_idea". Never the same story twice.
+- 1:00 PM SLOT = A NEW ONE of ours, the next number of IDEAS.
+- Everything else is the same for both: "You are so fucking geeked", the hype, the crazy eyes, two minutes, Mark's voice, one event of right now if it fits.
+
+## IDEAS for the 1 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
 Made: 1 THE LINE, 1b THE FALL. Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
 2. THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
 3. THE ELEVATOR: nobody pressed a button. People move in, somebody has a birthday, there is an elevator mayor. Then somebody presses a button.
