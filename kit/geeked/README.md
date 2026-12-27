@@ -15,3 +15,27 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 4. Copy geeked-fall.js to geeked-NAME.js. Keep the characters and helpers: H() the blue guy, K() Kevin, Pn(folk[i]) people, CWm() cow, DK() ducks, MO() moon, FI() fish, MP() mop, night() / weird() / tunnel() / room() places. Write a new PLAN, new places and props.
 5. sound-fall.py: change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of the music.
 6. `python3 render.py geeked-NAME.js . --stills ...`, look at a contact sheet: two people in one picture need a camera distance of 8.5 or more. Then `python3 render2.py geeked-NAME.js` in the background: it films in pieces and goes on after a stop. About 20 minutes. Then join silent.mp4 and mix.wav at about 2800k, under 45 MB.
+
+## Rules of the show (the scheduled task works from this file)
+- FIRST WORDS, always: "You are so fucking geeked" and then the stupid situation, which is already happening in the first picture. The first two seconds must stop people from scrolling.
+- A new stupid event every 4 to 6 seconds, really stupid ACTIONS, each dumber than the last. The two just take it. Everybody treats it as completely normal. The end comes back to something from the beginning.
+- NOBODY EXPLAINS WHY they are like that. Never say or show drugs, smoke, a joint, a pipe, pills or alcohol, and never the words high, stoned or weed, also not in captions. TikTok makes videos that discuss drugs 18+ and keeps them out of the For You feed.
+- Second person, present time, dead calm: "You go, ... He goes, ..." Short sentences, 310 to 360 words, 105 to 130 seconds. Light swearing one to three times, captions write F*CK. No insults against groups, nothing sexual.
+- After the dumbest lines half a second to a second of silence without music, just two red-eyed faces staring.
+- Captions: one word at a time, capital letters, white, what somebody says in yellow, never over a face or a mouth.
+- Music: kit/town/music-user.m4a, never a commercial song in a scheduled video.
+- Everything drawn is our own: no character, logo or brand of somebody else. Never copy a story, joke or character of @foggedkev, @yougeekedagain or anybody else.
+- EVENTS OF RIGHT NOW: one web search, then put ONE thing people celebrate or talk about on the posting day into the story (New Year's, Three Kings Day on January 6, the season, a big final, a known meme), seen in the picture and used for a joke. True, still on, funny without knowing it. Never deaths, disasters, crimes, wars, politics or real persons. Never the same event joke twice.
+
+## IDEAS (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
+Made: 1 THE LINE, 1b THE FALL. Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
+2. THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
+3. THE ELEVATOR: nobody pressed a button. People move in, somebody has a birthday, there is an elevator mayor. Then somebody presses a button.
+4. THE PIZZA: the delivery guy sits down on your couch and waits for the pizza with you two. Then his boss comes to look for him, and sits down too.
+5. THE LOST PHONE: the whole city helps you look for your phone, with a helicopter. You are on the phone with Kevin the whole time.
+6. THE NICE HOUSE: your friend's house is a furniture store. A family buys the couch you are on, and takes you home.
+7. THE STARING CONTEST: against a shop window dummy, with Kevin as the referee. It gets into the world championship.
+8. HIDE AND SEEK: hiding for three hours, nobody is looking for you. Then somebody else is in the closet.
+9. THE FRIDGE: you look into the fridge for so long that you work in the supermarket now. Kevin becomes the manager. You don't.
+10. THE WRONG WEDDING: you two came in for the toilet, and now you give the speech and Kevin is the priest.
+When two are left, write ten new ones here and tell the user the list. Worn out, never retell: pulled over by a cop without a car, a cop who is geeked too, strangers who are roommates, a stop sign that should turn green, fifty nuggets by mistake.
