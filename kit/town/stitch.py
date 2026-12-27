@@ -1,10 +1,10 @@
 """python3 stitch.py EPISODE.js WORK FIRST:COUNT[,FIRST:COUNT]   After new sentences were put into a finished video: reuses the old frames and films only the new shots.
-WORK/old holds words.json and silent.mp4 of the old version; FIRST:COUNT = where the new sentences stand in the new script. Then adds WORK/mix.wav -> WORK/out.mp4."""
+WORK/old holds words.json and silent.mp4 of the old version; FIRST:COUNT = where the new sentences stand in the new script. A plain number = the first sentence of an old shot that is filmed again. Then adds WORK/mix.wav -> WORK/out.mp4."""
 import sys,json,base64,subprocess,io,numpy as np
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import render
-ep,W=sys.argv[1],sys.argv[2]; ins=[tuple(map(int,x.split(':'))) for x in sys.argv[3].split(',')]; isnew=lambda s:any(a<=s<a+n for a,n in ins); toold=lambda s:s-sum(n for a,n in ins if a<=s)
+ep,W=sys.argv[1],sys.argv[2]; ins=[tuple(map(int,x.split(':'))) for x in sys.argv[3].split(',') if ':' in x]; again={int(x) for x in sys.argv[3].split(',') if ':' not in x}; isnew=lambda s:any(a<=s<a+n for a,n in ins); toold=lambda s:s-sum(n for a,n in ins if a<=s)
 S=[];c=[]
 for w in json.load(open(W+'/old/words.json')):
     c.append(w)
@@ -16,7 +16,7 @@ with sync_playwright() as pw:
     p,d=render.page(pw); sh=p.evaluate('starts()'); old0=lambda s:0 if s==0 else S[s][0]['start']-.05
     for i in range(round(d*30)):
         V=i/30; k=[x for x in sh if V<x[2]][0]; s,t0,_=k
-        if isnew(s): f=base64.b64decode(p.evaluate(f'frame({i})').split(',')[1]); wr.stdin.write(np.asarray(Image.open(io.BytesIO(f)).convert('RGB')).tobytes()); made+=1; continue
+        if isnew(s) or s in again: f=base64.b64decode(p.evaluate(f'frame({i})').split(',')[1]); wr.stdin.write(np.asarray(Image.open(io.BytesIO(f)).convert('RGB')).tobytes()); made+=1; continue
         o=old0(toold(s)); j=max(int(np.ceil(o*30-1e-6)),round((o+V-t0)*30)); nx=[x[0] for x in sh if x[0]>s]
         if nx:
             nn=toold(nx[0]) if not isnew(nx[0]) else toold(s)+(1 if s!=12 else 2); 
