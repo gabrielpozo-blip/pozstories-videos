@@ -41,12 +41,12 @@ slidew(b(9)-.3,1400,500,.5,.04);splat(b(9)+.42);splat(b(9)+.6,.8);chord(b(10),[5
 cricket(en(17)+.05,2)
 [step(b(18)+.26*j,.8) for j in range(4)];pops(b(19),500);chord(b(20),[392,392,523,659],.13);[ding(st(23,3)+.02,1046,.1)];pops(b(24),420)
 [add(b(25)+.28*j,kick(1.5)) for j in range(9)];[add(b(25)+.14*j,noise(.05,.16,50,2)) for j in range(9)];[quack(b(26)+o,.22,300+40*i) for i,o in enumerate((.1,.35,.8))]
-ding(b(27)+.1,1760,.14);ding(b(28)+.1,2637,.09);e=q(1.4);add(b(29),fade(noise(1.4,.22,0,30)*(1+.6*np.sin(2*np.pi*17*e)),.1,.2));[quack(b(29)+.9,.2)]
+ding(b(27)+.1,1760,.14);ding(b(28)+.1,2637,.09);e=q(1.4);add(b(29),fade(noise(1.4,.07,0,30)*(1+.6*np.sin(2*np.pi*17*e)),.1,.2));[quack(b(29)+.9,.2)]
 [add(b(31)+.12*j,noise(.04,.12,60,4)) for j in range(8)];slidew(b(32),200,520,.4,.12);whoosh(st(32,8)-.12,.5,.45);slidew(st(32,8),500,1500,.6,.12)
 splat(st(33,2));quack(st(33,2)+.12,.34,170);cricket(b(35)+.1,3);[quack(b(36)+.25+.07*i,.1,280+20*i) for i in range(6)];slidew(b(36)+.5,500,220,.6,.1)
 chord(b(37),[523,659,784,1046,1318],.14);cheer(b(37)+.2,en(37)-b(37)+.3,.2);boom(b(38));chord(b(38)+.3,[659,784,1046],.1);pops(b(39),420);[add(st(40,4)+.35*j,noise(.09,.3,22,3)) for j in range(4)]
 [ding(b(41)+.1*j,900+(j%2)*200,.05) for j in range(10)];[ding(b(42)+.3*j,f,.12) for j,f in enumerate((523,698,698,698))];chord(b(43)+.1,[784,988,1175,1568],.09);[pops(b(44)+.2*j,700+60*j,.09) for j in range(5)]
-scream(b(46)+.25,en(46)-b(46)-.1,.2);add(st(47,2)+.05,noise(.05,.5,60,3));flush(st(47,2)+.15,b(53)-st(47,2)-.2,.45);[quack(b(49)+.16*j,.16,300+50*(j%3)) for j in range(4)]
+scream(b(46)+.25,en(46)-b(46)-.1,.2);add(st(47,2)+.05,noise(.05,.5,60,3));flush(en(47)-.05,b(53)-en(47),.13);[quack(b(49)+.16*j,.16,300+50*(j%3)) for j in range(4)]
 wind(b(53),b(56)-b(53),.03);moo(b(54)+.05,.12);slidew(b(56)-.3,1400,400,.5,.04);splat(b(56)+.35);[(slidew(b(57)+o,500,1500,.3,.03),add(b(57)+o+.3,noise(.35,.16,9,10))) for o in(0,.8)];pops(b(58),500)
 cricket(en(60)+.1,2);knock(st(61,2)-.02);knock(st(61,2)+.75);e=q(.5);add(b(62)+.15,fade(.07*np.sin(2*np.pi*(260+90*np.sin(2*np.pi*3*e))*e)*(1+np.sin(2*np.pi*40*e)),.05,.1));chord(b(63),[784,988,1175],.09);pops(b(64),650);ding(b(65),1568,.12);cricket(en(65)+.03,1);add(st(67,3)-.03,kick(1.8))
 fx=fx[:N]
@@ -66,8 +66,8 @@ gate(b(35),b(36));gate(b(16),b(17),.35);gate(st(47,2),b(48),.2);gate(b(61),b(64)
 r=int(.02*SR);g=np.convolve(g,np.ones(r)/r,'same')
 k=int(.12*SR);ev=np.clip(np.convolve(np.abs(a),np.ones(k)/k,'same')/.12,0,1);mus=mu*(g*(1.25-.4*ev))[:,None]
 fo=np.ones(N);fo[-int(.25*SR):]=np.linspace(1,0,int(.25*SR));st2=lambda y:np.stack([y,y],1)
-lv=lambda y:20*np.log10(np.sqrt((y**2).mean())+1e-9);vm=ev>.6;print('while he talks: voice %.1f  effects %.1f  music %.1f dB'%(lv(a[vm]*.95),lv((fx*.55*(1-.45*ev))[vm]),lv(mus[vm])))
-fm=np.abs(fx)>.03;print('effects when they play %.1f dB, music %.1f dB'%(lv((fx*.55*(1-.45*ev))[fm]),lv(mus[g>.5])))
+lv=lambda y:20*np.log10(np.sqrt((y**2).mean())+1e-9);vm=ev>.6;print('while he talks: voice %.1f  effects %.1f  music %.1f dB'%(lv(a[vm]*.95),lv((fx*.55*(1-.6*ev))[vm]),lv(mus[vm])))
+fm=np.abs(fx)>.03;print('effects when they play %.1f dB, music %.1f dB'%(lv((fx*.55*(1-.6*ev))[fm]),lv(mus[g>.5])))
 for nm,mm in(('mix',mus),('mix-nomusic',0)):
-    o=np.tanh((st2(a*.95+fx*.55*(1-.45*ev))+mm)*1.1)*fo[:,None];o/=abs(o).max()/.96;sf.write('m0.wav',o,SR)
+    o=np.tanh((st2(a*.95+fx*.55*(1-.6*ev))+mm)*1.1)*fo[:,None];o/=abs(o).max()/.96;sf.write('m0.wav',o,SR)
     subprocess.run(['ffmpeg','-y','-v','error','-i','m0.wav','-af','volume=2.5dB,alimiter=limit=0.89:level=0','-ar','44100',nm+'.wav'])
