@@ -82,5 +82,32 @@
   "seconds": 60,
   "applied": "First video of the new In this town theme: big heads in frame 1, 35 seconds, one rule, twist at the end.",
   "posted": "First version (voice Jett, own beat) was posted Dec 26, 2026 and deleted by the user because of the voice and the music. Second version with Adam's voice, no music, was given to him to post with the real song. Never queue it."
+ },
+ {
+  "slug": "town-sorry",
+  "title": "Never Say Sorry",
+  "rule": "In this town, if you say sorry to something, it follows you home",
+  "premise": "The neighbor is followed by a lamp post, the teacher by a cow, the mailman by a house. The blue guy steps on a tiny traffic cone, says sorry and gets Kevin, who hops behind him: huss huss huss. Baron Boot, who never said sorry, kicks Kevin away. The blue guy says sorry to the whole town and comes back with an army of trees, cows and a very angry donut, until the Baron screams sorry and they follow him forever. Kevin lands on his head. At night a ball hits the moon, he says sorry, and the moon gets bigger.",
+  "seconds": 62.7,
+  "posted": "Dec 26, 2026, about 9 pm, TikTok, Instagram and Facebook (TikTok again at 9:58 pm with a new caption). YouTube: the user posts it himself. Do not queue it.",
+  "kind": "town",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "pNInz6obpgDQGcFmaJgB"
+ },
+ {
+  "slug": "town-doe",
+  "title": "John Doe and Jane Doe",
+  "rule": "In this town, nobody goes outside on March eighteenth",
+  "premise": "Two silent, faceless strangers, John Doe and Jane Doe, player two and player three, have been there before everybody. A rumor from 2017 says John Doe will hack everyone on March 18. The neighbor hides in the fridge, the monkey puts his phone in the microwave, the gingerbread man hides in a cookie jar, grandpa just puts on sunglasses. The blue guy and Kevin go looking for them at midnight, the lights go out, and John slowly raises his hand and waves. True part: they were test accounts made by Roblox in 2005 and never hackers. Kevin hugs them. In the morning they are gone, but a friend request comes from player number zero.",
+  "seconds": 61.1,
+  "sources": [
+   "https://www.pocketgamer.com/roblox/john-doe-complete-story",
+   "https://roblox.fandom.com/wiki/Community:John_Doe_and_Jane_Doe"
+  ],
+  "kind": "town",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "pNInz6obpgDQGcFmaJgB"
  }
 ]

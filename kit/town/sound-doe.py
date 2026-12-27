@@ -48,7 +48,7 @@ wind(st(40),en(40)-st(40),.12); buzz(st(41,3)-.1); [ding(st(42)+.1*j,[880,1174][
 d=N/SR-st(47); e=q(d); add(st(47),fade(.2*np.sin(2*np.pi*(34*e+4*e*e/d))+noise(d,.05,0,60)[:len(e)],.5,.4)); sting(S[47][-1]['end']+.3,.36); [step(st(47)+.95+.2*j,.35*.8**j) for j in range(7)]
 fx=fx[:N]; k=int(.12*SR); env=np.clip(np.convolve(np.abs(a),np.ones(k)/k,'same')/.12,0,1); stereo=lambda x: np.stack([x,x],1); X=np.arange(N)/SR; g=np.ones(N)
 import os
-x,_=sf.read(K+'music.wav'); x=x[int(.9*SR):int(77.7*SR)]; p=np.arange(N)*1.224; mu=np.stack([np.interp(p,np.arange(len(x)),x[:,c]) for c in (0,1)],1); rms=lambda y: np.sqrt((y**2).mean()); mu*=rms(a)/rms(mu)*10**(-9/20)
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',os.path.dirname(os.path.abspath(__file__))+'/music-user.m4a','-ac','2','-ar',str(SR),K+'mu.wav'],check=True); x,_=sf.read(K+'mu.wav'); p=np.arange(N)*1.224; mu=np.stack([np.interp(p,np.arange(len(x)),x[:,c]) for c in (0,1)],1); rms=lambda y: np.sqrt((y**2).mean()); mu*=rms(a)/rms(mu)*10**(-9/20)
 g[X<st(5)]=.45; g[(X>=B0-.02)&(X<st(33))]=0; g[(X>=st(37))&(X<st(38))]=.4; g[X>=E1]=0; r=int(.05*SR); g=np.convolve(g,np.ones(r)/r,'same')[:N]; mu*=(g*(1-.38*env))[:,None]
 fo=np.ones(N); fo[-int(.4*SR):]=np.linspace(1,0,int(.4*SR)); m=stereo(a*.95+fx*.5*(1-.35*env))+mu; m=np.tanh(m*1.1)*fo[:,None]; m/=np.abs(m).max()/.96; sf.write(K+'m0.wav',m,SR)
 subprocess.run(['ffmpeg','-y','-loglevel','error','-i',K+'m0.wav','-af','volume=2dB,alimiter=limit=0.89:level=0','-ar','44100',K+'mix.wav'],check=True); print('ok',N/SR)
