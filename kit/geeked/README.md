@@ -2,6 +2,8 @@
 Since tonight the channel posts ONLY geeked videos, two a day: 7:00 am and 1:00 pm Puerto Rico time. No huss, no "In this town".
 
 ## What the user wants
+- THE THEME IS ALWAYS THAT THEY ARE GEEKED (the user, Dec 27, 2026: "remember, you have to follow the theme of them being geeked"). In EVERY video, the Reddit ones too: both of them geeked from the first to the last picture, and the story is funny BECAUSE they are geeked: they notice things far too late, misunderstand everything, take the stupidest idea seriously and find it all normal. A story that would work the same with two normal people is not ready.
+- NAMES: the blue guy is called POZ (the user chose it), the cone is KEVIN. The narrator says "you" for Poz; other characters may call him Poz.
 - "Entertaining as fuck", over-exaggerated geeked: big red veiny eyes that drift in different directions, slow blinks out of step, swaying, double vision at the craziest moments (fx.trip, table TRIP).
 - The blue guy ("you") and Kevin the cone are BOTH the main characters and both equally geeked. Lots of really stupid things happen to them. Never a story in a line of people again. About 2 minutes.
 - VOICE: Mark - Dynamic (3jR9BuQAOPMWUjWpi0ll), eleven_v4, the prompt begins with "[casually telling a friend a story, deadpan]". 1.12 times as fast, natural pitch. He rejected Adam ("sounds like a robot") and Tom.
@@ -33,7 +35,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 - Everything else is the same for both: "You are so fucking geeked", the hype, the crazy eyes, two minutes, Mark's voice, one event of right now if it fits.
 
 ## IDEAS for the 1 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
-Made: 1 THE LINE, 1b THE FALL. Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
+Made and posted Dec 27: 1 THE LINE (deleted again), 1b THE FALL (geeked-fall, posted at 7:45 pm). Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
 2. THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
 3. THE ELEVATOR: nobody pressed a button. People move in, somebody has a birthday, there is an elevator mayor. Then somebody presses a button.
 4. THE PIZZA: the delivery guy sits down on your couch and waits for the pizza with you two. Then his boss comes to look for him, and sits down too.
