@@ -10,7 +10,7 @@ def add(t,w): i=max(0,int(t*SR)); w=w[:len(fx)-i]; fx[i:i+len(w)]+=w
 def noise(d,v,dec=0,sm=1): t=q(d); return v*np.convolve(rg.normal(size=len(t)+sm),np.ones(sm)/sm,'same')[:len(t)]*sm**.5*np.exp(-t*dec)
 def sweep(f0,f1,d,v): t=q(d); return v*np.sin(2*np.pi*(f0*t+(f1-f0)*t*t/(2*d)))*np.sin(np.pi*np.clip(t/d,0,1))**.5
 def kick(v): t=q(.24); return v*np.sin(2*np.pi*(46*t+7*(1-np.exp(-t*32))))*np.exp(-t*14)
-def fade(w,i=.3,o=.4): t=q(len(w)/SR); return w*np.minimum(1,t/i)*np.minimum(1,(t[-1]+1e-3-t)/o)
+def fade(w,i=.3,o=.4): t=np.arange(len(w))/SR; return w*np.minimum(1,t/i)*np.minimum(1,(t[-1]+1e-3-t)/o)
 def inflate(t,v=1): w=sweep(170,950,.42,.32*v); add(t,w*(1+.4*np.sin(2*np.pi*22*q(.42)[:len(w)]))); add(t+.4,sweep(700,240,.16,.3*v)); add(t,kick(.8*v))
 def bonk(t): add(t,kick(1)); add(t,noise(.08,.4,40,6)); add(t+.02,sweep(320,140,.25,.22))
 def whoosh(t,d=.35,v=.16): w=noise(d,v,0,14); add(t,w*np.sin(np.pi*q(d)/d)**2)
