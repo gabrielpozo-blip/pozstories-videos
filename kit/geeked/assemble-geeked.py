@@ -1,6 +1,6 @@
 import json,subprocess,numpy as np,soundfile as sf
-SP=1.34;SR=44100
-subprocess.run(f'ffmpeg -y -v error -i raw.mp3 -ac 1 -af rubberband=tempo={SP}:pitch=1.03:formant=preserved,aresample={SR} t.wav || ffmpeg -y -v error -i raw.mp3 -ac 1 -af atempo={SP},aresample={SR} t.wav',shell=True)
+SP=1.15;SR=44100
+subprocess.run(f'ffmpeg -y -v error -i raw.mp3 -ac 1 -af rubberband=tempo={SP}:pitch=1:formant=preserved,aresample={SR} t.wav || ffmpeg -y -v error -i raw.mp3 -ac 1 -af atempo={SP},aresample={SR} t.wav',shell=True)
 v,_=sf.read('t.wav'); W=json.load(open('raw_words.json')); S=[];c=[]
 for w in W:
     c.append(w)
