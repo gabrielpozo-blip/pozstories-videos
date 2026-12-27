@@ -109,5 +109,24 @@
   "parts_total": 1,
   "parts_done": 1,
   "voice_id": "pNInz6obpgDQGcFmaJgB"
+ },
+ {
+  "slug": "town-guest",
+  "title": "Every Name Is Taken",
+  "kind": "town",
+  "idea": 1,
+  "rule": "In this town, every guest disappeared in one night",
+  "premise": "A clipboard as tall as a house, the List, chases every guest without a name out of town in one night. Only four hundred slippers are left: Baron Boot sells the left ones, the gingerbread man sleeps in one, grandpa drifts on four. True part: Roblox once let people play as guests without an account, with no chat and no saving, until 2017. Kevin and the blue guy find the last guest in a wet bathrobe under the bridge, and his name tag is empty. They have one minute to name him before the List comes back, but every name is taken: Bob, Bob two, Bob nine thousand, Captain Potato, twice. Kevin jumps on the keyboard, types husshusshuss, and that one is not taken. Welcome home, Mister Huss. Then it turns out that the other 199 guests were hiding under the bridge all along, and they all want a name.",
+  "seconds": 62.6,
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "flop_check": 14,
+  "applied": "Lessons 3, 7 and 9: a chase in frame 1 and second 1, Kevin solves the story, a question that viewers can answer with one word.",
+  "sources": [
+   "https://devforum.roblox.com/t/removal-of-guest-mode/54517",
+   "https://roblox.fandom.com/wiki/Guests",
+   "https://progameguides.com/roblox/can-i-have-a-guest-on-roblox-guests-removed-from-roblox/"
+  ]
  }
 ]
