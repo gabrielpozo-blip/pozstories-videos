@@ -11,6 +11,7 @@ Updated: Dec 27, 2026, 9 am (numbers read at 8:20 am). Compare only within one s
 7. guess (2 videos, both under 48 hours), Dec 27: the In this town show is our best on TikTok. town-sorry: 43 percent after 5 seconds, 17 seconds on average, 562 views and 65 likes, against 11 to 32 percent and 4 to 9 seconds for everything before. town-doe starts even better (59 percent) but with only 13 views.
 8. guess, Dec 27: town-doe loses viewers between second 10 and 20 (41 to 12 percent, only 13 views), where the examples list gets long. Keep the examples short and start the real problem before second 16.
 9. guess, Dec 27: Kevin is liked: "The cone is so cute" is the only comment with words about the story on town-sorry. Let him solve the problem.
+10. guess, Dec 27 (from three videos the user likes): show a clue early, let everybody misunderstand it, and turn its meaning around near the end. Details in README, HOW THOSE THREE VIDEOS HOLD PEOPLE. Test: compare ideas 11 to 15 with 2 to 6 on shares, comments and average watch time.
 
 ## RESULTS (views; TikTok 5s = share of viewers left after 5 seconds)
 | slug | topic | kind | hook | seconds | TikTok | Instagram | YouTube | Facebook | TikTok 5s | flop check |
