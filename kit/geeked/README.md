@@ -1,5 +1,6 @@
 # The geeked show: the user's rules and how to make one (Dec 27, 2026, evening)
 Since tonight the channel posts ONLY geeked videos, two a day: 11:00 am and 5:00 pm US CENTRAL time (America/Chicago, the user's own clock, Dec 28, 2026; this beats any older times in a task prompt). No huss, no "In this town".
+FIXED SCHEDULE (the user, Dec 28, 2026): one video at 11:00 am and one at 5:00 pm US Central, every day. Nobody changes these times unless he says so. post_at is always T11:00:00-06:00 or T17:00:00-06:00 (-05:00 in summer time). A new video takes the earliest free slot.
 
 ## What the user wants
 - THE THEME IS ALWAYS THAT THEY ARE GEEKED (the user, Dec 27, 2026: "remember, you have to follow the theme of them being geeked"). In EVERY video, the Reddit ones too: both of them geeked from the first to the last picture, and the story is funny BECAUSE they are geeked: they notice things far too late, misunderstand everything, take the stupidest idea seriously and find it all normal. A story that would work the same with two normal people is not ready.
@@ -47,7 +48,16 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 - Everything else is the same for both: "You are so fucking geeked", the hype, the crazy eyes, two minutes, Mark's voice, one event of right now if it fits.
 
 ## IDEAS for the 5 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
-HERO SERIES FIRST (the user's own list, Dec 28, 2026, turned into characters we can draw; all with Poz and Kevin): 1. Thor gets a regular job. 2. Jekyll and Hyde go grocery shopping. 3. Dracula becomes a YouTuber and doesn't show up on camera. 4. Hermes is late. 5. The werewolf gets a haircut. 6. A knight of King Arthur loses his armor. 7. Hercules tries to live a normal day. 8. Zeus, Medusa, Dracula, Thor, Sherlock and Robin Hood share an apartment. 9. Sherlock Holmes' worst night. Done: Captain Okay.
+NEXT IDEAS, IN THIS ORDER (the user, Dec 28, 2026: he liked the format of Captain Okay, "that was kind of fire", and wants more like it that are not all superheroes; these are for both slots). THE FORMAT: "You're so fucking geeked, and you're the ..." a job Poz should never have; Kevin is the sidekick; every character has his own voice; each scene is a bigger physical disaster; short dry lines; the first joke comes back at the very end.
+ A. The Pilot: he only came in to use the bathroom. Kevin is co-pilot; a drive-thru; a goose wants his seat; he lands on another plane.
+ B. The Surgeon: doesn't remember med school. Inside the patient: a lamp, a trumpet, a doctor lost in there since 2009. (funny and clean, no blood)
+ C. The President: won by accident. Kevin sits on the big red button; war with the ocean, and the ocean shows up. (nobody real, no real country or party)
+ D. The Bank Robber: waits in line first; the getaway car is a parade float; the cops think it's a real parade.
+ E. The Astronaut: first man on the moon, but The Landlord already lives there; he parks wrong and the moon rolls toward Earth.
+ F. The Zookeeper: one job, close the gate. A gorilla drives the bus, penguins run the bank, Kevin is respected in the lion cage.
+ G. The Lawyer: defends a shark that ate the judge; Kevin is the only witness and he was asleep.
+ H. The Wedding: wrong wedding, now he is the groom; the cake is alive, the church is on wheels, downhill.
+ LATER, HERO SERIES (the user's own list, Dec 28, 2026, turned into characters we can draw; all with Poz and Kevin): 1. Thor gets a regular job. 2. Jekyll and Hyde go grocery shopping. 3. Dracula becomes a YouTuber and doesn't show up on camera. 4. Hermes is late. 5. The werewolf gets a haircut. 6. A knight of King Arthur loses his armor. 7. Hercules tries to live a normal day. 8. Zeus, Medusa, Dracula, Thor, Sherlock and Robin Hood share an apartment. 9. Sherlock Holmes' worst night. Done: Captain Okay.
 Made and posted Dec 27: 1 THE LINE (deleted again), 1b THE FALL (geeked-fall, posted at 7:45 pm). Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
 2. (MADE, NEVER POSTED, the user found it dumb: no action) THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
 2b. (MADE, geeked-dog, posts Dec 30, 11 am Central) THE DOG WALK: a rocket on a leash. NEWEST AND BEST EXAMPLE: start from geeked-dog.js and sound-dog.py (GANG, STR, VER, run, space, upsky, wash). Further ideas with action the user has seen: THE SNOWBALL (rolling down a mountain, it collects a whole town), THE BALLOON (Kevin floats away with one balloon).
