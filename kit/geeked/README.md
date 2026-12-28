@@ -15,7 +15,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 2. Setup: `npm i three@0.170 esbuild`, `pip install soundfile numpy pocketsphinx`, font Lilita One. Copy kit/town/engine.js, kit/town/render.py and this folder.
 3. `python3 words.py .` (add unknown words to its list), extra.json = extra silence after each sentence number, `python3 assemble-geeked.py` -> voice.wav, words.json, lips.json.
 4. Copy geeked-fall.js to geeked-NAME.js. Keep the characters and helpers: H() the blue guy, K() Kevin, Pn(folk[i]) people, CWm() cow, DK() ducks, MO() moon, FI() fish, MP() mop, night() / weird() / tunnel() / room() places. Write a new PLAN, new places and props.
-5. sound-yard.py (not sound-fall.py, it has no loudness guard): change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of kit/geeked/music-goofy.mp3.
+5. sound-yard.py (not sound-fall.py, it has no loudness guard): change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of kit/geeked/music-goofy.m4a.
 6. `python3 render.py geeked-NAME.js . --stills ...`, look at a contact sheet: two people in one picture need a camera distance of 8.5 or more. Then `python3 render2.py geeked-NAME.js .` (with the dot, and ESBUILD set) in the background: it films in pieces and goes on after a stop. About 20 minutes. Then join silent.mp4 and mix.wav at about 2800k, under 45 MB.
 
 ## Rules of the show (the scheduled task works from this file)
@@ -25,7 +25,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 - Second person, present time, told with fun and a bit crazy (see VOICE): "You go, ... He goes, ..." Short sentences, 310 to 360 words, 105 to 130 seconds. Light swearing one to three times, captions write F*CK. No insults against groups, nothing sexual.
 - After the dumbest lines half a second to a second of silence without music, just two red-eyed faces staring.
 - Captions: one word at a time, capital letters, white, what somebody says in yellow, never over a face or a mouth.
-- Music in every video: kit/geeked/music-goofy.mp3, our own goofy beat (the user chose it on Dec 28, 2026; before that kit/town/music-user.m4a). Never a commercial song in a scheduled video.
+- Music in every video: kit/geeked/music-goofy.m4a, our own goofy beat (the user chose it on Dec 28, 2026; before that kit/town/music-user.m4a). Never a commercial song in a scheduled video.
 - Everything drawn is our own: no character, logo or brand of somebody else. Never copy a story, joke or character of @foggedkev, @yougeekedagain or anybody else.
 - EVENTS OF RIGHT NOW: one web search, then put ONE thing people celebrate or talk about on the posting day into the story (New Year's, Three Kings Day on January 6, the season, a big final, a known meme), seen in the picture and used for a joke. True, still on, funny without knowing it. Never deaths, disasters, crimes, wars, politics or real persons. Never the same event joke twice.
 
