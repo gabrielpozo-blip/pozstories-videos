@@ -61,6 +61,23 @@ heli(b(62)-.1,b(64)-b(62)+.2,.2);cheer(b(62)+.3,1.6,.13);[ding(b(63)+.13*j,(880,
 slidew(b(68)+.1,400,1200,.3,.09);[pops(b(69)+.05+.3*j,500+150*j,.2) for j in range(3)];boom(b(70)+.52);boom(b(71)+.52);sad(b(72)+.05,.08);cheer(b(73),b(74)-b(73)-.15,.3);chord(b(73),[523,659,784,1046,1318],.14)
 add(b(74)+.6,kick(2));add(b(74)+.6,noise(.08,.5,40,5));slidew(b(77),300,600,.9,.04);cricket(en(80)+.08,3);blow(b(81)+.35,1.9,.15);pops(b(81)+2.3,400,.2);e=q(.35);add(b(81)+2.45,fade(.07*np.sin(2*np.pi*(700+120*np.sin(2*np.pi*14*e))*e),.03,.08));boom(b(81)+3.05);slidew(b(81)+3.05,900,300,.5,.07)
 fx=fx[:N]
+# LOUDNESS GUARD: no effect may come near the voice. Loudness is measured like an ear hears it (high tones count more), then every loud moment is turned down.
+from numpy.fft import rfft,irfft
+_f=np.fft.rfftfreq(N,1/SR);_A=(12194**2*_f**4)/((_f**2+20.6**2)*np.sqrt((_f**2+107.7**2)*(_f**2+737.9**2))*(_f**2+12194**2)+1e-9)*1.26
+aw=lambda y:irfft(rfft(y)*_A,N)
+def lvl(y,ms=60):
+    k=int(ms*SR/1000);return np.sqrt(np.maximum(np.convolve(y**2,np.ones(k)/k,'same'),1e-12))
+_v=aw(a*.95);_vl=lvl(_v);VL=np.sqrt((_v[_vl>.25*np.percentile(_vl,95)]**2).mean())
+_l=lvl(aw(fx*.55));CAP=VL*10**(-11/20)
+def report(tag,l):
+    d=20*np.log10(l/VL);out=[]
+    for i in sorted(S): 
+        x0=int(b(i)*SR);x1=int((b(i+1) if i+1 in S else N/SR)*SR);out.append((round(float(d[max(0,x0):x1].max()),1),i,' '.join(w['text'] for w in S[i])))
+    print(tag,'loudest effects against the voice (dB):');[print('  ',*o) for o in sorted(out,reverse=True)[:12]]
+report('before',_l)
+_g=np.minimum(1,(CAP/_l)**.88);_k=int(.03*SR);_g=np.convolve(np.minimum.reduce([np.roll(_g,q) for q in (-_k,-_k//2,0,_k//2,_k)]),np.ones(_k)/_k,'same');fx=fx*_g
+_pk=.95*np.percentile(np.abs(a),99.5)*.5/.55;fx=_pk*np.tanh(fx/_pk)
+report('after',lvl(aw(fx*.55)))
 # the first 30 seconds of the user's song on repeat; loop length moved to the best matching beat near 30 s
 x,_=sf.read('music.wav');m=x.mean(1);env=lambda z:np.sqrt(np.convolve(z**2,np.ones(882)/882,'same'))[::441]
 E_=env(m[:SR*36]);lead=np.argmax(E_>.05);ref=np.diff(E_[lead:lead+400]);best=max(range(2700,3200),key=lambda k:np.corrcoef(ref,np.diff(E_[lead+k:lead+k+400]))[0,1] if lead+k+401<len(E_) else -1);print('loop',best/100,'lead',lead/100)

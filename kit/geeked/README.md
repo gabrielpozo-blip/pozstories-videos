@@ -7,7 +7,7 @@ Since tonight the channel posts ONLY geeked videos, two a day: 7:00 am and 1:00 
 - "Entertaining as fuck", over-exaggerated geeked: big red veiny eyes that drift in different directions, slow blinks out of step, swaying, double vision at the craziest moments (fx.trip, table TRIP).
 - The blue guy ("you") and Kevin the cone are BOTH the main characters and both equally geeked. Lots of really stupid things happen to them. Never a story in a line of people again. About 2 minutes.
 - VOICE: Mark - Dynamic (3jR9BuQAOPMWUjWpi0ll), eleven_v4, the prompt begins with "[casually telling a friend a story, deadpan]". 1.12 times as fast, natural pitch. He rejected Adam ("sounds like a robot") and Tom.
-- MIX: the voice is the loudest, then the sound effects, then the music. Falling and wind noises almost not there.
+- MIX: the voice is the loudest, then the sound effects, then the music. Falling and wind noises almost not there. NO LOUD EFFECTS (the user, Dec 27, 2026, night: "some sound effects are really loud"): cheering, slams, booms, screams and sprinklers were up to 13 dB louder than the voice. Always start from sound-yard.py, keep its LOUDNESS GUARD, and check its printed list: after it, no effect may be louder than 8 dB under the voice.
 
 ## How
 Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a work folder. Newest example: THE YARD (geeked-yard.js, sound-yard.py, yard.script.txt), with a yard, a house, a night, an inside, a snowman and a raccoon to use again.
@@ -15,7 +15,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 2. Setup: `npm i three@0.170 esbuild`, `pip install soundfile numpy pocketsphinx`, font Lilita One. Copy kit/town/engine.js, kit/town/render.py and this folder.
 3. `python3 words.py .` (add unknown words to its list), extra.json = extra silence after each sentence number, `python3 assemble-geeked.py` -> voice.wav, words.json, lips.json.
 4. Copy geeked-fall.js to geeked-NAME.js. Keep the characters and helpers: H() the blue guy, K() Kevin, Pn(folk[i]) people, CWm() cow, DK() ducks, MO() moon, FI() fish, MP() mop, night() / weird() / tunnel() / room() places. Write a new PLAN, new places and props.
-5. sound-fall.py: change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of the music.
+5. sound-yard.py (not sound-fall.py, it has no loudness guard): change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of the music.
 6. `python3 render.py geeked-NAME.js . --stills ...`, look at a contact sheet: two people in one picture need a camera distance of 8.5 or more. Then `python3 render2.py geeked-NAME.js .` (with the dot, and ESBUILD set) in the background: it films in pieces and goes on after a stop. About 20 minutes. Then join silent.mp4 and mix.wav at about 2800k, under 45 MB.
 
 ## Rules of the show (the scheduled task works from this file)
