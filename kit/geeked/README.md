@@ -14,6 +14,9 @@ Since tonight the channel posts ONLY geeked videos, two a day: 7:00 am and 1:00 
 - THE FALL IS THE MODEL (the user, Dec 28, 2026: "one of the best videos we made", "I like all those details, all those things that were happening make part of the story", "have some variety"): lots of strange little things happen around them all the time and belong to the story (hot dogs raining upwards, a fish walking a guy). New ones in every video; never the same trick again and again ("the moon does this, the sun does that").
 - When he writes while a video is being made, answer him and KEEP MAKING IT in the background (Dec 28, 2026).
 
+- THE HIDDEN SHOPPING CART (the user, Dec 28, 2026): EVERY video has at least one small shopping cart somewhere in the background, in a natural or unexpected place. Never explain it, never let it distract, never mention it in the narration, dialogue, title, captions or post texts (cartG in geeked-couch.js).
+- SUPERHEROES (Dec 28, 2026): he loves "what if a hero got geeked" videos with a serious narrator and a voice for every character. We draw only OUR OWN heroes (Captain Okay = Poz, with Kevin as sidekick), never Marvel or DC characters, look-alikes or brand logos. Written fan-made scripts with famous heroes are fine if he asks for one.
+
 ## How
 Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a work folder. Newest example: THE YARD (geeked-yard.js, sound-yard.py, yard.script.txt), with a yard, a house, a night, an inside, a snowman and a raccoon to use again.
 1. script.txt WITHOUT quotation marks (the recording's prompt has them), one recording as raw.mp3 with 1 second of silence added at the end.
