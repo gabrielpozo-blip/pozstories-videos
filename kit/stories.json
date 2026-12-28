@@ -211,5 +211,18 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 15
+ },
+ {
+  "slug": "geeked-pilot",
+  "title": "The Pilot",
+  "kind": "geeked",
+  "event": "holiday travel",
+  "premise": "Poz only came in to use the bathroom and now he is the pilot, with Kevin as copilot. A goose has the ticket for his seat, so Poz has to fly with the geese. Kevin takes the plane through a drive-thru for three hundred nuggets, goes back in reverse, the wing falls off, somebody opens a window and three hundred people are outside until Poz catches them like popcorn. A sick engine gets spicy soup, they end up in space, the moon works nights, so he turns the plane off. They land on another plane, nine planes high, on a bus driven by the goose. At last he opens the bathroom door, and it's another plane.",
+  "seconds": 109.4,
+  "sources": [],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 15
  }
 ]
