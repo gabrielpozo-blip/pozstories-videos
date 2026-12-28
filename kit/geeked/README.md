@@ -20,7 +20,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 2. Setup: `npm i three@0.170 esbuild`, `pip install soundfile numpy pocketsphinx`, font Lilita One. Copy kit/town/engine.js, kit/town/render.py and this folder.
 3. `python3 words.py .` (add unknown words to its list), extra.json = extra silence after each sentence number, `python3 assemble-geeked.py` -> voice.wav, words.json, lips.json.
 4. Copy geeked-fall.js to geeked-NAME.js. Keep the characters and helpers: H() the blue guy, K() Kevin, Pn(folk[i]) people, CWm() cow, DK() ducks, MO() moon, FI() fish, MP() mop, night() / weird() / tunnel() / room() places. Write a new PLAN, new places and props.
-5. sound-yard.py (not sound-fall.py, it has no loudness guard): change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of kit/geeked/music-goofy.m4a.
+5. sound-yard.py (not sound-fall.py, it has no loudness guard): change the effects and the gates (music off in the silent stares). It needs music.wav, a stereo wav of the music.
 6. `python3 render.py geeked-NAME.js . --stills ...`, look at a contact sheet: two people in one picture need a camera distance of 8.5 or more. Then `python3 render2.py geeked-NAME.js .` (with the dot, and ESBUILD set) in the background: it films in pieces and goes on after a stop. About 20 minutes. Then join silent.mp4 and mix.wav at about 2800k, under 45 MB.
 
 ## Rules of the show (the scheduled task works from this file)
@@ -30,7 +30,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 - Second person, present time, dead calm, never loud (see VOICE): "You go, ... He goes, ..." Short sentences, 310 to 360 words, 105 to 130 seconds. Light swearing one to three times, captions write F*CK. No insults against groups, nothing sexual.
 - After the dumbest lines half a second to a second of silence without music, just two red-eyed faces staring.
 - Captions: one word at a time, capital letters, white, what somebody says in yellow, never over a face or a mouth.
-- Music in every video: kit/geeked/music-goofy.m4a, our own goofy beat (the user chose it on Dec 28, 2026; before that kit/town/music-user.m4a). Never a commercial song in a scheduled video.
+- Music: the user wants HIS song, the one of THE FALL ("Voyage Voyage, Electro Edit"), its first 30 seconds on repeat (Dec 28, 2026). He was told it is a commercial song and can be muted or claimed. He did NOT like the goofy beat (music-goofy.m4a). If the song file is not at hand, use kit/town/music-user.m4a.
 - Everything drawn is our own: no character, logo or brand of somebody else. Never copy a story, joke or character of @foggedkev, @yougeekedagain or anybody else.
 - EVENTS OF RIGHT NOW: one web search, then put ONE thing people celebrate or talk about on the posting day into the story (New Year's, Three Kings Day on January 6, the season, a big final, a known meme), seen in the picture and used for a joke. True, still on, funny without knowing it. Never deaths, disasters, crimes, wars, politics or real persons. Never the same event joke twice.
 
@@ -43,6 +43,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 ## IDEAS for the 1 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
 Made and posted Dec 27: 1 THE LINE (deleted again), 1b THE FALL (geeked-fall, posted at 7:45 pm). Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
 2. (MADE, NEVER POSTED, the user found it dumb: no action) THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
+2b. (MADE, geeked-dog, Dec 28, 6 pm) THE DOG WALK: a rocket on a leash. NEWEST AND BEST EXAMPLE: start from geeked-dog.js and sound-dog.py (GANG, STR, VER, run, space, upsky, wash). Further ideas with action the user has seen: THE SNOWBALL (rolling down a mountain, it collects a whole town), THE COUCH (flies down the highway, they think it is a movie), THE BALLOON (Kevin floats away with one balloon).
 3. THE ELEVATOR: nobody pressed a button. People move in, somebody has a birthday, there is an elevator mayor. Then somebody presses a button.
 4. THE PIZZA: the delivery guy sits down on your couch and waits for the pizza with you two. Then his boss comes to look for him, and sits down too.
 5. THE LOST PHONE: the whole city helps you look for your phone, with a helicopter. You are on the phone with Kevin the whole time.
