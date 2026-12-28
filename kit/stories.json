@@ -198,5 +198,18 @@
   "parts_done": 1,
   "voice_id": "3jR9BuQAOPMWUjWpi0ll",
   "flop_check": 15
+ },
+ {
+  "slug": "geeked-hero",
+  "title": "Captain Okay",
+  "kind": "geeked",
+  "event": "the end of the month, rent is due on the first",
+  "premise": "Poz is Captain Okay, the strongest hero in the world, and Kevin is his sidekick with no powers. He saves the wrong city, opens an account in the middle of a bank robbery and gets a toaster while Kevin drives the getaway car, and fights his own shadow for three hours (a tie). The Landlord comes out of the sky for the planet's rent, four billion years late. Poz misses him twice at the speed of light, his laser eyes make perfect toast, the Landlord sits down on the ocean, is geeked and gives the deposit back. The first city is still falling into the sea.",
+  "seconds": 115.1,
+  "sources": [],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 15
  }
 ]
