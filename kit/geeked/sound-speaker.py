@@ -57,7 +57,7 @@ def sad(t,v=.1):[ding(t+.22*j,f,v) for j,f in enumerate((392,370,349,330))]
 def scr(t,d,v=.12):
     e=q(d);add(t,fade(noise(d,v,0,4)*(.5+.5*np.sin(2*np.pi*7*e)),.03,.06))
 def flaps(t,d,v=.12):[add(t+.09*i,noise(.05,v,30,10)) for i in range(int(d/.09))]
-add(0,kick(1.4));brrr(.2,2.5,.05);[pops(st(0,10)+.09*j,500+40*j,.09) for j in range(9)];whoosh(b(1)-.05,.4,.25);pops(b(2),400);brrr(b(3)+.1,b(4)-b(3)-.35,.16);pops(st(4,2),600)
+add(0,kick(1.4));brrr(.2,2.5,.05);[pops(st(0,9)+.09*j,500+40*j,.09) for j in range(9)];whoosh(b(1)-.05,.4,.25);pops(b(2),400);brrr(b(3)+.1,b(4)-b(3)-.35,.16);pops(st(4,2),600)
 clang(st(5,5)-.05,.14);cricket(en(5)+.05,1);pops(b(7),500);clang(b(8)+.02,.12);slidew(b(8)+.2,400,1300,.5,.09);clang(b(8)+.95,.2);cricket(b(10),2);cricket(en(11)+.05,1);clang(st(12,5)-.05,.1);boom(en(12)+.3)
 slidew(b(13)+.1,1100,350,1,.09);[pops(b(13)+.16*j,300,.08) for j in range(6)];slidew(b(14)-.1,1500,300,.5,.06);splat(b(14)+.5,.8);chord(b(14)+.65,[523,659,784],.08);types(b(15),b(18)-b(15));coo(b(16)+.1);coo(b(17)+.05,.14)
 ding(b(18)+.1,784,.12);pops(b(19)+.3,600);pops(b(20)+.3,800);types(b(21),b(23)-b(21));cricket(en(22)+.1,2);coo(b(24),.1);cricket(en(25)+.08,1);scr(b(26)+.1,.8,.16);add(b(27)+.12,kick(1.8));chord(b(27)+.15,[523,659,784,1046],.12);cheer(b(27)+.2,.6,.12)

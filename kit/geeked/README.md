@@ -37,7 +37,7 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 
 ## IDEAS for the 1 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
 Made and posted Dec 27: 1 THE LINE (deleted again), 1b THE FALL (geeked-fall, posted at 7:45 pm). Each is only the start: build it up until everything is out of hand. Search first whether a known video already tells it.
-2. (MADE, geeked-speaker, Dec 28, 1 pm) THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
+2. (MADE, geeked-speaker, Dec 28, 6 pm) THE SPEAKER: you two order food, on foot, and the speaker is a trash can. It answers. Kevin climbs in to talk to the manager.
 3. THE ELEVATOR: nobody pressed a button. People move in, somebody has a birthday, there is an elevator mayor. Then somebody presses a button.
 4. THE PIZZA: the delivery guy sits down on your couch and waits for the pizza with you two. Then his boss comes to look for him, and sits down too.
 5. THE LOST PHONE: the whole city helps you look for your phone, with a helicopter. You are on the phone with Kevin the whole time.
