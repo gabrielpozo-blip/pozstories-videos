@@ -11,6 +11,9 @@ Since tonight the channel posts ONLY geeked videos, two a day: 7:00 am and 1:00 
 
 - LOTS OF ACTION (the user, Dec 28, 2026, about THE SPEAKER: "really dumb", "he's just a trash bin", "get better ideas for real"; about THE FALL: "stupid but really entertaining", "at least he was falling", "it has to have a lot of action"): ONE BIG PHYSICAL DISASTER runs through the whole video from the first picture to the last (falling, flying, being dragged, chased, rolling) and gets bigger and faster. The two hardly notice. Talking happens WHILE it goes on. Never a story where they mostly stand, sit or talk. An idea of the list below that is only talk or waiting must get such a disaster first, or be skipped.
 
+- THE FALL IS THE MODEL (the user, Dec 28, 2026: "one of the best videos we made", "I like all those details, all those things that were happening make part of the story", "have some variety"): lots of strange little things happen around them all the time and belong to the story (hot dogs raining upwards, a fish walking a guy). New ones in every video; never the same trick again and again ("the moon does this, the sun does that").
+- When he writes while a video is being made, answer him and KEEP MAKING IT in the background (Dec 28, 2026).
+
 ## How
 Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a work folder. Newest example: THE YARD (geeked-yard.js, sound-yard.py, yard.script.txt), with a yard, a house, a night, an inside, a snowman and a raccoon to use again.
 1. script.txt WITHOUT quotation marks (the recording's prompt has them), one recording as raw.mp3 with 1 second of silence added at the end.
