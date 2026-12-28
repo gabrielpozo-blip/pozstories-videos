@@ -25,6 +25,7 @@ Updated: Dec 27, 2026, 9 am (numbers read at 8:20 am). Compare only within one s
 | town-sorry | things you say sorry to follow you | town | rule and funny examples | 63 | 562 (early) | 1345 (early) | 1181 (early) | not readable | 43% | - |
 | town-doe | John and Jane Doe | town, legend | forbidden day | 61 | 13 (90 minutes) | 183 (90 minutes) | 443 (90 minutes) | not readable | 59% (13 views) | - |
 | town-guest | the last guest needs a name | town, legend | giant chases a crowd | 63 | posts Dec 27, 3 pm | | | | | 14 of 16, weakest: 5 (The Last Guest is a known Roblox film with a war story; ours is a comedy about taken names) and 2 |
+| geeked-yard | lost in their own front yard | geeked, Reddit spark | bearded and wild in frame 1, the house is revealed at second 4 | 133 | posts Dec 28, 7 am | | | | | 14 of 16, weakest: 5 (lost in the own garden is a known joke, for example a Mickey short from 2019; ours has the snowman dad and the tribe) and 4 (some beats of silence) |
 
 ## IDEAS (10 best next; check facts again before use)
 1. Poppy, movies: "Marvel gave the Hulk a FAKE script" (Avengers: Endgame, Mark Ruffalo). Works because movie secrets are our strongest topic.

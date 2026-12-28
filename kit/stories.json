@@ -128,5 +128,35 @@
    "https://roblox.fandom.com/wiki/Guests",
    "https://progameguides.com/roblox/can-i-have-a-guest-on-roblox-guests-removed-from-roblox/"
   ]
+ },
+ {
+  "slug": "geeked-fall",
+  "title": "The Fall",
+  "kind": "geeked",
+  "geeked_idea": "1b",
+  "event": "New Year's Eve (banner and fireworks in the room)",
+  "premise": "Poz and Kevin fall into a stupid universe: hot dogs rain upwards, a toilet is president, Kevin becomes king of the ducks and marries a mop.",
+  "seconds": 112,
+  "posted": "Dec 27, 2026, about 7:45 pm. Do not queue it.",
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "3jR9BuQAOPMWUjWpi0ll"
+ },
+ {
+  "slug": "geeked-yard",
+  "title": "Lost in the Wild (the front yard)",
+  "kind": "geeked",
+  "source": "reddit",
+  "event": "Christmas leftovers: the lights are still up, and the neighbor's blow-up snowman is switched off by a timer at ten",
+  "premise": "Poz and Kevin have been lost in the wild for six days, in their own front yard. They climb the mailbox, think the Christmas lights are stars that talk about them, lose a fight against a sprinkler and get a blow-up snowman as dad, until his timer turns him off. A raccoon brings potato salad to the funeral. Then the neighbor, the mailman, the pizza guy and a yoga class join, there are laws and a flag, and a helicopter comes. A rescue guy says the door is open. At home they think it is a cave, and outside dad gets back up.",
+  "spark": "Only the spark is from Reddit: somebody got lost while parked in their own driveway. Everything else is ours.",
+  "sources": [
+   "https://www.ranker.com/list/people-share-their-too-high-stories/mick-jacobs"
+  ],
+  "seconds": 132.7,
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "3jR9BuQAOPMWUjWpi0ll",
+  "flop_check": 14
  }
 ]
