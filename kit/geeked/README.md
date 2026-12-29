@@ -1,5 +1,6 @@
 # The geeked show: the user's rules and how to make one (Dec 27, 2026, evening)
 Since tonight the channel posts ONLY geeked videos, two a day: 11:00 am and 5:00 pm US CENTRAL time (America/Chicago, the user's own clock, Dec 28, 2026; this beats any older times in a task prompt). No huss, no "In this town".
+YOUTUBE MUSIC (the user, Dec 28, 2026: "keep using the usual background, just change for YT"): TikTok, Instagram and Facebook keep the user's song. YouTube claimed The Couch because of it, so EVERY video also gets a second version for YouTube with OUR OWN beat, kit/geeked/music-own.m4a, made to match the song's vibe (convert it to music.wav, 44.1 kHz stereo; loop length exactly 1365693 samples = 64 beats at 124 bpm instead of the search; same sound-NAME.py, same picture), saved as geeked-NAME-yt.mp4, at most 45 MB, with its link in the queue entry as "youtube_video". Never pitch, speed up or otherwise disguise a claimed song to get past YouTube. If the user's song isn't available in a run, use music-own.m4a for all sites.
 FIXED SCHEDULE (the user, Dec 28, 2026): one video at 11:00 am and one at 5:00 pm US Central, every day. Nobody changes these times unless he says so. post_at is always T11:00:00-06:00 or T17:00:00-06:00 (-05:00 in summer time). A new video takes the earliest free slot.
 
 ## What the user wants
