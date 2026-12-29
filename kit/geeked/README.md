@@ -50,8 +50,8 @@ Worked example: THE FALL (geeked-fall.js, 112 seconds). Everything runs inside a
 
 ## IDEAS for the 5 pm slot (in this order; an idea may move forward if it fits the event much better; "geeked_idea" in stories.json)
 NEXT IDEAS, IN THIS ORDER (the user, Dec 28, 2026: he liked the format of Captain Okay, "that was kind of fire", and wants more like it that are not all superheroes; these are for both slots). THE FORMAT: "You're so fucking geeked, and you're the ..." a job Poz should never have; Kevin is the sidekick; every character has his own voice; each scene is a bigger physical disaster; short dry lines; the first joke comes back at the very end.
- A. (DONE, geeked-pilot, newest example) The Pilot: he only came in to use the bathroom. Kevin is co-pilot; a drive-thru; a goose wants his seat; he lands on another plane.
- B. The Surgeon: doesn't remember med school. Inside the patient: a lamp, a trumpet, a doctor lost in there since 2009. (funny and clean, no blood)
+ A. (DONE, geeked-pilot) The Pilot: he only came in to use the bathroom. Kevin is co-pilot; a drive-thru; a goose wants his seat; he lands on another plane.
+ B. (DONE, geeked-surgeon, newest example: geeked-surgeon.js, sound-surgeon.py with a trumpet, surgeon.cast.txt; made with music-own.m4a for all sites, because the user's song isn't in the repository, so there is only one file) The Surgeon: doesn't remember med school. Inside the patient: a lamp, a trumpet, a doctor lost in there since 2009. (funny and clean, no blood)
  C. The President: won by accident. Kevin sits on the big red button; war with the ocean, and the ocean shows up. (nobody real, no real country or party)
  D. The Bank Robber: waits in line first; the getaway car is a parade float; the cops think it's a real parade.
  E. The Astronaut: first man on the moon, but The Landlord already lives there; he parks wrong and the moon rolls toward Earth.

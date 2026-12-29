@@ -224,5 +224,18 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 15
+ },
+ {
+  "slug": "geeked-surgeon",
+  "title": "The Surgeon",
+  "kind": "geeked",
+  "event": "New Year's resolutions: the heart is on a treadmill, new year, new heart",
+  "premise": "Poz is the surgeon and doesn't remember med school, Kevin is the nurse and washed the hands he doesn't have. The patient has a zipper on his belly, and out come a lamp, a trumpet and a canoe. Kevin leans on the brake, and the table rolls down the hallway, the stairs and out the door. Poz falls into the patient, where there is a gift shop and a lady who has been lost since 2009. Outside Kevin drives the table down the highway by the feet and puts an ambulance into the patient. Inside the heart is on a treadmill; Poz tells it to take a break, and the lights go out until Kevin plays the trumpet. The patient dances off a bridge, lands in the canoe, goes down a waterfall and sneezes everybody out, with nine other doctors. The lady is no doctor, she came to fix the lamp, and Kevin is still inside, in the gift shop.",
+  "seconds": 123.4,
+  "sources": [],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 14
  }
 ]

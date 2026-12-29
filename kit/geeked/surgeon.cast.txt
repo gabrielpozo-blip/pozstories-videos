@@ -1,0 +1,61 @@
+N|You're so fucking geeked, and you're the surgeon.
+N|You don't remember med school.
+N|This is Kevin.
+N|Kevin washed his hands.
+N|Kevin doesn't have hands.
+X|Take your time, doc.
+N|So far, you took out a lamp.
+N|A trumpet.
+N|And a canoe.
+X|Oh, that's where I left it.
+N|Then Kevin leans on the brake.
+N|So now the table is rolling.
+N|Down the hallway, down the stairs, and out the door.
+P|Is it supposed to do that?
+K|I washed my hands.
+N|You hold on to the zipper.
+N|The zipper opens.
+N|And you fall into the patient.
+N|It's really big in there.
+N|There's a gift shop.
+N|And there's a lady with a flashlight.
+D|Finally, I've been in here since two thousand nine.
+N|She took a wrong turn at the kidney.
+D|What year is it?
+P|What's a year?
+N|Meanwhile, the table is on the highway.
+N|Kevin is driving it with the feet.
+N|Then an ambulance comes to help.
+N|So Kevin puts it in the patient.
+D|That's new.
+N|Then everything starts shaking.
+N|It's the heart.
+N|It's on a treadmill.
+N|New year, new heart.
+N|You tell it to take a break.
+N|So it takes a break.
+N|And all the lights go out.
+X|Doc, I feel kind of off.
+N|So Kevin plays the trumpet.
+N|And the heart loves jazz.
+N|Now the whole patient is dancing.
+N|He dances the table off a bridge.
+N|Good thing you took out a canoe.
+N|You go down the river.
+N|Then the river goes down.
+N|Then the patient sneezes.
+N|You come out.
+N|The lady comes out.
+N|The ambulance comes out.
+N|Nine other doctors come out.
+N|And you all land back in the hospital.
+N|You zip him up.
+X|Wow, I feel so empty.
+P|You're welcome.
+N|Then you ask the lady what kind of doctor she is.
+D|Oh, I'm not a doctor, I came to fix the lamp.
+N|You look at the lamp.
+N|It works fine.
+N|Then you hear a trumpet.
+N|It's coming from the patient.
+K|Bro, there's a gift shop.
