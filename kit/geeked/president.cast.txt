@@ -1,0 +1,62 @@
+N|You're so fucking geeked, and you're the president.
+N|This is your house.
+N|It didn't have legs this morning.
+N|But then Kevin sat on the big red button.
+X|Sir, that's not a chair.
+K|It's really comfy.
+N|You didn't even want this job.
+N|You just wrote your name on your sandwich.
+N|It was a ballot.
+N|And now your house is running across the country.
+N|It jumps over a train.
+N|It lands in a wedding cake.
+N|Inside, all the generals slide to the left.
+N|Then all the generals slide to the right.
+X|Sir, what are your orders?
+P|Fries.
+N|It's New Year's Eve, and you're tired.
+N|So you sign a law.
+N|Now midnight is at noon.
+N|The whole country counts down.
+N|The big shiny ball comes down.
+N|And your house kicks it.
+N|It flies over the mountains.
+N|And it hits the ocean.
+N|Like, in the face.
+O|Ow.
+N|So you sign a card for the ocean.
+X|Sir, that's a declaration of war.
+P|It has a duck on it.
+N|So now you're at war with the ocean.
+N|You send the navy.
+N|The navy lives there.
+N|Then the ocean stands up.
+N|And she starts running.
+N|She has whales.
+N|She has a crab on a motorcycle.
+N|You have Kevin.
+N|And Kevin has a sponge.
+K|I got this.
+N|He throws it at the ocean.
+N|The sponge drinks a little bit.
+N|Then it drinks the whole ocean.
+N|Now the sponge is bigger than your house.
+N|And it's rolling.
+N|Your house runs faster.
+N|But nobody ever tied its shoes.
+N|So it trips.
+N|And it sits down on the sponge.
+N|And the whole ocean comes back out.
+N|So now your house is a boat.
+N|Then the ocean looks in your window.
+O|Hey, I just wanted to give you your ball back.
+P|Oh, thanks.
+N|So you won the war.
+N|Then they count the votes again.
+N|And the sandwich won.
+N|The sandwich is a really good president.
+N|But after lunch, the president is gone.
+K|I was hungry.
+N|So now Kevin is the president.
+N|And he sits down in his chair.
+K|Still comfy.
