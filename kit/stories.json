@@ -276,5 +276,18 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 14
+ },
+ {
+  "slug": "geeked-zookeeper",
+  "title": "The Zookeeper",
+  "kind": "geeked",
+  "event": "New Year's Day polar plunge: everybody jumps into the ice water, except the polar bear",
+  "premise": "Poz is the zookeeper and had one job, close the gate. It is closed, but it hangs around the neck of a running elephant, with Poz still holding on and Kevin steering. Behind them comes the whole zoo, and a zebra lies down in the street as a crosswalk. The elephant stops, Poz and Kevin don't, and land on a bus driven by a gorilla who wants exact change and doesn't use the road. They crash into the bank, which the penguins run now, get a loan and own an igloo on a hill. It slides through the city into the lake on New Year's Day; the elephant jumps in too, and the wave throws Kevin in with the lions. He says sit, they sit, and build him a statue. He sends them to bring everybody back, and everybody runs into the zoo, but it's all people, and the animals buy tickets. The whole town pushes the gate for six weeks. The sign, seen since the first picture, says pull. Kevin: who's Paul?",
+  "seconds": 126.3,
+  "sources": [],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 14
  }
 ]
