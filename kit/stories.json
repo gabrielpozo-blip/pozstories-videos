@@ -263,5 +263,18 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 14
+ },
+ {
+  "slug": "geeked-astronaut",
+  "title": "The Astronaut",
+  "kind": "geeked",
+  "event": "January 1 is the first of the month: the first man on the moon, and the rent is due on the first; plus a supermoon",
+  "premise": "Poz is the first man on the moon, and because he parked too hard, the moon is rolling. Kevin forgot his helmet and wears a fishbowl with the fish still in it. The flag is a towel and comes back around. The Landlord already lives there and wants rent for the whole moon, Kevin has a car wash coupon. The moon hits Mars, Mars hits Saturn, and an alien finds it a nice shot. Kevin's button is not the brake but the disco, then the moon burns, and heat is extra too. It lands downtown, a lady touches it and is flat, it rolls through a bowling alley, and Poz needs the shoes. A small dog thinks it is a ball, runs after it for six blocks, catches it, takes it home and buries it in the garden. The sky is empty, so Kevin has to be the moon, until somebody knocks: it's the first. The first what?",
+  "seconds": 118.4,
+  "sources": [],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 14
  }
 ]
