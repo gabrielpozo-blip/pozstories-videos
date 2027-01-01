@@ -1,0 +1,62 @@
+N|You're so fucking geeked, and you're the groom.
+N|You only came in for the free cake.
+N|Now you're marrying the cake.
+N|And the church has wheels.
+N|It's going down a really big hill.
+N|Nobody's driving.
+N|Kevin has the ring.
+N|It's stuck.
+X|Do you take this cake?
+P|To go, please.
+W|Excuse me?
+N|There's a guy running behind the church.
+N|He keeps yelling something.
+K|He wants cake.
+N|You go through a red light.
+N|Then you go through a house.
+N|Now there's a family in the aisle.
+N|They're still eating.
+N|It's National Buffet Day, so everybody brought a fork.
+N|And they're all looking at your wife.
+P|She's not a buffet.
+N|So you two move to the roof.
+N|It's really nice up there.
+N|You take one little bite.
+W|Did you just eat me?
+P|No.
+N|It's all over your face.
+N|That's your first fight.
+N|Then the road just stops.
+N|And the church doesn't.
+N|Now you're flying.
+N|Up there, you meet another church.
+N|They're also getting married.
+N|You hit them pretty fucking hard.
+N|Now it's one big wedding.
+N|But their cake has seven floors.
+N|And your wife is looking at him.
+P|Don't.
+W|He's taller, Poz.
+N|So they leave together, with the only parachute.
+N|Now you're single.
+N|And the church is falling.
+N|But the guy is still behind you.
+N|He's running in the air.
+G|I said brake.
+N|Not cake.
+N|Brake.
+N|He's been holding it the whole time.
+N|So you pull it.
+N|And the church stops.
+N|In the air.
+K|That's a good brake.
+X|We still need a bride.
+X|Who has the ring?
+N|Everybody looks at Kevin.
+K|It's stuck.
+X|Good enough.
+N|So now you're married to Kevin.
+N|The whole church is crying.
+P|Is there any cake left?
+K|She left you.
+N|And then Kevin leans on the brake.
