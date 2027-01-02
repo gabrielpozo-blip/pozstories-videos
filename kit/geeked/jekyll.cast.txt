@@ -1,0 +1,67 @@
+N|You're so fucking geeked, and you're in a stranger's shopping cart.
+N|You think it's your ride home.
+K|He's really fast.
+N|That's Mister Hyde.
+N|He just found out what kale costs.
+N|Then a lady gives him a free sample.
+W|Would you like to try some cheese?
+N|And he's Doctor Jekyll again.
+J|Good evening, I'm so sorry about him.
+P|Okay, two drivers.
+N|He's really nice.
+N|He only wants kale, because it's his New Year's resolution.
+N|But every time he hears a price, he turns into the other guy.
+N|And Kevin just learned to read.
+K|Eggs, nine dollars.
+H|No.
+N|So he gets his own eggs.
+N|You go through the wall, and then through a farm.
+N|He takes the chickens.
+N|He takes their house, too.
+P|You can just drop us here.
+N|He doesn't drop you there.
+K|Milk, seven dollars.
+N|So now there's a cow on your lap.
+N|And the cheese lady's on the highway.
+W|Would you like to try some cheese?
+N|So he's nice again.
+N|But the cart still goes two hundred miles an hour.
+J|Oh dear.
+N|And Doctor Jekyll weighs nothing.
+P|Can you turn the music up?
+N|You miss the exit.
+N|So now you're at the North Pole.
+K|Ice, five dollars.
+N|So he takes the North Pole.
+N|There's a polar bear on it, and he puts his seat belt on.
+K|Is this a shared ride?
+N|Nobody says anything.
+N|And Mister Hyde gets bigger every time.
+N|He's as big as a house now.
+N|So please, nobody read anything.
+N|Then you drive past a gas station.
+P|Kevin, don't.
+K|Oh, wow.
+N|Now he's bigger than the city.
+N|He doesn't even push the cart anymore, he just carries you around.
+N|So the cheese lady needs a helicopter.
+W|Sir, would you like the whole cheese?
+N|And he's Doctor Jekyll again.
+N|Which is nice.
+N|But he was holding you up here.
+N|You fall for a really long time.
+P|I think this is us.
+N|You go through the roof, and you land at the checkout.
+X|It's ten items or less.
+N|You have the North Pole.
+X|One cow, one chicken house, one bear.
+N|Doctor Jekyll covers his ears.
+X|And this one's free.
+N|That's you.
+N|You've had that sticker on the whole time.
+J|Lovely, I'll take him home.
+N|So it was your fucking ride home.
+N|And he forgot the kale.
+K|How much am I?
+X|Nine hundred dollars.
+K|I'm worth it.

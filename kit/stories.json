@@ -333,5 +333,21 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 14
+ },
+ {
+  "slug": "geeked-jekyll",
+  "title": "Jekyll and Hyde Go Grocery Shopping",
+  "kind": "geeked",
+  "geeked_idea": "hero series 2: Jekyll and Hyde go grocery shopping",
+  "event": "January 3 is day three of everybody's New Year's resolutions; his is kale",
+  "premise": "Poz and Kevin sit in a stranger's shopping cart and think it is their ride home. The stranger is Doctor Jekyll, who only wants kale, but every time he hears a price he turns into Mister Hyde, and Kevin just learned to read. Eggs are nine dollars, so he runs through a wall to a farm and takes the chickens and their house. Milk is seven, so there is a cow on Poz's lap. Only a free sample makes him nice again, and the cheese lady is always already there, but when he is nice he is too light to hold the cart, and they end up at the North Pole. Ice is five dollars, so he takes the North Pole, with a polar bear who puts his seat belt on. He gets bigger every time, and then Kevin sees a gas station. He is bigger than the city and carries them around, the cheese lady comes by helicopter, he is small and nice again, and nobody is holding them up there. They fall through the roof into the express lane, ten items or less. Poz has had a FREE sticker on since the first picture, so Jekyll takes him home: it was their ride home. He forgot the kale. Kevin asks how much he is: nine hundred dollars, and the first picture starts again.",
+  "seconds": 125.5,
+  "sources": [
+   "https://www.checkiday.com/1/3/2027"
+  ],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 14
  }
 ]
