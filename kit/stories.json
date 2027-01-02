@@ -317,5 +317,21 @@
   "parts_done": 1,
   "voice_id": "cast: see kit/geeked/README.md",
   "flop_check": 14
+ },
+ {
+  "slug": "geeked-thor",
+  "title": "Thor, the Trainee",
+  "kind": "geeked",
+  "geeked_idea": "hero series 1: Thor gets a regular job",
+  "event": "January 3 is Fruitcake Toss Day in the US",
+  "premise": "Poz is the manager of the biggest store in the world and Thor, the god of the old Norse stories, has his first day. Poz says, throw out the fruitcake, so Thor throws his hammer at it, and Poz and Kevin are still holding the hammer. It flies around the whole planet and always comes back, and once per lap Poz shouts one instruction that Thor takes word for word: clean aisle five (there is no aisle five any more), watch the register (he watches it while people carry out all the TVs), and Poz reads a sign aloud, everything must go (the whole store is gone and flies behind them, with customers still shopping). The fruitcake lands in the snake that goes around the planet, and they fly through it. Now the snake chases the store, the store chases them and they chase a fruitcake, until the planet is dizzy. Thor catches the hammer with one hand and the store with the other and puts it back upside down. The snake wants to return the fruitcake without a receipt; it was supposed to be the end of the world, and he takes store credit. Thor is employee of the month, Poz and Kevin hold his hammer for the photo, and Poz says, throw that out. Kevin: are we on break?",
+  "seconds": 126.4,
+  "sources": [
+   "https://www.timeanddate.com/holidays/fun/fruitcake-toss-day"
+  ],
+  "parts_total": 1,
+  "parts_done": 1,
+  "voice_id": "cast: see kit/geeked/README.md",
+  "flop_check": 14
  }
 ]

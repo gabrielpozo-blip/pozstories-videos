@@ -1,0 +1,65 @@
+N|You're so fucking geeked, and you're Thor's boss.
+N|It's his first day.
+N|You told him to throw out the fruitcake.
+N|So he threw his hammer at it.
+N|You two were holding the hammer.
+K|Are we on break?
+P|Ten minutes.
+N|You go through the wall.
+N|Then you go through Canada.
+N|Canada says sorry.
+N|You go around the whole planet.
+N|And then you're back in the store.
+P|Thor, clean aisle five.
+N|And you're gone again.
+N|The hammer always comes back.
+N|But Thor has customers, so nobody catches it.
+K|The store's here again.
+N|Kevin thinks the store is moving.
+N|There's no aisle five anymore.
+N|It's really clean.
+P|Thor, watch the register.
+N|This time, you go through a pyramid.
+N|Somebody was sleeping in there.
+N|When you come back, people are stealing all the TVs.
+N|And Thor is watching the register.
+N|He's really good at it.
+N|There's a sign on the wall, so you read it.
+P|Everything must go.
+N|You shouldn't have read that.
+N|Then the fruitcake goes into the ocean.
+N|It lands in a snake.
+N|He's so long, he goes around the whole planet.
+N|So now you're in a snake, too.
+K|Is this the break room?
+N|It's really nice in there.
+N|You leave through the back door.
+N|Nobody talks about it.
+N|When you come back, there's no store.
+N|Everything went.
+N|It's right behind you.
+N|People are still shopping.
+W|Excuse me, do you work here?
+P|I'm on break.
+N|And the snake is behind the store.
+N|He wants to talk to the manager.
+N|So the snake's chasing the store, the store's chasing you, and you're chasing a fucking fruitcake.
+N|The whole planet gets dizzy.
+N|It's Fruitcake Toss Day, by the way.
+P|Thor, catch.
+N|And Thor catches the hammer.
+N|With one hand.
+N|With the other hand, he catches the store.
+N|He puts it back, upside down.
+N|Nobody notices.
+G|I want to return this.
+T|Do you have a receipt?
+G|No.
+N|This was supposed to be the end of the world.
+T|Store credit?
+G|Okay.
+N|So Thor is employee of the month.
+N|You two hold his hammer for the photo.
+N|And the fruitcake is still there.
+P|Thor, throw that out.
+K|Are we on break?
